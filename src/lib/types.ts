@@ -46,7 +46,10 @@ export type RecipeKind = 'evolution' | 'union' | 'gift' | 'morph'
 
 export interface Item {
   id: string
+  /** In-game display name (characters: the short name shown in the roster, e.g. "Antonio"). */
   name: string
+  /** Characters: full name shown on hover and matched by search (e.g. "Antonio Belpaese"). */
+  fullName?: string
   kind: ItemKind
   dlc: DlcId
   description: string
@@ -74,6 +77,8 @@ export interface Item {
   freeItems?: string[]
   /** Characters: a single-use wildcard starter (Big Trouser's Candybox) that becomes any base weapon. */
   wildcardStarter?: string
+  /** Characters: items the character spawns on the ground during a run (free pickups: available for recipes, never use slots). */
+  spawned?: string[]
   /** Stages: items lying on the map / hidden relics – free pickups that do not use slots. */
   pickups?: string[]
   /** Counterparts: what this item is an alternate form of (display only). */
@@ -157,6 +162,12 @@ export interface BuildState {
   players?: 1 | 2 | 3 | 4
   /** Inverse Mode: the Merchant sells one extra Arcana for 20,000 gold. */
   inverse?: boolean
+  /** Endless Mode: with Inverse Mode the Merchant returns each 30-minute cycle with another Arcana. */
+  endless?: boolean
+  /** Arcanas switched off, like the stage-select toggle (built-in Arcanas keep working). */
+  noArcanas?: boolean
+  /** Mindbender relic cap: maximum weapons for this run, 1–6 (undefined or 6 = default). */
+  weaponLimit?: number
 }
 
 export const EMPTY_BUILD: BuildState = { weapons: [], passives: [], arcanas: [] }

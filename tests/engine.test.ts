@@ -647,6 +647,114 @@ describe('slot and pick limits (co-op, characters, modes)', () => {
     expect(reset.build.weapons).toEqual([])
     expect(reset.build.inverse).toBe(true)
   })
+
+  it('Mindbender relic caps weapons at 1–6 without touching passive slots', () => {
+    const ev = evalOf({ weaponLimit: 3 })
+    expect(ev.maxWeaponSlots).toBe(3)
+    expect(ev.maxPassiveSlots).toBe(6)
+    expect(partLabels(ev.limits.weapons)).toEqual(['Base weapon slots 6', 'Mindbender limit -3'])
+    expect(ev.limits.weapons.parts[1].detail).toMatch(/cap your weapons at 3/)
+    expect(ev.insights.some((i) => /Mindbender relic/.test(i.text))).toBe(true)
+    // It only lowers the cap: it can't raise the 6 limit or a lower co-op limit
+    expect(evalOf({ weaponLimit: 5, players: 3 }).maxWeaponSlots).toBe(3)
+    expect(evalOf({ weaponLimit: 2, players: 3 }).maxWeaponSlots).toBe(2)
+    expect(evalOf({ weaponLimit: 6 }).maxWeaponSlots).toBe(6)
+    expect(evalOf({ weaponLimit: 6 }).limits.weapons.parts).toHaveLength(1)
+    // An ordinary build without it is unaffected
+    expect(evalOf({}).maxWeaponSlots).toBe(6)
+  })
+
+  it('Mindbender cap blocks extra weapons and setRunMode clamps excess picks', () => {
+    let build = make({ characterId: 'antonio', weaponLimit: 3 })
+    build = click(build, 'knife').build
+    build = click(build, 'axe').build
+    expect(evaluate(index, build).usedWeaponSlots).toBe(3)
+    const refused = click(build, 'garlic')
+    expect(refused.build).toBe(build)
+    expect(refused.notice?.text).toMatch(/All 3 weapon slots are in use/)
+    const capped = run(make({ characterId: 'antonio', weapons: ['knife', 'axe', 'garlic', 'cross'] }), { type: 'setRunMode', weaponLimit: 2 })
+    expect(capped.build.weaponLimit).toBe(2)
+    expect(capped.build.weapons).toEqual(['knife'])
+    expect(evaluate(index, capped.build).usedWeaponSlots).toBe(2)
+    expect(capped.notice?.text).toMatch(/max 2 weapons/)
+    expect(capped.notice?.text).toMatch(/Dropped 3 pick/)
+  })
+
+  it('Endless Mode only matters with Inverse Mode and lifts the Arcana cap', () => {
+    expect(evalOf({ endless: true }).maxArcanas).toBe(3) // no Inverse → no effect
+    const both = evalOf({ inverse: true, endless: true })
+    expect(both.limits.arcanas.unlimited).toBe(true)
+    expect(both.maxArcanas).toBe(99)
+    expect(both.limits.arcanas.parts.some((p) => p.label === 'Inverse + Endless')).toBe(true)
+    // turning Inverse off also clears Endless
+    const off = run(make({ inverse: true, endless: true }), { type: 'setRunMode', inverse: false })
+    expect(off.build.inverse).toBeUndefined()
+    expect(off.build.endless).toBeUndefined()
+    // Endless can't be switched on without Inverse
+    expect(run(make(), { type: 'setRunMode', endless: true }).build.endless).toBeUndefined()
+  })
+
+  it('Arcanas off disables picks like Eudaimonia Machine but keeps built-in Arcanas active', () => {
+    const ev = evalOf({ characterId: 'nathan5', noArcanas: true })
+    expect(ev.maxArcanas).toBe(0)
+    expect(ev.fixedArcanaIds).toEqual(['arcana4'])
+    expect(ev.limits.arcanas.parts[0].label).toBe('Arcanas disabled')
+    expect(ev.freeArcanas).toBe(0)
+    const refused = click(make({ characterId: 'nathan5', noArcanas: true }), 'arcana1')
+    expect(refused.notice?.text).toMatch(/disabled/)
+    // no Inverse / Bolero additions while Arcanas are off
+    expect(evalOf({ inverse: true, noArcanas: true }).maxArcanas).toBe(0)
+    // toggling Arcanas off drops picked Arcanas (built-ins stay)
+    let build = make({ characterId: 'nathan5' })
+    build = click(build, 'arcana1').build
+    const off = run(build, { type: 'setRunMode', noArcanas: true })
+    expect(off.build.arcanas).toEqual([])
+    expect(off.notice?.text).toMatch(/no longer fit/)
+    expect(evaluate(index, off.build).fixedArcanaIds).toEqual(['arcana4'])
+  })
+
+  it('Eleanor, Je-Ne-Viv and Annette spawn free ground pickups that feed recipes', () => {
+    const eleanor = evalOf({ characterId: 'eleanor' })
+    expect(eleanor.available.get('spell2')?.source).toBe('spawned')
+    expect(eleanor.available.get('spell3')?.source).toBe('spawned')
+    expect(eleanor.available.get('badge')?.source).toBe('spawned')
+    // SpellStrom is instantly ready and merges into the single starting-spell slot
+    expect(eleanor.readyIds.has('spell_')).toBe(true)
+    expect(eleanor.weaponSlots).toHaveLength(1)
+    expect(eleanor.weaponSlots[0]).toMatchObject({ baseId: 'spell1', fixed: true, resultId: 'spell_', mergedFrom: [] })
+    expect(eleanor.insights.some((i) => /spawns SpellStream, SpellStrike, Academy Badge/.test(i.text))).toBe(true)
+
+    const annette = evalOf({ characterId: 'annette' })
+    expect(annette.available.get('peripendulum')?.source).toBe('spawned')
+    expect(annette.readyIds.has('clocktower5')).toBe(true)
+    expect(annette.weaponSlots).toHaveLength(1)
+    expect(annette.weaponSlots[0]).toMatchObject({ baseId: 'endogears', fixed: true, resultId: 'clocktower5' })
+
+    const jeneviv = evalOf({ characterId: 'jeneviv' })
+    expect(jeneviv.available.get('spell2')?.source).toBe('spawned')
+    expect(jeneviv.readyIds.has('spell_')).toBe(true)
+    expect(jeneviv.freeExtraIds).toEqual(expect.arrayContaining(['insatiable', 'spell1', 'spell2', 'spell3']))
+  })
+
+  it('notes stage Arma Dio spawns and characters whose 4th options exceed the weapon cap', () => {
+    expect(evalOf({ stageId: 'castlevania' }).insights.some((i) => /4 Arma Dio spawns/.test(i.text))).toBe(true)
+    expect(evalOf({ stageId: 'galuga' }).insights.some((i) => /3 Arma Dio spawns/.test(i.text))).toBe(true)
+    expect(evalOf({ stageId: 'forest' }).insights.some((i) => /Arma Dio/.test(i.text))).toBe(false)
+    expect(evalOf({ characterId: 'cornell5' }).insights.some((i) => /Custos weapon/.test(i.text))).toBe(true)
+    expect(evalOf({ characterId: 'youngmariarenard' }).insights.some((i) => /4th level-up options/.test(i.text))).toBe(true)
+    expect(evalOf({ characterId: 'hector5' }).insights.some((i) => /Familiar Forge/.test(i.text))).toBe(true)
+    expect(evalOf({ characterId: 'ziappuntabelpaese' }).insights.some((i) => /Golden Treasure Chests/.test(i.text))).toBe(true)
+  })
+
+  it('notes Survarot gold slots, Tiragisú expiry, co-op sharing, Astral events and early Arcana bosses', () => {
+    expect(evalOf({ characterId: 'assunta' }).insights.some((i) => /GALActic Survarot card grants \+1 passive slot at 2\.5k, 7\.5k and 15k gold/.test(i.text))).toBe(true)
+    expect(evalOf({ characterId: 'secretinodagsson' }).insights.some((i) => /Secretino Dagsson unlocks Survarot drafts/.test(i.text))).toBe(true)
+    expect(evalOf({ characterId: 'antonio' }).insights.some((i) => /Survarot/.test(i.text))).toBe(false)
+    expect(evalOf({ passives: ['revival'] }).insights.some((i) => /Tiragisú’s passive slot is freed/.test(i.text))).toBe(true)
+    expect(evalOf({ stageId: 'astral' }).insights.some((i) => /Astral Stair keeps Random Events switched on/.test(i.text))).toBe(true)
+    expect(evalOf({ stageId: 'bosses' }).insights.some((i) => /Arcana bosses appear at 5:00 and 10:00/.test(i.text))).toBe(true)
+    expect(evalOf({ characterId: 'antonio', players: 2 }).insights.some((i) => /Share Passives/.test(i.text) && /Arcana picks are shared/.test(i.text))).toBe(true)
+  })
 })
 
 describe('build actions and sanity', () => {
@@ -704,6 +812,21 @@ describe('build actions and sanity', () => {
     expect(decodeBuild(index, '#c=antonio&w=nope&p=health')).toEqual({ weapons: [], passives: ['health'], arcanas: [], characterId: 'antonio' })
     expect(decodeBuild(index, '')).toBeNull()
     expect(decodeBuild(index, '#t=strategies')).toBeNull()
+  })
+
+  it('round-trips the run set-up (players, Mindbender cap, Inverse/Endless, Arcanas off) through the hash', () => {
+    const setup = make({ characterId: 'antonio', weapons: ['knife'], players: 3, inverse: true, endless: true, noArcanas: true, weaponLimit: 4 })
+    const hash = encodeBuild(setup)
+    expect(hash).toContain('pl=3')
+    expect(hash).toContain('wl=4')
+    expect(hash).toContain('inv=1')
+    expect(hash).toContain('end=1')
+    expect(hash).toContain('na=1')
+    expect(decodeBuild(index, `#${hash}`)).toEqual(setup)
+    // Endless and the cap are validated
+    expect(decodeBuild(index, '#c=antonio&pl=9&wl=9&end=1')).toEqual({ weapons: [], passives: [], arcanas: [], characterId: 'antonio' })
+    expect(decodeBuild(index, '#c=antonio&wl=0')).toEqual({ weapons: [], passives: [], arcanas: [], characterId: 'antonio' })
+    expect(decodeBuild(index, '#c=antonio&wl=6')).toEqual({ weapons: [], passives: [], arcanas: [], characterId: 'antonio' })
   })
 
   it('credits synergy without needing a stage for basic evolutions', () => {

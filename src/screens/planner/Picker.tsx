@@ -7,7 +7,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useApp, type PickerTab } from '../../state/AppState'
 import { searchItems } from '../../lib/dataset'
-import { computeFits, fitItemsForTab, fitStrength, FIT_GROUPS, primaryGroup, weaponNeedCaption, type FitReason, type FitTab } from '../../lib/fits'
+import { computeFits, fitItemsForTab, FIT_GROUPS, primaryGroup, sortFitIds, weaponNeedCaption, type FitMap, type FitReason, type FitTab } from '../../lib/fits'
 import { isDlcEnabled } from '../../lib/storage'
 import { ItemTile, type TileState } from '../../components/ItemTile'
 import { Icon, type IconName } from '../../components/icons'
@@ -119,14 +119,14 @@ export function Picker() {
     const placed = new Set<string>()
     const sections: ReactNode[] = []
     for (const group of groups) {
-      const items = list
-        .filter((item) => {
-          if (placed.has(item.id)) return false
-          const reasons = why(item)
-          return Boolean(reasons) && primaryGroup(tab, reasons as FitReason[]) === group.kind
-        })
-        /* Closest recipes first: an item that finishes a recipe on its own comes before one that needs two more. */
-        .sort((a, b) => fitStrength(why(a) as FitReason[]) - fitStrength(why(b) as FitReason[]))
+      const members = list.filter((item) => {
+        if (placed.has(item.id)) return false
+        const reasons = why(item)
+        return Boolean(reasons) && primaryGroup(tab, reasons as FitReason[]) === group.kind
+      })
+      /* Most → least relevant inside the group: a recipe that only lacks this item comes
+         first, then one that still needs other items, then recipes blocked by the slots. */
+      const items = sortFitIds(tab, members.map((item) => item.id), fits as FitMap).map((id) => index.byId.get(id) as Item)
       for (const item of items) placed.add(item.id)
       if (items.length === 0) continue
       sections.push(

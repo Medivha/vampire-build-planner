@@ -116,7 +116,7 @@ export function createIndex(data: Dataset = rawDataset as unknown as Dataset, gi
   const search = new Map<string, string>()
   for (const item of data.items) {
     const extra = item.kind === 'arcana' && item.arcanaNumber ? ` ${item.arcanaNumber}` : ''
-    search.set(item.id, normalizeText(item.name + extra))
+    search.set(item.id, normalizeText(`${item.name} ${item.fullName ?? ''}${extra}`))
   }
 
   return {

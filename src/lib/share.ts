@@ -14,6 +14,9 @@ export function encodeBuild(build: BuildState): string {
   if (build.stageId) params.set('s', build.stageId)
   if (build.players && build.players > 1) params.set('pl', String(build.players))
   if (build.inverse) params.set('inv', '1')
+  if (build.endless) params.set('end', '1')
+  if (build.noArcanas) params.set('na', '1')
+  if (build.weaponLimit && build.weaponLimit < 6) params.set('wl', String(build.weaponLimit))
   return params.toString()
 }
 
@@ -47,10 +50,14 @@ export function sanitizeBuild(index: DatasetIndex, raw: unknown): BuildState {
     if (kindOf(id) !== 'arcana' || out.arcanas.includes(id)) continue
     out.arcanas.push(id)
   }
-  /* Run options: party size (co-op) and Inverse Mode. */
+  /* Run options: party size (co-op), Inverse / Endless Mode, Arcanas toggle and the Mindbender cap. */
   const players = Number(data.players)
   if (players === 2 || players === 3 || players === 4) out.players = players
   if (data.inverse === true || data.inverse === '1' || data.inverse === 'true') out.inverse = true
+  if (out.inverse && (data.endless === true || data.endless === '1' || data.endless === 'true')) out.endless = true
+  if (data.noArcanas === true || data.noArcanas === '1' || data.noArcanas === 'true') out.noArcanas = true
+  const weaponLimit = Number(data.weaponLimit)
+  if (Number.isInteger(weaponLimit) && weaponLimit >= 1 && weaponLimit <= 5) out.weaponLimit = weaponLimit
   return out
 }
 
@@ -58,7 +65,7 @@ export function decodeBuild(index: DatasetIndex, hash: string): BuildState | nul
   const text = hash.replace(/^#/, '')
   if (!text) return null
   const params = new URLSearchParams(text)
-  if (!['c', 'w', 'p', 'a', 's', 'pl', 'inv'].some((key) => params.has(key))) return null
+  if (!['c', 'w', 'p', 'a', 's', 'pl', 'inv', 'end', 'na', 'wl'].some((key) => params.has(key))) return null
   return sanitizeBuild(index, {
     characterId: params.get('c') ?? undefined,
     stageId: params.get('s') ?? undefined,
@@ -67,6 +74,9 @@ export function decodeBuild(index: DatasetIndex, hash: string): BuildState | nul
     arcanas: params.get('a') ?? '',
     players: params.get('pl') ?? undefined,
     inverse: params.get('inv') ?? undefined,
+    endless: params.get('end') ?? undefined,
+    noArcanas: params.get('na') ?? undefined,
+    weaponLimit: params.get('wl') ?? undefined,
   })
 }
 
@@ -76,7 +86,18 @@ export function buildShareUrl(build: BuildState): string {
 }
 
 export function buildHasContent(build: BuildState): boolean {
-  return Boolean(build.characterId || build.stageId || build.weapons.length || build.passives.length || build.arcanas.length || (build.players && build.players > 1) || build.inverse)
+  return Boolean(
+    build.characterId ||
+      build.stageId ||
+      build.weapons.length ||
+      build.passives.length ||
+      build.arcanas.length ||
+      (build.players && build.players > 1) ||
+      build.inverse ||
+      build.endless ||
+      build.noArcanas ||
+      build.weaponLimit,
+  )
 }
 
 /** Every DLC a build draws from (ignores the free base game). */

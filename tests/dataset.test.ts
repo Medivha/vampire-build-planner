@@ -195,11 +195,20 @@ describe('items added or corrected for patch 1.17', () => {
     expect(find('darkana15').boosts ?? []).toEqual([])
   })
 
-  it('has full character names and hidden starting kits', () => {
-    expect(find('antonio').name).toBe('Antonio Belpaese')
-    expect(find('osole').name).toBe("O'Sole Meeo")
-    expect(find('cavallo').name).toBe('Yatta Cavallo')
+  it('uses the short in-game name and keeps the full name for hover/search', () => {
+    expect(find('antonio').name).toBe('Antonio')
+    expect(find('antonio').fullName).toBe('Antonio Belpaese')
+    expect(find('osole').name).toBe("O'Sole")
+    expect(find('osole').fullName).toBe("O'Sole Meeo")
+    expect(find('cavallo').name).toBe('Yatta Cavallo') // given name, no surname
     expect(find('ramba').name).toBe('Bianca Ramba')
+    expect(find('imelda').name).toBe('Imelda')
+    expect(find('imelda2').name).toBe('Unblinded Imelda')
+    expect(find('poe2').name).toBe('Retired Poe')
+    expect(find('poe2').fullName).toBe('Retired Poe Ratcho')
+    expect(find('shemoon').name).toBe('She-Moon')
+    expect(find('shemoon').fullName).toBe('She-Moon Eeta')
+    expect(find('clerici').name).toBe('Suor Clerici')
     expect(find('cosmo').starts ?? []).toEqual([])
     expect(sorted(find('cosmo').freeItems ?? [])).toEqual(['bird1', 'bird2'])
     expect(find('syuuto').starts).toEqual(['night'])
@@ -207,6 +216,28 @@ describe('items added or corrected for patch 1.17', () => {
     expect(find('avatar').starts).toEqual(['flame', 'arcana19'])
     expect(find('trouser').starts ?? []).toEqual([])
     expect(find('trouser').wildcardStarter).toBe('candybox')
+  })
+
+  it('orders characters like the wiki character list (in-game roster order)', () => {
+    const characters = dataset.items.filter((item) => item.kind === 'character')
+    expect(characters).toHaveLength(232)
+    expect(characters.slice(0, 10).map((c) => c.id)).toEqual(['antonio', 'imelda', 'imelda2', 'pasqualina', 'gennaro', 'arca', 'porta', 'lama', 'poe', 'poe2'])
+    expect(characters.slice(-4).map((c) => c.id)).toEqual(['jimbo', 'canio', 'chicot', 'perkeo'])
+    // base game → base secrets → DLCs in the wiki's list order (Moonspell, Bloodmoon, Foscari, Emergency Meeting, Operation Guns, Ode to Castlevania, Emerald Diorama, Ante Chamber)
+    const pos = (id: string) => characters.findIndex((c) => c.id === id)
+    const chain = ['exdash', 'miang', 'malicebloodmoon', 'eleanor', 'crewmate', 'bill', 'leon', 'tsunanori', 'lolohissmeowandpurr', 'jimbo', 'perkeo']
+    for (let i = 0; i < chain.length - 1; i++) {
+      expect(pos(chain[i]), `${chain[i]} before ${chain[i + 1]}`).toBeLessThan(pos(chain[i + 1]))
+    }
+    expect(pos('antonio')).toBe(0)
+    // Sargon's Bloodmoon section sits right after Moonspell and before Tides of the Foscari in the wiki list
+    expect(pos('sargon')).toBeLessThan(pos('eleanor'))
+  })
+
+  it('gives spawned ground pickups to Eleanor, Je-Ne-Viv and Annette', () => {
+    expect(find('eleanor').spawned).toEqual(['spell2', 'spell3', 'badge'])
+    expect(find('jeneviv').spawned).toEqual(['spell1', 'spell2', 'spell3'])
+    expect(find('annette').spawned).toEqual(['endogears', 'peripendulum', 'myolift', 'epihead'])
   })
 
   it('flags the Operation Guns stage the old dataset forgot', () => {

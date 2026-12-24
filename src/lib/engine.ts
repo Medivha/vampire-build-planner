@@ -24,7 +24,7 @@ export const WEAPON_KINDS = new Set<Item['kind']>(['weapon', 'evolution', 'union
 const SANTA_TRIO = ['water', 'bible', 'cross'] as const
 const SANTA_HIDDEN_FORMS = ['water_', 'bible_', 'cross_'] as const
 
-export type AvailabilitySource = 'slot' | 'character' | 'stage' | 'derived'
+export type AvailabilitySource = 'slot' | 'character' | 'spawned' | 'stage' | 'derived'
 
 export interface Availability {
   source: AvailabilitySource
@@ -189,7 +189,7 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
   /* Hidden weapons & gift passives from freeItems: shown as free extras, never fed into recipes. */
   const characterFreeExtras = freeItems.filter((id) => {
     const kind = kindOf(id)
-    return kind === 'weapon' || kind === 'passive'
+    return Boolean(kind) && kind !== 'arcana'
   })
 
   const pickedWeapons = uniqueValid(index, build.weapons, 'weapon').filter((id) => !fixedWeaponIds.includes(id))
@@ -198,8 +198,9 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
   const slottedPassives = pickedPassives.filter((id) => !byId.get(id)?.noSlot)
   const pickedFreePassives = pickedPassives.filter((id) => Boolean(byId.get(id)?.noSlot))
   const pickedArcanas = uniqueValid(index, build.arcanas, 'arcana').filter((id) => !fixedArcanaIds.includes(id))
+  const spawnedItems = (character?.spawned ?? []).filter((id) => byId.has(id))
   const freePassiveIds = [...pickedFreePassives]
-  const freeExtraIds = [...new Set([...characterFreeExtras, ...pickedFreePassives])]
+  const freeExtraIds = [...new Set([...characterFreeExtras, ...spawnedItems, ...pickedFreePassives])]
 
   /* ---------- what the build owns before recipe results ---------- */
 
@@ -211,6 +212,9 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
   addAvailable(slottedPassives, 'slot')
   addAvailable(pickedFreePassives, 'slot')
   addAvailable([...fixedWeaponIds, ...fixedPassiveIds], 'character')
+  /* Items a character spawns on the ground (Eleanor's spells, Annette's clockwork weapons…):
+     free pickups like stage items — they feed recipes and never occupy slots. */
+  addAvailable(spawnedItems, 'spawned')
   addAvailable(stage?.pickups ?? [], 'stage')
 
   /* ---------- slot & pick limits (see limits.ts) ---------- */
@@ -222,6 +226,9 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
     stageId: build.stageId,
     players: build.players,
     inverse: build.inverse,
+    endless: build.endless,
+    noArcanas: build.noArcanas,
+    weaponLimit: build.weaponLimit,
     owns: (id) => available.has(id) || activeArcanaIds.has(id),
   })
   const maxWeaponSlots = limits.weapons.total
@@ -457,6 +464,14 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
     }
   }
   for (const note of limits.notes) insights.push({ tone: 'info', text: note })
+
+  if (spawnedItems.length > 0 && character) {
+    insights.push({
+      tone: 'info',
+      text: `${character.name} spawns ${spawnedItems.map((id) => itemName(index, id)).join(', ')} on the ground during the run — free pickups that feed recipes and never use slots.`,
+      itemIds: spawnedItems,
+    })
+  }
 
   for (const recipe of readyUnions) {
     const merged = mergedByResult.get(recipe.resultId) ?? []

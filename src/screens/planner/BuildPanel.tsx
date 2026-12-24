@@ -10,9 +10,9 @@ import { DlcChip } from '../../components/ItemBits'
 import { Icon } from '../../components/icons'
 import { LimitCard } from '../../components/LimitCard'
 import { RuleTip } from '../../components/RuleTip'
-import { WEAPON_KINDS, itemName, type ArcanaSlotView, type Evaluation, type PassiveSlotView, type WeaponSlotView } from '../../lib/engine'
+import { itemName, type ArcanaSlotView, type Evaluation, type PassiveSlotView, type WeaponSlotView } from '../../lib/engine'
 import type { DatasetIndex } from '../../lib/dataset'
-import type { LimitBreakdown } from '../../lib/limits'
+import { COOP_SLOTS, type LimitBreakdown } from '../../lib/limits'
 import type { Item } from '../../lib/types'
 
 function SlotHint({ slot, evaluation, index }: { slot: WeaponSlotView; evaluation: Evaluation; index: DatasetIndex }) {
@@ -227,6 +227,96 @@ function LimitCount({ title, unit, used, max, breakdown, unlimited, children }: 
   )
 }
 
+/** Run set-up: co-op party size, Mindbender weapon cap, Inverse / Endless Mode, Arcanas toggle.
+ * Always visible at the top of the build panel so the active rules are never hidden. */
+function RunSetup() {
+  const { build, act } = useApp()
+  const players = build.players && build.players > 1 ? build.players : 1
+  const weaponLimit = build.weaponLimit && build.weaponLimit < 6 ? build.weaponLimit : 6
+  const activeHints: string[] = []
+  if (players > 1) activeHints.push(`${players} players: each player gets ${COOP_SLOTS[players]} weapon and ${COOP_SLOTS[players]} passive slots (Perkeo keeps 100).`)
+  if (weaponLimit < 6) activeHints.push(`Mindbender cap: at most ${weaponLimit} weapons this run — passive slots stay the same.`)
+  if (build.inverse && build.endless) activeHints.push('Inverse + Endless: the Merchant returns each 30-minute cycle with another Arcana (20,000 gold each) — Arcana picks effectively uncapped.')
+  else if (build.inverse) activeHints.push('Inverse Mode: the Merchant sells one extra Arcana for 20,000 gold.')
+  if (build.noArcanas) activeHints.push('Arcanas are switched off — built-in character Arcanas still work, but there are no picks.')
+  const modified = players > 1 || weaponLimit < 6 || Boolean(build.inverse) || Boolean(build.noArcanas)
+  return (
+    <section className="bp-section run-section" aria-label="Run set-up">
+      <div className="bp-head">
+        <h3>
+          Run set-up
+          <RuleTip title="Run set-up & limits">
+            <p>Optional run rules that change your limits. Everything is off by default and always visible here.</p>
+            <p>
+              <b>Players</b> — co-op / Party Mode: 2, 3 or 4 players → each player gets 4, 3 or 2 weapon and passive slots. Arcana picks stay shared.
+            </p>
+            <p>
+              <b>Max weapons</b> — the Mindbender relic lets you cap weapons between 1 and 6 for a run. It never raises the 6-weapon cap or touches passive slots.
+            </p>
+            <p>
+              <b>Inverse Mode</b> — the Merchant sells an extra Arcana for 20,000 gold; with <b>Endless</b> he returns every 30-minute cycle with another one.
+            </p>
+            <p>
+              <b>Arcanas off</b> — the stage-select toggle: no starting pick, no Arcana bosses or chests; built-in character Arcanas still work.
+            </p>
+          </RuleTip>
+        </h3>
+        <span className="run-state">{modified ? 'Modified' : 'Default'}</span>
+      </div>
+      <div className="run-row run-row-split">
+        <div className="seg seg-sm" role="group" aria-label="Number of players">
+          {([1, 2, 3, 4] as const).map((n) => (
+            <button
+              key={n}
+              type="button"
+              className={`seg-btn ${players === n ? 'is-active' : ''}`}
+              aria-pressed={players === n}
+              title={n === 1 ? 'Solo run (6 weapon & passive slots)' : `${n} players co-op / Party Mode — ${COOP_SLOTS[n]} weapon & passive slots each`}
+              onClick={() => act({ type: 'setRunMode', players: n })}
+            >
+              {n === 1 ? 'Solo' : `${n}P`}
+            </button>
+          ))}
+        </div>
+        <label className="run-max" title="Mindbender relic: cap weapons at 1–6 for this run (it only lowers the cap; passive slots stay at 6)">
+          <span className="run-label">Max weapons</span>
+          <select
+            className="run-select"
+            value={weaponLimit}
+            onChange={(event) => act({ type: 'setRunMode', weaponLimit: Number(event.target.value) })}
+            aria-label="Maximum weapons (Mindbender relic)"
+          >
+            {[1, 2, 3, 4, 5, 6].map((n) => (
+              <option key={n} value={n}>
+                {n}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <div className="run-toggles">
+        <button type="button" className={`run-chip ${build.inverse ? 'is-on' : ''}`} aria-pressed={Boolean(build.inverse)} title="Merchant sells one extra Arcana for 20,000 gold" onClick={() => act({ type: 'setRunMode', inverse: !build.inverse })}>
+          Inverse Mode
+        </button>
+        <button
+          type="button"
+          className={`run-chip ${build.endless && build.inverse ? 'is-on' : ''}`}
+          aria-pressed={Boolean(build.endless && build.inverse)}
+          disabled={!build.inverse}
+          title={build.inverse ? 'Merchant returns every 30-minute cycle with another Arcana' : 'Turn on Inverse Mode first'}
+          onClick={() => act({ type: 'setRunMode', endless: !build.endless })}
+        >
+          Endless
+        </button>
+        <button type="button" className={`run-chip ${build.noArcanas ? 'is-on' : ''}`} aria-pressed={Boolean(build.noArcanas)} title="Arcanas stage toggle: no picks, no Arcana bosses or chests; built-in Arcanas still work" onClick={() => act({ type: 'setRunMode', noArcanas: !build.noArcanas })}>
+          Arcanas off
+        </button>
+      </div>
+      <p className="run-hint">{activeHints.length > 0 ? activeHints.join(' ') : 'Standard run · 6 weapons · 6 passives · 3 Arcana picks'}</p>
+    </section>
+  )
+}
+
 export function BuildPanel() {
   const { index, evaluation, act, setPickerTab, pickerTab } = useApp()
   const { character, stage, limits } = evaluation
@@ -258,6 +348,8 @@ export function BuildPanel() {
   return (
     <aside className="panel build-panel" aria-label="Your build">
       <div className="bp-scroll">
+        <RunSetup />
+
         {/* ---------------- character ---------------- */}
         <section className="bp-section">
           <div className="bp-head">
@@ -355,7 +447,8 @@ export function BuildPanel() {
               <div className="chip-row">
                 {evaluation.freeExtraIds.map((id) => {
                   const item = index.byId.get(id)
-                  const tag = item && WEAPON_KINDS.has(item.kind) ? 'hidden' : evaluation.freePassiveIds.includes(id) ? 'no slot' : 'free'
+                  const spawned = evaluation.available.get(id)?.source === 'spawned'
+                  const tag = spawned ? 'spawned' : !item || item.kind !== 'passive' ? 'hidden' : evaluation.freePassiveIds.includes(id) ? 'no slot' : 'free'
                   return <ItemChip key={id} id={id} state="info" tag={tag} size={16} />
                 })}
               </div>

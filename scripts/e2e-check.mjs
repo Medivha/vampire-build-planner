@@ -128,9 +128,15 @@ await step('planner fills the viewport without page scroll at 1440x900', async (
 
 await step('choosing Antonio locks Whip into slot 1 and suggests Bloody Tear', async () => {
   await clickText(page, '.picker-tab', 'Characters')
-  await clickTile(page, 'Antonio Belpaese')
+  await clickTile(page, 'Antonio')
   assert.deepEqual(await slotNames(page), ['Whip'])
-  assert.match((await text(page, '.char-name'))[0], /Antonio Belpaese/)
+  assert.match((await text(page, '.char-name'))[0], /^Antonio\b/)
+  // the full name lives on the hover card, not on the tile or character header
+  await (await page.$('.char-card-btn')).hover()
+  await sleep(450)
+  assert.match((await text(page, '.tooltip'))[0], /Antonio Belpaese/)
+  await page.mouse.move(5, 5)
+  await sleep(200)
   assert.equal(await count(page, '.wslot.is-fixed .wslot-lock'), 1, 'fixed slot should show a lock')
   const next = await nextNames(page)
   assert.ok(next.includes('Bloody Tear'), `next steps: ${next.join(', ')}`)
@@ -496,17 +502,23 @@ await step('Biggus Discus stage adds its shop pickups and hidden relics as free 
 await page.close()
 
 /* ------------------------------------------------------------------ flow 6: run set-up & limits */
-console.log('\nFlow 6 — run set-up (co-op, Inverse Mode) and limit breakdowns')
+console.log('\nFlow 6 — left-panel run set-up (co-op, Mindbender, Inverse/Endless, Arcanas off) and limit breakdowns')
 const limitsPage = await newPage('#c=antonio&w=knife,axe,garlic,cross,water&p=health,might&a=arcana1')
+await step('run set-up lives in the left build panel, visible without opening a popover', async () => {
+  assert.equal(await count(limitsPage, '.run-section'), 1, 'one run set-up section')
+  assert.equal(await count(limitsPage, '.build-panel .run-section'), 1, 'run set-up is inside the build panel')
+  assert.equal(await count(limitsPage, '.topbar .run-btn, .topbar .run-popover'), 0, 'no run controls in the top bar')
+  assert.match((await text(limitsPage, '.run-hint'))[0], /Standard run · 6 weapons · 6 passives · 3 Arcana picks/)
+  assert.match((await text(limitsPage, '.run-state'))[0], /Default/)
+})
+
 await step('co-op party size reduces weapon and passive slots and explains it on hover', async () => {
   assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 6)
-  await clickText(limitsPage, '.run-btn', 'Run:')
-  await clickText(limitsPage, '.seg-btn', '3 players')
-  await limitsPage.keyboard.press('Escape')
-  await sleep(200)
-  assert.match((await text(limitsPage, '.run-btn'))[0], /Run: 3 players/)
+  await clickText(limitsPage, '.run-section .seg-btn', '3P', { exact: true })
   assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 3, '3-player co-op shows 3 weapon boxes')
   assert.equal(await count(limitsPage, '.passive-grid .pslot'), 3, '3-player co-op shows 3 passive boxes')
+  assert.match((await text(limitsPage, '.run-hint'))[0], /3 players: each player gets 3 weapon and 3 passive slots/)
+  assert.match((await text(limitsPage, '.run-state'))[0], /Modified/)
   // Whip + Knife + Axe survive, Garlic/Cross/Santa Water are dropped
   const slots = await slotNames(limitsPage)
   assert.ok(slots.length <= 3, `slots after co-op clamp: ${slots.join(', ')}`)
@@ -521,27 +533,74 @@ await step('co-op party size reduces weapon and passive slots and explains it on
   await sleep(200)
 })
 
-await step('Inverse Mode adds an Arcana pick and shows as a green run state', async () => {
-  await clickText(limitsPage, '.run-btn', 'Run:')
-  await clickText(limitsPage, '.run-toggle', 'Inverse Mode')
-  assert.match((await text(limitsPage, '.run-btn'))[0], /3 players · Inverse/)
-  await limitsPage.keyboard.press('Escape')
+await step('Mindbender max-weapons cap (1–6) lowers only the weapon limit and shows in the breakdown', async () => {
+  await limitsPage.select('.run-section .run-select', '2')
+  await sleep(250)
+  assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 2, 'cap of 2 → 2 weapon boxes')
+  assert.equal(await count(limitsPage, '.passive-grid .pslot'), 3, 'passive slots untouched by the weapon cap')
+  assert.match((await text(limitsPage, '.run-hint'))[0], /Mindbender cap: at most 2 weapons this run — passive slots stay the same/)
+  const countHandle = await limitsPage.evaluateHandle(() => [...document.querySelectorAll('.bp-count')][0])
+  await countHandle.asElement().hover()
+  await sleep(450)
+  const tip = (await text(limitsPage, '.tooltip'))[0]
+  assert.match(tip, /Mindbender limit/)
+  assert.match(tip, /cap your weapons at 2/)
+  await limitsPage.mouse.move(5, 5)
+  await sleep(200)
+  // solo with the cap still on: 2 weapons, 6 passives
+  await clickText(limitsPage, '.run-section .seg-btn', 'Solo', { exact: true })
+  assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 2)
+  assert.equal(await count(limitsPage, '.passive-grid .pslot'), 6)
+  // back to the default 6
+  await limitsPage.select('.run-section .run-select', '6')
+  await sleep(250)
+  assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 6)
+  assert.match((await text(limitsPage, '.run-state'))[0], /Default/)
+})
+
+await step('Inverse Mode adds an Arcana pick; Endless makes repeat Merchant Arcanas uncapped', async () => {
+  await clickText(limitsPage, '.run-section .seg-btn', '3P', { exact: true })
+  await clickText(limitsPage, '.run-chip', 'Inverse Mode')
   await sleep(200)
   assert.equal(await count(limitsPage, '.arcana-grid .aslot:not(.is-builtin)'), 4, '3 base picks + 1 Inverse pick = 4 Arcana boxes')
-  await clickText(limitsPage, '.run-btn', 'Run:')
-  await clickText(limitsPage, '.seg-btn', 'Solo')
-  await clickText(limitsPage, '.run-toggle', 'Inverse Mode')
-  await limitsPage.keyboard.press('Escape')
+  assert.match((await text(limitsPage, '.run-hint'))[0], /Inverse Mode: the Merchant sells one extra Arcana for 20,000 gold/)
+  // Endless is disabled until Inverse is on; once on it lifts the Arcana cap
+  await clickText(limitsPage, '.run-chip', 'Endless')
   await sleep(200)
+  assert.match((await text(limitsPage, '.run-hint'))[0], /Inverse \+ Endless/)
+  assert.match((await text(limitsPage, '.bp-count'))[2], /\/∞/)
+  assert.match((await text(limitsPage, '.bp-count'))[2], /no cap/)
+  const countHandle = await limitsPage.evaluateHandle(() => [...document.querySelectorAll('.bp-count')][2])
+  await countHandle.asElement().hover()
+  await sleep(450)
+  assert.match((await text(limitsPage, '.tooltip'))[0], /Inverse \+ Endless/)
+  await limitsPage.mouse.move(5, 5)
+  await sleep(200)
+  // turning Endless and Inverse off returns to 3 picks
+  await clickText(limitsPage, '.run-chip', 'Endless')
+  await clickText(limitsPage, '.run-chip', 'Inverse Mode')
+  await clickText(limitsPage, '.run-section .seg-btn', 'Solo', { exact: true })
   assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 6)
   assert.equal(await count(limitsPage, '.arcana-grid .aslot:not(.is-builtin)'), 3)
+})
+
+await step('Arcanas off removes picks (built-in Arcanas stay) and the hint explains it', async () => {
+  await clickText(limitsPage, '.run-chip', 'Arcanas off')
+  await sleep(250)
+  assert.equal(await count(limitsPage, '.arcana-grid .aslot:not(.is-builtin)'), 0, 'no Arcana pick boxes when Arcanas are off')
+  assert.match((await text(limitsPage, '.run-hint'))[0], /Arcanas are switched off/)
+  const tip = (await text(limitsPage, '.bp-count'))[2]
+  assert.match(tip, /0\/0/)
+  await clickText(limitsPage, '.run-chip', 'Arcanas off')
+  await sleep(250)
+  assert.equal(await count(limitsPage, '.arcana-grid .aslot:not(.is-builtin)'), 3, 'picks return after switching Arcanas back on')
 })
 
 await step('Engineer Gino shows a 9-slot passive bar with a +3 badge and an explanation', async () => {
   await clickText(limitsPage, '.bp-foot .btn-ghost', 'Clear build')
   await clickText(limitsPage, '.picker-tab', 'Characters')
   await typeInto(limitsPage, '.picker-tools input', 'Engineer Gino')
-  await clickTile(limitsPage, 'Engineer Gino')
+  await clickTile(limitsPage, 'Engineer')
   assert.equal(await count(limitsPage, '.passive-grid .pslot'), 9, 'Engineer Gino gets 9 passive boxes')
   const counts = await text(limitsPage, '.bp-count')
   assert.match(counts[1], /0\/9/)

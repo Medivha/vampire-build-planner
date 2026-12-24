@@ -68,5 +68,25 @@
     "sigma": 5,
     "nathan5": 5,
     "chaos5": 1
+  },
+  "characterNames": {
+    "_comment": "Short display name (as in the character select) vs full name shown on hover / in search. The rest come from the fork's prefix + name (+ surname) split.",
+    "shemoon": { "name": "She-Moon", "fullName": "She-Moon Eeta" },
+    "smith": { "name": "Smith", "fullName": "Smith IV" },
+    "tony": { "name": "Gav'Et-Oni ★" },
+    "vincent5": { "name": "Vincent", "fullName": "Vincent Dorin" },
+    "lisa5": { "name": "Lisa", "fullName": "Lisa Tepes" },
+    "stella5": { "name": "Stella", "fullName": "Stella Lecarde" },
+    "loretta5": { "name": "Loretta", "fullName": "Loretta Lecarde" },
+    "dmitri5": { "name": "Dmitrii", "fullName": "Dmitrii Blinov" },
+    "joachim": { "name": "Joachim", "fullName": "Joachim Armster" },
+    "megaloeiz": { "name": "Megalo Elizabeth", "fullName": "Megalo Elizabeth Bartley" },
+    "kermet": { "name": "Kermet" }
+  },
+  "spawnedAdd": {
+    "_comment": "Items a character spawns on the ground during a run (free, beyond the slot limits, and usable for recipes like stage pickups). From research/mechanics.json: weapon-eleanor-uziron, weapon-je-ne-viv, weapon-annette.",
+    "eleanor": ["spell2", "spell3", "badge"],
+    "jeneviv": ["spell1", "spell2", "spell3"],
+    "annette": ["endogears", "peripendulum", "myolift", "epihead"]
   }
 }

@@ -19,6 +19,7 @@ function IngredientChips({ status }: { status: RecipeStatus }) {
     const tags: string[] = []
     if (ingredient.maxLevel) tags.push('max')
     if (ingredient.source === 'stage') tags.push('stage')
+    if (ingredient.source === 'spawned') tags.push('spawned')
     chips.push(<ItemChip key={ingredient.itemId} id={ingredient.itemId} state={ingredient.present ? 'ok' : 'missing'} tag={tags.length ? tags.join(' · ') : undefined} size={18} />)
   })
   if (recipe.characterId) {

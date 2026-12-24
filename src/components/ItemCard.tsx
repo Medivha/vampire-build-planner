@@ -335,6 +335,7 @@ export function ItemCard({ item, why }: { item: Item; why?: FitReason[] }) {
         </span>
         <div className="item-card-title">
           <div className="item-card-name">{item.name}</div>
+          {item.fullName && item.fullName !== item.name ? <div className="item-card-fullname">{item.fullName}</div> : null}
           <div className="item-card-badges">
             <KindChip kind={item.kind} />
             {item.isDarkana ? <span className="kind-chip kind-chip-darkana">Darkana</span> : null}

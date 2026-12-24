@@ -73,7 +73,13 @@ export interface LimitInputs {
   stageId?: string
   players?: number
   inverse?: boolean
-  /** Which items are owned at this point (picked, character kit, stage pickups). */
+  /** Endless Mode (with Inverse Mode the Merchant sells another Arcana every cycle). */
+  endless?: boolean
+  /** Arcanas switched off like the stage-select toggle. */
+  noArcanas?: boolean
+  /** Mindbender cap: maximum weapons 1–6 (only lowers the cap). */
+  weaponLimit?: number
+  /** Which items are owned at this point (picked, character kit, stage pickups, spawned items). */
   owns: (id: string) => boolean
 }
 
@@ -99,6 +105,17 @@ export function computeLimitsWith(input: LimitInputs): Limits {
       value: BASE_WEAPON_SLOTS,
       kind: 'base',
       detail: 'Six weapons from level-ups. Stage weapons, hidden character weapons and union results never use one of these slots.',
+    })
+  }
+  /* Mindbender relic: caps weapons at 1–6 for the run (it only lowers the base / co-op limit). */
+  const weaponBase = coopValue ?? BASE_WEAPON_SLOTS
+  if (input.weaponLimit !== undefined && input.weaponLimit >= 1 && input.weaponLimit < weaponBase) {
+    weaponParts.push({
+      label: 'Mindbender limit',
+      value: input.weaponLimit - weaponBase,
+      kind: 'mode',
+      add: true,
+      detail: `The Mindbender relic lets you cap your weapons at ${input.weaponLimit} for this run (1–6, lowering only). Passive slots are unaffected, and bonus weapons from Candybox, stage pickups or hidden weapons can still exceed the cap.`,
     })
   }
   const weaponsTotal = total(weaponParts)
@@ -163,6 +180,7 @@ export function computeLimitsWith(input: LimitInputs): Limits {
 
   /* ---------------- Arcana picks ---------------- */
   const arcanaParts: LimitPart[] = []
+  const arcanaOff = Boolean(input.noArcanas)
   if (input.stageId === 'eudaimoniamachine') {
     arcanaParts.push({
       label: 'Eudaimonia Machine',
@@ -170,6 +188,13 @@ export function computeLimitsWith(input: LimitInputs): Limits {
       kind: 'stage',
       itemId: 'eudaimoniamachine',
       detail: 'Arcanas are disabled on this stage — no starting pick and no Arcana bosses.',
+    })
+  } else if (arcanaOff) {
+    arcanaParts.push({
+      label: 'Arcanas disabled',
+      value: 0,
+      kind: 'mode',
+      detail: 'Arcanas are switched off, like the stage-select toggle: no starting pick, no Arcana bosses and no Arcana Chests. Built-in character Arcanas still apply.',
     })
   } else if (characterId === 'sigma') {
     arcanaParts.push({
@@ -204,20 +229,32 @@ export function computeLimitsWith(input: LimitInputs): Limits {
       detail: 'One at the start, one from the 11:00 boss and one from the 21:00 boss.',
     })
   }
-  if (input.inverse) {
+  const arcanaAdditions = !arcanaOff && input.stageId !== 'eudaimoniamachine'
+  if (arcanaAdditions && input.inverse) {
     arcanaParts.push({
-      label: 'Inverse Mode', add: true,
+      label: 'Inverse Mode',
+      add: true,
       value: 1,
       kind: 'mode',
       detail: 'The Merchant sells one Arcana for 20,000 gold — and another one every 30-minute cycle in Endless Mode.',
     })
   }
-  if (owns('darkana6')) {
+  if (arcanaAdditions && input.inverse && input.endless) {
+    arcanaParts.push({
+      label: 'Inverse + Endless',
+      add: true,
+      value: UNLIMITED_ARCANAS,
+      kind: 'mode',
+      detail: 'In Endless Mode the Merchant returns every 30-minute cycle with another Arcana for 20,000 gold — repeatable until every unlocked Arcana is collected.',
+    })
+  }
+  if (arcanaAdditions && owns('darkana6')) {
     arcanaParts.push({
       label: 'VI - Moonlight Bolero',
       value: UNLIMITED_ARCANAS,
       kind: 'item',
-      itemId: 'darkana6', add: true,
+      itemId: 'darkana6',
+      add: true,
       detail: 'Dark-chest bosses can drop Arcana Chests all run long (10% per minute, 5% once you are at the cap) — treated as unlimited. Their Dark Chests can also hold a new passive beyond your six slots.',
     })
   }
@@ -244,6 +281,52 @@ export function computeLimitsWith(input: LimitInputs): Limits {
   }
   if (owns('candybox') || owns('candybox_')) {
     notes.push('Candybox is a single-use weapon selector: the weapon you choose is added beyond your six picks (Super Candybox II Turbo does the same for an evolved weapon). The planner treats it like the weapon it becomes.')
+  }
+
+  /* Fixed Arma Dio stage spawns: random extra passives, so a note instead of a slot count. */
+  const ARMA_DIO_STAGES: Record<string, number> = { galuga: 3, castlevania: 4, mazerella: 1, redmoonmanor: 1, lab: 1 }
+  const armaDio = input.stageId ? ARMA_DIO_STAGES[input.stageId] : undefined
+  if (armaDio) notes.push(`This stage has ${armaDio} Arma Dio spawn${armaDio > 1 ? 's' : ''} — each grants a random extra passive beyond your six slots.`)
+
+  /* Characters whose level-up kit can exceed the weapon cap (4th options, spawning chests…). */
+  const CHARACTER_NOTES: Record<string, string> = {
+    cornell5: 'Cornell is offered any Custos weapon he lacks as a guaranteed 4th level-up option, even at 6 weapons — it can exceed the weapon cap until Trinum Custodem is formed.',
+    juste: 'Until level 7 Juste is offered Belnades’ Spellbook as a 4th level-up option regardless of whether the weapon slots are full.',
+    hughbaldwin: 'Hugh Baldwin may get Coat of Arms as a 4th level-up option repeatedly until level 15 (the wiki does not say whether this bypasses the weapon cap).',
+    barlowe: 'Up to level 11 Barlowe receives Ebony Diabologue as a guaranteed 4th level-up option (the wiki does not say how it interacts with a full weapon bar).',
+    youngmariarenard: 'Young Maria Renard’s fixed 4th level-up options (Peachone, then Ebony Wings, then Familiar Forge) ignore whether a weapon slot is free — they can push past 6 weapons. Familiar Forges use no player slots.',
+    hector5: 'Hector is offered a Familiar Forge every 7 levels (up to 16) regardless of the weapon cap; Familiars use no player slots.',
+    ziappuntabelpaese: 'Golden Treasure Chests from Zi’Appunta’s special light sources drop weapons as stage items — they can be picked up beyond the 6-weapon cap.',
+  }
+  if (characterId && CHARACTER_NOTES[characterId]) notes.push(CHARACTER_NOTES[characterId])
+
+  /* Co-op party rules beyond the slot count. */
+  if (players > 1) {
+    notes.push('Co-op / Party Mode: Arcana picks are shared by the whole party, and the stage-select “Share Passives” option lets partners supply passives for evolutions (no extra slots).')
+  }
+
+  /* Survarot cards: Zi'Assunta's GALActic card and any FOIL card with the gold skill grant passive slots by gold. */
+  if (characterId === 'assunta' || characterId === 'secretinodagsson') {
+    notes.push(
+      characterId === 'secretinodagsson'
+        ? 'Secretino Dagsson unlocks Survarot drafts for any character (Survarocchi relic needed). A GALActic Zi’Assunta card or FOIL card with the gold skill grants +1 passive slot at 2.5k, 7.5k and 15k gold, then every 15k gold — gold-based, so not counted as slots here.'
+        : 'Zi’Assunta’s GALActic Survarot card grants +1 passive slot at 2.5k, 7.5k and 15k gold, then every 15k gold (Survarots must be enabled). A FOIL card with the gold skill does the same — gold-based, so not counted as slots here.',
+    )
+  }
+
+  /* Tiragisú leaves the inventory once its Revives are spent. */
+  if (owns('revival')) {
+    notes.push('Tiragisú’s passive slot is freed once both of its Revives are spent (it leaves your inventory). The planner keeps it as a normal passive slot while it is equipped.')
+  }
+
+  /* Astral Stair keeps Random Events on by default; the event can hand out an extra passive or a Candybox. */
+  if (input.stageId === 'astral') {
+    notes.push('Astral Stair keeps Random Events switched on: a random Free Passive event can hand out a passive beyond your six slots, and a Candybox event can hand out a Candybox (chance-based, not counted).')
+  }
+
+  /* Stages whose Arcana bosses come earlier (still one Arcana pick each, so the pick count stays 3+). */
+  if (input.stageId && ['bosses', 'batcountry', 'bridge'].includes(input.stageId)) {
+    notes.push('On this stage the Arcana bosses appear at 5:00 and 10:00 instead of 11:00 and 21:00 — the number of Arcana picks is unchanged.')
   }
 
   return {

@@ -42,7 +42,7 @@ function lookup(name, section, kinds) {
   const alias = aliasesBy[section]?.get(key)
   if (alias) return alias
   for (const kind of kinds) {
-    const hit = (byKind[kind] ?? []).find((item) => norm(item.name) === key)
+    const hit = (byKind[kind] ?? []).find((item) => norm(item.name) === key || (item.fullName && norm(item.fullName) === key))
     if (hit) return hit.id
   }
   return null

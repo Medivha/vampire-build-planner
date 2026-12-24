@@ -39,6 +39,9 @@ const TONE: Record<FitKind, FitTone> = {
   'character-kit': 'blue',
 }
 
+/** Recipe completions that cannot be done with the current slots sort after every possible pick. */
+const BLOCKED_PENALTY = 50
+
 export type FitTab = 'weapons' | 'passives' | 'arcanas' | 'characters' | 'stages'
 
 export interface FitGroup {
@@ -98,7 +101,9 @@ export function computeFits(index: DatasetIndex, build: BuildState, evaluation: 
           ? `Finishes ${result}: its recipe needs ${missingNames.join(' + ')}, which comes from this base weapon. Clicking ${result} in the build slots is not needed — adding this weapon (and the rest of the chain) completes it.`
           : `Finishes ${result}: you already have the rest of its recipe — ${missingNames.length === 1 ? 'only' : 'still missing'} ${missingNames.filter((n) => n !== name(weaponId)).join(' + ') || 'this'}.${blockedNote}`,
         tone: TONE.completes,
-        strength: additions, // a recipe that only lacks this one item sorts first
+        /* Most → least relevant: recipes that only lack this one item come first, then recipes
+           that still need other items; recipes that cannot be completed right now go last. */
+        strength: additions * 10 + status.missingTotal + (plan.possible ? 0 : BLOCKED_PENALTY),
       })
     }
 
@@ -115,7 +120,7 @@ export function computeFits(index: DatasetIndex, build: BuildState, evaluation: 
             : `${name(passiveId)} comes from the recipe chain that leads to ${result}`
         }.${blockedNote}`,
         tone: TONE.completes,
-        strength: additions,
+        strength: additions * 10 + status.missingTotal + (plan.possible ? 0 : BLOCKED_PENALTY),
       })
     }
   }
@@ -231,9 +236,25 @@ export function primaryGroup(tab: FitTab, reasons: FitReason[]): FitKind {
   return reasons[0]?.kind ?? 'completes'
 }
 
-/** Sorting strength of an item inside a group: the best (lowest) strength among its reasons. */
-export function fitStrength(reasons: FitReason[]): number {
-  return Math.min(...reasons.map((reason) => reason.strength))
+/** Sorting strength of an item inside a group: the best (lowest) strength among its reasons
+ *  for that group. Lower = more relevant, so ascending order is most → least relevant. */
+export function fitStrength(reasons: FitReason[], kind?: FitKind): number {
+  const pool = kind ? reasons.filter((reason) => reason.kind === kind) : reasons
+  return Math.min(...(pool.length > 0 ? pool : reasons).map((reason) => reason.strength))
+}
+
+/**
+ * Orders the ids of ONE fit group from most to least relevant: e.g. a recipe that only
+ * lacks this item (11) before one that also needs another item (22), before a recipe that
+ * cannot be completed right now (61+). Ties keep the caller's catalogue order.
+ */
+export function sortFitIds(tab: FitTab, ids: string[], fits: FitMap): string[] {
+  const strength = (id: string) => {
+    const reasons = fits.get(id)
+    if (!reasons || reasons.length === 0) return Number.POSITIVE_INFINITY
+    return fitStrength(reasons, primaryGroup(tab, reasons))
+  }
+  return [...ids].sort((a, b) => strength(a) - strength(b))
 }
 
 /**

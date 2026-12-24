@@ -2,7 +2,7 @@
 import datasetJson from '../src/data/dataset.json'
 import gifs from '../src/data/gifs.json'
 import { createIndex } from '../src/lib/dataset'
-import { computeFits, fitItemsForTab, fitStrength, primaryGroup, weaponNeedCaption, type FitMap } from '../src/lib/fits'
+import { computeFits, fitItemsForTab, fitStrength, primaryGroup, sortFitIds, weaponNeedCaption, type FitMap, type FitReason } from '../src/lib/fits'
 import { evaluate } from '../src/lib/engine'
 import type { BuildState, Dataset } from '../src/lib/types'
 
@@ -28,7 +28,7 @@ describe('"Fits my build" reasons', () => {
     expect(reason.detail).toMatch(/Finishes Bloody Tear/)
     expect(reason.detail).toMatch(/Hollow Heart/)
     expect(reason.tone).toBe('gold')
-    expect(fitStrength([reason])).toBe(1) // only this one item is missing
+    expect(fitStrength([reason])).toBe(11) // only this one item is missing (10 * 1 addition + 1 missing)
 
     // Hellfire's Spinach is not flagged max-level on the wiki; Carnagon Heart's Spinach is.
     const hellfire = fitsFor({ weapons: ['firewand'] })
@@ -79,12 +79,13 @@ describe('"Fits my build" reasons', () => {
 
   it('sorts closer completions first (one missing item before two)', () => {
     // Whip picked: Bloody Tear is missing only Hollow Heart (strength 1); nothing else shares Whip.
-    const one = fitsFor({ weapons: ['whip', 'firewand'] }) // health → Bloody Tear (1), might → Hellfire (1)
-    expect(fitStrength(one.get('health')!)).toBe(1)
-    expect(fitStrength(one.get('might')!)).toBe(1)
-    // Hollow Heart alone: Bloody Tear misses only Whip (1); Big Fuzzy Fist misses Claw + Weapon Power-Up (2)
+    const one = fitsFor({ weapons: ['whip', 'firewand'] }) // health → Bloody Tear (11), might → Hellfire (11)
+    expect(fitStrength(one.get('health')!)).toBe(11)
+    expect(fitStrength(one.get('might')!)).toBe(11)
+    // Hollow Heart alone: Bloody Tear misses only Whip (11); Big Fuzzy Fist misses Claw + Weapon Power-Up (22)
     const two = fitsFor({ passives: ['health'] })
-    expect(fitStrength(two.get('whip')!)).toBe(1)
+    expect(fitStrength(two.get('whip')!)).toBe(11)
+    expect(fitStrength(two.get('claw')!)).toBe(22)
     expect(fitStrength(two.get('claw')!)).toBeGreaterThan(fitStrength(two.get('whip')!))
   })
 
@@ -146,6 +147,34 @@ describe('"Fits my build" reasons', () => {
     // hidden stage relics never appear in the passive fits
     const withRings = fitsFor({ weapons: ['lancet'] })
     expect(fitItemsForTab(withRings, index, 'passives').has('ring1')).toBe(false)
+  })
+
+  it('orders a group from most to least relevant: one-missing recipe, then more missing, then blocked', () => {
+    // Hollow Heart alone: Whip finishes Bloody Tear (11); Claw still needs Claw + Weapon Power-Up (22)
+    const simple = fitsFor({ passives: ['health'] })
+    expect(sortFitIds('weapons', ['claw', 'whip'], simple)).toEqual(['whip', 'claw'])
+
+    // A recipe that cannot be completed right now is flagged and penalised by 50, so it sorts
+    // behind possible completions: with a full weapon bar, Hollow Heart + Bloody Tear waits for a
+    // Whip that has no free slot (11 + 50 = 61), while Spinach can still finish Hellfire (11).
+    const full = fitsFor({ weapons: ['knife', 'axe', 'garlic', 'cross', 'magicwand', 'firewand'], passives: ['health'] })
+    const might = full.get('might')!.find((r) => r.kind === 'completes')!
+    const whip = full.get('whip')!.find((r) => r.kind === 'completes')!
+    expect(might.strength).toBe(11)
+    expect(whip.strength).toBe(61)
+    expect(whip.detail).toMatch(/Not completable right now/)
+    const withBlocked: FitMap = new Map(full)
+    withBlocked.set('zzz', [{ kind: 'completes', label: '→ Blocked', detail: '', tone: 'gold', strength: 99 }])
+    expect(sortFitIds('passives', ['zzz', 'might'], withBlocked)).toEqual(['might', 'zzz'])
+    expect(sortFitIds('weapons', ['zzz', 'whip'], withBlocked)).toEqual(['whip', 'zzz'])
+
+    // fitStrength can be scoped to the group an item is shown in (ignores a stronger reason elsewhere)
+    const mixed: FitReason[] = [
+      { kind: 'completes', label: '→ X', detail: '', tone: 'gold', strength: 22 },
+      { kind: 'arcana-empowers', label: 'Boosted by I', detail: '', tone: 'violet', strength: 20 },
+    ]
+    expect(fitStrength(mixed)).toBe(20)
+    expect(fitStrength(mixed, 'completes')).toBe(22)
   })
 
   it('does not suggest items that are already owned or fixed', () => {

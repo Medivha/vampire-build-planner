@@ -323,7 +323,13 @@ const HIDDEN_EXTRAS = {
   syuuto: ['muramasa'],
 }
 
-function characterName(c) {
+/** In-game style short name: prefix + name ("Antonio", "Yatta Cavallo", "Unblinded Imelda"). */
+function characterShortName(c) {
+  return clean([c.prefix, c.name].filter(Boolean).join(' '))
+}
+
+/** Full name for hover cards and search ("Antonio Belpaese", "Retired Poe Ratcho"). */
+function characterFullName(c) {
   return clean([c.prefix, c.name, c.surname].filter(Boolean).join(' '))
 }
 
@@ -341,9 +347,14 @@ for (const c of fork.characters) {
     starts = starts.filter((id) => id !== 'candybox')
     wildcardStarter = 'candybox'
   }
+  /* Short display name vs full name (hover / search). */
+  const override = mechanics.characterNames?.[c.id]
+  const name = override?.name ?? characterShortName(c)
+  const fullName = override ? (override.fullName ?? override.name) : characterFullName(c)
   addItem({
     id: c.id,
-    name: characterName(c),
+    name,
+    fullName: fullName !== name ? fullName : undefined,
     kind: 'character',
     dlc: dlcOf(c),
     description: clean(c.description),
@@ -354,7 +365,8 @@ for (const c of fork.characters) {
     wildcardStarter,
   })
   forkCharacterNameToId.set(norm(c.name), c.id)
-  forkCharacterNameToId.set(norm(characterName(c)), c.id)
+  forkCharacterNameToId.set(norm(characterShortName(c)), c.id)
+  forkCharacterNameToId.set(norm(characterFullName(c)), c.id)
 }
 
 /* 1.17 characters were added by the generic additions loop above. */
@@ -363,6 +375,7 @@ const characterByName = new Map()
 for (const item of items) {
   if (item.kind !== 'character') continue
   characterByName.set(norm(item.name), item.id)
+  if (item.fullName) characterByName.set(norm(item.fullName), item.id)
 }
 
 /* --------------------------------------------------------- stages */
@@ -401,6 +414,7 @@ for (const [characterId, starts] of Object.entries(mechanics.startOverrides ?? {
   else character.starts = starts.filter((id) => byId.has(id))
 }
 for (const [characterId, add] of Object.entries(mechanics.freeItemsAdd ?? {})) {
+  if (characterId.startsWith('_')) continue
   const character = byId.get(characterId)
   if (!character || character.kind !== 'character') fail(`mechanics.freeItemsAdd: unknown character ${characterId}`)
   else {
@@ -408,6 +422,12 @@ for (const [characterId, add] of Object.entries(mechanics.freeItemsAdd ?? {})) {
     character.freeItems = [...new Set([...before, ...add.filter((id) => byId.has(id))])]
     if (character.freeItems.length === 0) delete character.freeItems
   }
+}
+for (const [characterId, add] of Object.entries(mechanics.spawnedAdd ?? {})) {
+  if (characterId.startsWith('_')) continue
+  const character = byId.get(characterId)
+  if (!character || character.kind !== 'character') fail(`mechanics.spawnedAdd: unknown character ${characterId}`)
+  else character.spawned = [...new Set([...(character.spawned ?? []), ...add.filter((id) => byId.has(id))])]
 }
 for (const id of Object.keys(mechanics.arcanePicks ?? {})) {
   if (id.startsWith('_')) continue
@@ -607,10 +627,21 @@ for (const item of items) {
 
 /* Every item referenced by characters/stages/arcanas must still exist. */
 for (const item of items) {
-  for (const field of ['starts', 'freeItems', 'pickups', 'boosts']) {
+  for (const field of ['starts', 'freeItems', 'pickups', 'boosts', 'spawned']) {
     for (const id of item[field] ?? []) if (!byId.has(id)) fail(`${item.id}.${field} references unknown ${id}`)
   }
 }
+
+/* Characters are emitted in the wiki's character-list order (same as the in-game roster). */
+const characterOrder = readJson('data-src/character-order.json')
+const characterPosition = new Map(characterOrder.map((id, i) => [id, i]))
+for (const item of items) {
+  if (item.kind === 'character' && !characterPosition.has(item.id)) fail(`character-order.json is missing ${item.id}`)
+}
+const orderedItems = [
+  ...items.filter((item) => item.kind !== 'character'),
+  ...items.filter((item) => item.kind === 'character').sort((a, b) => (characterPosition.get(a.id) ?? 0) - (characterPosition.get(b.id) ?? 0)),
+]
 
 if (problems.length) {
   console.error('BUILD FAILED')
@@ -634,7 +665,7 @@ const dataset = {
   dlcs: DLCS,
   /** Character-specific Arcana pick limits (attacks/overrides keyed by character id). */
   arcanePicks: Object.fromEntries(Object.entries(mechanics.arcanePicks ?? {}).filter(([key]) => !key.startsWith('_'))),
-  items,
+  items: orderedItems,
   recipes: recipes.map((r) => {
     const out = { ...r }
     delete out.section

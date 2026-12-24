@@ -587,6 +587,98 @@ h5 {
   background: rgba(255, 255, 255, 0.07);
 }
 
+/* run set-up section inside the build panel */
+.run-section {
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+}
+.run-state {
+  font-size: 9.4px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.run-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+.run-row-split {
+  flex-wrap: wrap;
+}
+.run-max {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+}
+.run-label {
+  font-size: 10.6px;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.seg-sm .seg-btn {
+  height: 25px;
+  font-size: 10.6px;
+  border-radius: 7px;
+  padding: 0 4px;
+}
+.run-select {
+  height: 25px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(8, 7, 14, 0.6);
+  color: var(--text);
+  font: inherit;
+  font-size: 10.8px;
+  font-weight: 600;
+  padding: 0 4px 0 8px;
+  cursor: pointer;
+}
+.run-toggles {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+.run-chip {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 10.4px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s, background 0.15s, border-color 0.15s;
+}
+.run-chip:hover:not(:disabled) {
+  color: var(--text);
+  border-color: rgba(231, 195, 104, 0.4);
+}
+.run-chip.is-on {
+  color: #0e2a18;
+  background: linear-gradient(180deg, #a8f0be, #57c97e);
+  border-color: transparent;
+}
+.run-chip:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+.run-section .run-hint {
+  margin: 6px 0 0;
+  font-size: 10.2px;
+  line-height: 1.4;
+  color: var(--dim);
+}
+
 .dlc-quick {
   display: flex;
   gap: 8px;
@@ -737,7 +829,7 @@ h5 {
   padding: 10px 12px 4px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 7px;
 }
 .bp-head {
   display: flex;
@@ -2623,6 +2715,14 @@ h5 {
   line-height: 1.15;
   color: var(--gold-2);
   letter-spacing: 0.02em;
+}
+.item-card-fullname {
+  margin-top: 1px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  line-height: 1.25;
 }
 .item-card-badges {
   display: flex;

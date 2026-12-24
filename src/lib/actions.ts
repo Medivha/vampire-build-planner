@@ -17,8 +17,8 @@ export type BuildAction =
   /** Remove the base ingredients of a recipe that are removable. */
   | { type: 'removeRecipe'; resultId: string }
   | { type: 'addMany'; weapons?: string[]; passives?: string[]; arcanas?: string[] }
-  /** Change the run set-up: party size (2–4 players) and/or Inverse Mode. */
-  | { type: 'setRunMode'; players?: 1 | 2 | 3 | 4; inverse?: boolean }
+  /** Change the run set-up: party size (2–4 players), Inverse / Endless Mode, Arcanas toggle, Mindbender weapon cap. */
+  | { type: 'setRunMode'; players?: 1 | 2 | 3 | 4; inverse?: boolean; endless?: boolean; noArcanas?: boolean; weaponLimit?: number }
   | { type: 'reset' }
   | { type: 'load'; build: BuildState }
 
@@ -41,6 +41,9 @@ function clone(build: BuildState): BuildState {
     arcanas: [...build.arcanas],
     players: build.players && build.players > 1 ? build.players : undefined,
     inverse: build.inverse || undefined,
+    endless: build.endless || undefined,
+    noArcanas: build.noArcanas || undefined,
+    weaponLimit: build.weaponLimit && build.weaponLimit < 6 ? build.weaponLimit : undefined,
   }
 }
 
@@ -94,22 +97,43 @@ export function applyBuildAction(index: DatasetIndex, current: BuildState, actio
       return { build: clone(action.build), notice: info('Build loaded.', 'good') }
 
     case 'reset':
-      /* Clear the build but keep the run set-up (party size / Inverse Mode). */
-      return { build: { weapons: [], passives: [], arcanas: [], players: current.players, inverse: current.inverse }, notice: info('Build cleared.') }
+      /* Clear the build but keep the run set-up (party size, modes, weapon cap). */
+      return {
+        build: {
+          weapons: [],
+          passives: [],
+          arcanas: [],
+          players: current.players,
+          inverse: current.inverse,
+          endless: current.endless,
+          noArcanas: current.noArcanas,
+          weaponLimit: current.weaponLimit,
+        },
+        notice: info('Build cleared.'),
+      }
 
     case 'setRunMode': {
       const next = clone(current)
       if (action.players !== undefined) next.players = action.players > 1 ? action.players : undefined
-      if (action.inverse !== undefined) next.inverse = action.inverse || undefined
+      if (action.inverse !== undefined) {
+        next.inverse = action.inverse || undefined
+        if (!next.inverse) next.endless = undefined
+      }
+      if (action.endless !== undefined) next.endless = action.endless && next.inverse ? true : undefined
+      if (action.noArcanas !== undefined) next.noArcanas = action.noArcanas || undefined
+      if (action.weaponLimit !== undefined) {
+        const limit = Math.floor(action.weaponLimit)
+        next.weaponLimit = limit >= 1 && limit <= 5 ? limit : undefined
+      }
       const { build, dropped } = clampBuild(index, next)
       const players = build.players && build.players > 1 ? build.players : 1
-      const setup = `${players > 1 ? `${players}-player co-op — each player gets ${COOP_SLOTS[players]} weapon and passive slots` : 'Solo run'}${build.inverse ? ' · Inverse Mode (Merchant sells an extra Arcana)' : ''}`
+      const parts: string[] = [players > 1 ? `${players}-player co-op (${COOP_SLOTS[players]} weapon & passive slots each)` : 'Solo']
+      if (build.weaponLimit) parts.push(`max ${build.weaponLimit} weapons`)
+      if (build.inverse) parts.push(build.endless ? 'Inverse + Endless' : 'Inverse Mode')
+      if (build.noArcanas) parts.push('Arcanas off')
       return {
         build,
-        notice: info(
-          `Run setup: ${setup}.${dropped.length ? ` Dropped ${dropped.length} pick(s) that no longer fit.` : ''}`,
-          dropped.length ? 'warn' : 'good',
-        ),
+        notice: info(`Run set-up: ${parts.join(' · ')}.${dropped.length ? ` Dropped ${dropped.length} pick(s) that no longer fit.` : ''}`, dropped.length ? 'warn' : 'good'),
       }
     }
 
