@@ -1,0 +1,1876 @@
+﻿{{External|vc}}
+{{ToC|right}}
+'''Version history''' documents key major content updates in a concise listing. For a complete update history, see [[Updates]].
+
+==Patch 1.17 (Biggus Discus) - 15 December 2026==
+Update: [[Updates/FINAL UPDATE|FINAL UPDATE]]<br>
+Patch notes: [[Updates/1.17.127 Changelog|1.17.127 Changelog]]
+<br>
+<br>
+Content added in version 1.17:
+
+'''2 New [[Characters|Characters]]''':
+* {{slink|Amberborne}}
+* {{slink|Cannone Ladonna}}
+
+'''3 New [[Weapons|Weapons]]''':
+* {{slink|Mart-Hello}}
+* {{slink|Garneton}}
+* {{slink|Vergamena}}
+
+'''3 New [[Evolutions|Evolutions]]''':
+* {{slink|Hammer-Dah}}, evolution of the Mart-Hello.
+* {{slink|Carnagon Heart}}, evolution of the Garneton.
+* {{slink|One Disserting Angel}}, evolution of the Vergamena.
+
+'''5 New [[Gifts|Gifts]]''':
+* {{slink|Amimic}}
+* {{slink|Amimic Apollo}}
+* {{slink|Amimic Hephaestus}}
+* {{slink|Amimic Omega}}
+* {{slink|Amimic Valkyrie}}
+
+'''1 New [[PowerUps|PowerUp]]''':
+* {{slink|Fever}}
+
+'''4 New [[Relics|Relics]]''':
+* {{slink|Biggus Discus Map}}
+* {{slink|MP Shout}}
+* {{slink|Antipyretic}}
+* {{slink|Chaos Jet}}
+
+'''3 New [[Arcanas|Darkanas]]''':
+* [[File:Icon-Colorful Wall.png|width=24x24|link=Colorful Wall (VII)]] [[Colorful Wall (VII)|Colorful Wall]]
+* [[File:Icon-Jaws of a Golden Sky.png|width=24x24|link=Jaws of a Golden Sky (XIV)]] [[Jaws of a Golden Sky (XIV)|Jaws of a Golden Sky]]
+* [[File:Icon-Everything to Lose.png|width=24x24|link=Everything to Lose (XV)]] [[Everything to Lose (XV)|Everything to Lose]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Biggus Discus}}
+
+'''2 New [[Secrets|Secrets]]''':
+* {{slink|Real Trio}}
+* {{slink|Baron Husker}}
+
+'''2 New [[Music]] Tracks''':
+* [[File:Music-The Peen of Glory.png|width=24x24|link=The Peen of Glory]] [[The Peen of Glory]]
+* [[File:Music-Ok The Character Is Right.png|width=24x24|link=Ok The Character Is Right]] [[Ok The Character Is Right]]
+
+'''12 New [[Achievements]]''':
+* [[File:Achieve-Amberborne.jpg|width=24x24|link=]] '''EXTRA: Amberborne''': Survive 20 minutes in Biggus Discus.
+* [[File:Achieve-Mart-Hello.jpg|width=24x24|link=]] '''EXTRA: Mart-Hello''': Get Mart-Hello to Level 7.
+* [[File:Achieve-Amimic.jpg|width=24x24|link=]] '''EXTRA: Amimic''': Find an Amimic in Biggus Discus.
+* [[File:Achieve-Biggus Discus.jpg|width=24x24|link=]] '''EXTRA: Biggus Discus''': Find 40 Gilded Clovers.
+* [[File:Achieve-Antipyretic.jpg|width=24x24|link=]] '''EXTRA: Antipyretic''': Find the Antipyretic in Biggus Discus.
+* [[File:Achieve-MP Shout.jpg|width=24x24|link=]] '''EXTRA: MP Shout''': Find the MP Shout in Biggus Discus.
+* [[File:Achieve-Garneton.jpg|width=24x24|link=]] '''EXTRA: Garneton''': Defeat 1999 self-destructing enemies.
+* [[File:Achieve-Cannone Ladonna.jpg|width=24x24|link=]] '''EXTRA: Cannone Ladonna''': Evolve the Garneton.
+* [[File:Achieve-Hammer-Dah.jpg|width=24x24|link=]] '''EXTRA: Hammer-Dah''': Evolve the Mart-Hello.
+* [[File:Achieve-Colorful Wall.jpg|width=24x24|link=]] '''EXTRA: VII - Colorful Wall''': Deal a total of 1000000 damage with Cannone Ladonna's times explosions.
+* [[File:Achieve-Jaws of a Golden Sky.jpg|width=24x24|link=]] '''EXTRA: XIV - Jaws of a Golden Sky''': Remain invulnerable for 30 seconds with Amberborne.
+* [[File:Achieve-Everything to Lose.jpg|width=24x24|link=]] '''EXTRA: XV - Everything to Lose''': Find the Haunted Treasury in Moongoright and raid it for 1000000 coins.
+
+'''Misc''':
+* [[CUSTOM characters]]
+
+==Patch 1.16 - 28 August 2026==
+Patch notes: [[Updates/Legacy_of_the_Bloodmoon_is_out_now!|Legacy of the Bloodmoon is out now!]]
+<br>
+<br>
+Content added in version 1.16:
+
+'''1 New [[Expansions|Expansion]]''':
+* {{slink|Malice Bloodmoon|link=Legacy of the Bloodmoon|dlc=bm}}
+
+==Patch 1.15 (The Wet One) - 6 June 2026==
+Patch notes: [[Updates/Vampire Survivors: Legacy of the Bloodmoon is coming this summer!|Vampire Survivors: Legacy of the Bloodmoon is coming this summer!]]
+<br>
+<br>
+Content added in version 1.15:
+
+'''2 New [[Characters|Characters]]''':
+* {{slink|Para Kooleo}}
+* {{slink|Big Troubler}}
+
+'''7 New [[Weapons|Weapons]]''':
+* {{slink|Penshin Fatcha}} ({{slink|Tonno Subito}}, {{slink|Tonnado}}, {{slink|Tonn'omoto}}, {{slink|Tonn'oddeeo}}, {{slink|Tonne}}, {{slink|Unsurpassed}})
+* {{slink|Unearthly Bolt}}
+
+'''2 New [[Evolutions|Evolutions]]''':
+* {{slink|Miracle of Multiplication}}, evolution of the Penshin Fatcha.
+* {{slink|Spirit Disturbance}}, evolution of the Unearthly Bolt.
+
+'''1 New [[Pickups|Pickup]]''':
+* {{slink|Survarocchi|txt=Survarot|link=Survarot}}
+
+'''2 New [[Relics|Relics]]''':
+* {{slink|Green Eyes Vizard}}
+* {{slink|Survarocchi}}
+
+'''3 New [[Arcanas|Darkanas]]''':
+* [[File:Icon-Stake to Your Heart.png|width=24x24|link=Stake to Your Heart (0)]] [[Stake to Your Heart (0)|Stake to Your Heart]]
+* [[File:Icon-Edge of the Earth.png|width=24x24|link=Edge of the Earth (VIII)]] [[Edge of the Earth (VIII)|Edge of the Earth]]
+* [[File:Icon-Heir of Fate.png|width=24x24|link=Heir of Fate (XIX)]] [[Heir of Fate (XIX)|Heir of Fate]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|The Lycaeum}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Enemahs}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Murder on the Seafloor.png|width=24x24|link=Murder on the Seafloor]] [[Murder on the Seafloor]]
+
+'''10 New [[Achievements]]''':
+* [[File:Achieve-Kooleo.jpg|width=24x24|link=]] '''EXTRA: Para Kooleo''': Survive 20 minutes in The Lycaeum.
+* [[File:Achieve-The Lycaeum.jpg|width=24x24|link=]] '''EXTRA: The Lycaeum''': Find 50 Vacuums.
+* [[File:Achieve-Green Eyes Vizard.jpg|width=24x24|link=]] '''EXTRA: Green Eyes Vizard''': Find and buy the Green Eyes Vizard in The Lycaeum.
+* [[File:Achieve-Unearthly Bolt.jpg|width=24x24|link=]] '''EXTRA: Unearthly Bolt''': Defeat 1 Bat Dragon.
+* [[File:Achieve-Troubler.jpg|width=24x24|link=]] '''EXTRA: Big Troubler''': Evolve the Unearthly Bolt.
+* [[File:Achieve-Penshin Fatcha.jpg|width=24x24|link=]] '''EXTRA: Penshin Fatcha''': Evolve the Penshin Fatcha.
+* [[File:Achieve-Stake to Your Heart.jpg|width=24x24|link=]] '''EXTRA: 0 - Stake to Your Heart''': Defeat a Bat Dragon with Big Troubler while using the Game Killer Arcana.
+* [[File:Achieve-Edge of the Earth.jpg|width=24x24|link=]] '''EXTRA: VIII - Edge of the Earth''': Trigger a Lavatrix Machina with Para Kooleo.
+* [[File:Achieve-Heir of Fate.jpg|width=24x24|link=]] '''EXTRA: XIX - Heir or Fate''': Survive 15 min in Inverse Boss Rash with Random Events and Random Level Ups.
+* [[File:Achieve-Survarocchi.jpg|width=24x24|link=]] '''EXTRA: Survarocchi''': Find and buy the Survarocchi in The Lycaeum.
+
+==Patch 1.14 - 28 October 2025==
+Patch notes: [[Updates/Vampire Survivors: Ante Chamber out now, for free!|Vampire Survivors: Ante Chamber out now, for free!]]
+<br>
+<br>
+Content added in version 1.14:
+
+'''2 New [[Characters|Characters]]''':
+* {{slink|Chula-Reh}}
+* {{slink|Zi'Appunta Belpaese}}
+
+'''2 New [[Weapons|Weapons]]''':
+* {{slink|Magi-Stone}}
+* {{slink|Ammo Appalate}}
+
+'''3 New [[Evolutions|Evolutions]]''':
+* {{slink|Kyra-Stones}}, evolution of the Magi-Stone.
+* {{slink|Gunastrophe}}, evolution of the Ammo Appalate.
+* {{slink|Carrozza!}}, evolution of the Carréllo.
+
+'''1 New [[Passive items|Passive Weapon]]''':
+* {{slink|Karoma's Mana}}
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Preserve.png|width=24x24|link=Preserve]] [[Preserve]]
+
+'''1 New [[Pickups|Pickup]]''':
+* {{slink|Rerollo}}
+
+'''3 New [[Relics|Relics]]''':
+* {{slink|Masquerade}}
+* {{slink|Chaos Lazulia}}
+* {{slink|Wax Fetish}}
+
+'''3 New [[Arcanas|Darkanas]]''':
+* [[File:Icon-Pale Diamond Incursion.png|width=24x24|link=Pale Diamond Incursion (V)]] [[Pale Diamond Incursion (V)|Pale Diamond Incursion]]
+* [[File:Icon-Call of a Mad Moon.png|width=24x24|link=Call of a Mad Moon (XIII)]] [[Call of a Mad Moon (XIII)|Call of a Mad Moon]]
+* [[File:Icon-Victorian Horror.png|width=24x24|link=Victorian Horror (XVIII)]] [[Victorian Horror (XVIII)|Victorian Horror]]
+
+'''2 New [[Stages|Stages]]''':
+* {{StageNavEntry|Westwoods}}
+* {{StageNavEntry|Mazerella}}
+
+'''1 New [[Adventures|Adventure]]''':
+* {{slink|Alucard|txt=Ode to Castlevania|link=Ode to Castlevania (adventure)|dlc=oc}}
+
+'''4 New [[Secrets|Secrets]]''':
+* {{slink|Secretino Dagsson}}
+* {{slink|Torino}}
+* {{slink|Chaos Rune}}
+* {{slink|Wicked Ruler}}
+
+'''2 New [[Music]] Tracks''':
+* [[File:Music-Killer Squiller.png|width=24x24|link=Killer Squiller]] [[Killer Squiller]]
+* [[File:Music-Dancing Widow.png|width=24x24|link=Dancing Widow]] [[Dancing Widow]]
+
+'''15 New [[Achievements]]''':
+* [[File:Achieve-Mazerella.jpg|width=24x24|link=]] '''EXTRA: Mazerella''': Reach Level 80 in Inverse Dairy Plant.
+* [[File:Achieve-Chula-Reh.jpg|width=24x24|link=]] '''EXTRA: Chula-Reh''': Survive 20 minutes in Westwoods.
+* [[File:Achieve-Magi-Stone.jpg|width=24x24|link=]] '''EXTRA: Magi-Stone''': Get Magi-Stone to Level 7.
+* [[File:Achieve-Karoma's Mana.jpg|width=24x24|link=]] '''EXTRA: Karoma's Mana''': Find a Karoma's Mana in Westwoods.
+* [[File:Achieve-Westwoods.jpg|width=24x24|link=]] '''EXTRA: Westwoods''': Find 23 Little Clovers.
+* [[File:Achieve-Masquerade.jpg|width=24x24|link=]] '''EXTRA: Masquerade''': Find the Masquerade Relic in Westwoods.
+* [[File:Achieve-Preserve.jpg|width=24x24|link=]] '''EXTRA: Preserve''': Find the Wax Fetish in Mazerella.
+* [[File:Achieve-Chaos Lazulia.jpg|width=24x24|link=]] '''EXTRA: Chaos Lazulia''': Find the Chaos Lazulia in Mazerella.
+* [[File:Achieve-Ammo Appalate.jpg|width=24x24|link=]] '''EXTRA: Ammo Appalate''': Defeat a total of 251096 Shooting Enemies.
+* [[File:Achieve-Zi'Appunta.jpg|width=24x24|link=]] '''EXTRA: Zi'Appunta Belpaese''': Evolve the Ammo Appalate.
+* [[File:Achieve-Embrace of Gaea.jpg|width=24x24|link=]] '''EXTRA: Embrace of Gaea''': Evolve the Gaze of Gaea.
+* [[File:Achieve-Kyra-Stones.jpg|width=24x24|link=]] '''EXTRA: Kyra-Stones''': Evolve the Magi-Stone.
+* [[File:Achieve-Pale Diamond Incursion.jpg|width=24x24|link=]] '''EXTRA: V - Pale Diamond Incursion''': Find 10 Gold Treasure Chests in a single run with Zi'Appunta.
+* [[File:Achieve-Call of a Mad Moon.jpg|width=24x24|link=]] '''EXTRA: XIII - Call of a Mad Moon''': Reach +999% Luck with Chula-Reh.
+* [[File:Achieve-Victorian Horror.jpg|width=24x24|link=]] '''EXTRA: XVIII - Victorian Horror''': Survive 30 minutes with no weapons in Inverse Green Acres.
+
+'''1 New [[Expansions|Expansion]]''':
+* {{slink|Jimbo|link=Ante Chamber|dlc=ac}}
+
+'''Misc''':
+* {{slink|Friendship Amulet|txt=Online Co-Op}}
+* {{slink|Survarocchi}}
+
+==Patch 1.13 (The Coop) - 10 April 2025==
+Patch Notes: [[Updates/Vampire_Survivors:_Emerald_Diorama_is_free_and_out_now|Vampire Survivors: Emerald Diorama is free and out now]]
+<br>
+<br>
+Content added in version 1.13:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Gazebo|link=Gazebo}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Gaze of Gaea|link=Gaze of Gaea}}
+
+'''1 New [[Evolution]]''':
+* {{slink|Embrace of Gaea|link=Embrace of Gaea}}, evolution of the Gaze of Gaea.
+
+'''1 New [[Passive items|Passive Weapon]]''':
+* {{slink|Parm Aegis|link=Parm Aegis}}
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Seal All.png|width=24x24|link=Seal]] [[Seal|Seal All]]
+
+'''1 New [[Pickups|Pickup]]''':
+* {{slink|Sorbetto|link=Sorbetto}}
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Roast Chicken with a Clock in the Middle}}
+
+'''1 New [[Arcanas|Darkana]]''':
+* [[File:Icon-Hidden Anathema.png|width=24x24|link=Hidden Anathema (III)]] [[Hidden Anathema (III)|Hidden Anathema]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|The Coop}}
+
+'''2 New [[Adventures]]''':
+* {{slink|Reborn She-Moon Eeta|link=To End An Ice Age}}
+* {{slink|Keitha Muort|link=Tides of the Foscari (adventure)|txt=Tides of the Foscari|dlc=tf}}
+
+'''1 New Skin''':
+* {{slink|Reborn She-Moon Eeta|link=She-Moon Eeta|txt=Reborn She-Moon Eeta}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Space Dette|link=Space Dette}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Martes de poncle.png|width=24x24|link=]] [[Martes de poncle]]
+
+'''8 New [[Achievements]]''':
+* [[File:Achieve-Parm Aegis.jpg|width=24x24|link=]] '''EXTRA: Parm Aegis''': Find a Parm Aegis in The Coop.
+* [[File:Achieve-The Coop.jpg|width=24x24|link=]] '''EXTRA: The Coop''': Find 500 [[Floor Chicken|Floor Chickens]].
+* [[File:Achieve-Roast Chicken with a Clock in the Middle.jpg|width=24x24|link=]] '''EXTRA: Game Speed Modifier''': Find the Roast Chicken with a Clock in the Middle at the end of The Coop.
+* [[File:Achieve-Gaze of Gaea.jpg|width=24x24|link=]] '''EXTRA: Gaze of Gaea''': Defeat 0 enemies in The Coop.
+* [[File:Achieve-Seal All.jpg|width=24x24|link=]] '''EXTRA: Seal All''': [[Banish]] 80 or more [[weapons]] in a single run.
+* [[File:Achieve-Gazebo.jpg|width=24x24|link=]] '''EXTRA: Gazebo''': Evolve the Gaze of Gaea.
+* [[File:Achieve-Hidden Anathema.jpg|width=24x24|link=]] '''EXTRA: III - Hidden Anathema''': Eat as much as possible with Gazebo.
+* [[File:Achieve-Reborn She-Moon.jpg|width=24x24|link=]] '''EXTRA: Reborn She-Moon Eeta''': Complete once the adventure To End An Ice Age.
+
+'''1 New [[Expansions|Expansion]]''':
+* {{slink|Diva No. 5|link=Emerald Diorama|dlc=ed}}
+
+==Patch 1.12 (The Castellated One) - 31 October 2024==
+Patch Notes: [[Updates/Vampire_Survivors:_Ode_to_Castlevania_is_out_now!|Vampire Survivors: Ode to Castlevania is out now!]]
+<br>
+<br>
+Content added in version 1.12:
+
+'''2 New [[Passive items|Passive Weapons]] ({{slink|Arma Dio|txt=Preview Mode}} only)''':
+* {{slink|Parm Aegis|link=Parm Aegis}}
+* {{slink|Karoma's Mana|link=Karoma's Mana}}
+
+'''1 New [[Expansions|Expansion]]''':
+* {{slink|Alucard|link=Ode to Castlevania|dlc=oc}}
+
+'''Misc''':
+* {{slink|Magic Banger|txt=Advanced Music Selection}}
+* {{slink|Seal I|txt=MEGA SEAL}}
+* {{slink|Milky Way Map|txt=Pause Map Zoom In/Out}}
+* {{slink|Randomazzo|txt=Pause Menu Arcana Info}}
+
+==Patch 1.11 (The Forbidden One) - 15 August 2024==
+Patch Notes: [[Updates/Patch_1.11:_The_Darkasso|Patch 1.11: The Darkasso]]
+<br>
+<br>
+Content added in version 1.11:
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Darkasso|link=Darkasso}}
+
+'''5 New [[Arcanas|Darkanas]]''':
+* [[File:Icon-Sapphire Mist.png|width=24x24|link=Sapphire Mist (I)]] [[Sapphire Mist (I)|Sapphire Mist]]
+* [[File:Icon-Moonlight Bolero.png|width=24x24|link=Moonlight Bolero (VI)]] [[Moonlight Bolero (VI)|Moonlight Bolero]]
+* [[File:Icon-Hail from the Future.png|width=24x24|link=Hail from the Future (X)]] [[Hail from the Future (X)|Hail from the Future]]
+* [[File:Icon-Crystal Cries.png|width=24x24|link=Crystal Cries (XII)]] [[Crystal Cries (XII)|Crystal Cries]]
+* [[File:Icon-Wandering the Jet Black.png|width=24x24|link=Wandering the Jet Black (XXI)]] [[Wandering the Jet Black (XXI)|Wandering the Jet Black]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Room 1665}}
+
+'''2 New Skins''':
+* {{slink|Unblinded Imelda Belpaese|link=Imelda Belpaese|txt=Unblinded Imelda Belpaese}}
+* {{slink|Retired Poe Ratcho|link=Poe Ratcho|txt=Retired Poe Ratcho}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Bats Bats Bats|link=Bats Bats Bats}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Call of the Bloodmoon.png|width=24x24|link=]] [[Call of the Bloodmoon]]
+
+'''9 New [[Achievements]]''':
+* [[File:Achieve-Room 1665.jpg|width=24x24|link=]] '''EXTRA: Room 1665''': Dare to cast the [[Spells|spell]] "forbiddenbox".
+* [[File:Achieve-Darkasso.jpg|width=24x24|link=]] '''EXTRA: Darkasso''': Be embraced by the darkasso.
+* [[File:Achieve-Sapphire Mist.jpg|width=24x24|link=]] '''EXTRA: I - Sapphire Mist''': Reach a [[Cooldown]] bonus of -85% with [[Space Dude]].
+* [[File:Achieve-Moonlight Bolero.jpg|width=24x24|link=]] '''EXTRA: VI - Moonlight Bolero''': Be embraced by the darkasso.
+* [[File:Achieve-Hail from the Future.jpg|width=24x24|link=]] '''EXTRA: X - Hail from the Future''': Trigger a [[Seraphic Cry|Weird Soul Purifier]] with [[Santa Ladonna]].
+* [[File:Achieve-Crystal Cries.jpg|width=24x24|link=]] '''EXTRA: XII - Crystal Cries''': Trigger a [[Celestial Voulge|Starry Heavens]] with [[She-Moon Eeta]].
+* [[File:Achieve-Wandering the Jet Black.jpg|width=24x24|link=]] '''EXTRA: XXI - Wandering the Jet Black''': Reach 665 [[Max Health]] with [[Bat Robbert]].
+* [[File:Achieve-Unblinded Imelda.jpg|width=24x24|link=]] '''EXTRA: Unblinded Imelda Belpaese''': Complete once the adventure [[World of Light and Dark]].
+* [[File:Achieve-Retired Poe.jpg|width=24x24|link=]] '''EXTRA: Retired Poe Ratcho''': Complete once the adventure [[A Garlic Paradise]].
+
+==Patch 1.10 (The Curious One) - 30 April 2024==
+Patch Notes: [[Updates/Patch_1.10:_Laborratory|Patch 1.10: Laborratory]]
+<br>
+<br>
+Content added in version 1.10:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Santa Ladonna|link=Santa Ladonna}}
+
+'''2 New [[Weapons]]''':
+* {{slink|Santa Javelin|link=Santa Javelin}}
+* {{slink|Arma Dio|link=Arma Dio}}
+
+'''1 New [[Evolution]]''':
+* {{slink|Seraphic Cry|link=Seraphic Cry}}, evolution of the Santa Javelin.
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Seal III.png|width=24x24|link=Seal]] [[Seal|Seal III]]
+
+'''2 New [[Stages]]''':
+* {{StageNavEntry|Laborratory}}
+* {{StageNavEntry|Carlo Cart}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Gyoruntin|link=Gyoruntin}}
+
+'''2 New [[Music]] Tracks''':
+* [[File:Music-Awe of the Unknown.png|width=24x24|link=]] [[Awe of the Unknown]]
+* [[File:Music-Catch you at Carlo's.png|width=24x24|link=]] [[Catch you at Carlo's]]
+
+'''7 New [[Achievements]]''':
+* [[File:Achieve-Santa.jpg|width=24x24|link=]] '''EXTRA: Santa Ladonna''': Survive 20 minutes in Laborratory.
+* [[File:Achieve-Santa Javelin.jpg|width=24x24|link=]] '''EXTRA: Santa Javelin''': Get Santa Javelin to Level 7.
+* [[File:Achieve-Arma Dio.jpg|width=24x24|link=]] '''EXTRA: Arma Dio''': Find an Arma Dio.
+* [[File:Achieve-Laborratory.jpg|width=24x24|link=]] '''EXTRA: Laborratory''': Find 33 [[Rosary|Rosaries]].
+* [[File:Achieve-Carlo Cart.jpg|width=24x24|link=]] '''EXTRA: Carlo Cart''': Deal a total of 25120 damage with the Laborratory Train.
+* [[File:Achieve-Seal.jpg|width=24x24|link=]] '''EXTRA: Seal III''': [[Banish]] 40 or more weapons in a single run.
+* [[File:Achieve-Seraphic Cry.jpg|width=24x24|link=]] '''EXTRA: Seraphic Cry''': Evolve the Santa Javelin.
+<br>
+===Patch 1.10.105 - 9 May 2024===
+Patch Notes: [[Updates/Vampire_Survivors:_Operation_Guns_is_out_now!|Vampire Survivors: Operation Guns is out now!]]
+<br>
+<br>
+Content added in version 1.10.105:
+
+'''1 New [[Expansions|Expansion]]''':
+* {{slink|Bill Rizer|link=Operation Guns|dlc=og}}
+
+==Patch 1.9.0 (The Feely One) - 29 February 2024==
+Patch Notes: [[Updates/Content_Patch_1.9.0:_Space_54|Content Patch 1.9.0: Space 54]]
+<br>
+<br>
+Content added in version 1.9:
+
+'''2 New [[Characters]]''':
+* {{slink|Bat Robbert|link=Bat Robbert}}
+* {{slink|Space Dude|link=Space Dude}}
+
+'''2 New [[Weapons]]''':
+* {{slink|Pako Battiliar|link=Pako Battiliar}}
+* {{slink|Phas3r|link=Phas3r}}
+
+'''2 New [[Evolution|Evolutions]]''':
+* {{slink|Mazo Familiar|link=Mazo Familiar}}, evolution of the Pako Battiliar
+* {{slink|Photonstorm|link=Photonstorm}}, evolution of the Phas3r
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Brave Story|link=Brave Story}}
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Space 54}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Moving the sun and the other stars.png|width=24x24|link=]] [[Moving the sun and the other stars]]
+
+'''7 New [[Achievements]]''':
+* [[File:Achieve-Space Dude.jpg|width=24x24|link=]] '''EXTRA: Space Dude''': Survive 20 minutes in Space 54.
+* [[File:Achieve-Phas3r.jpg|width=24x24|link=]] '''EXTRA: Phas3r''': Get Phas3r to Level 7.
+* [[File:Achieve-Space 54.jpg|width=24x24|link=]] '''EXTRA: Space 54''': Find 5 [[Gold Finger|Gold Fingers]].
+* [[File:Achieve-Brave Story.jpg|width=24x24|link=]] '''EXTRA: Brave Story''': Find the Brave Story at minute 18:00 in Space 54.
+* [[File:Achieve-Pako Battiliar.jpg|width=24x24|link=]] '''EXTRA: Pako Battiliar''': Defeat a total of 161616 bats.
+* [[File:Achieve-Robbert.jpg|width=24x24|link=]] '''EXTRA: Bat Robbert''': Evolve the Pako Battiliar.
+* [[File:Achieve-Photonstorm.jpg|width=24x24|link=]] '''EXTRA: Photonstorm''': Evolve the Phas3r.
+
+==Patch 1.8.0 (The Deeploreble One) - 6 December 2023==
+Patch Notes: [[Updates/Adventures_%2B_Vampire_Survivors:_Emergency_Meeting_DLC_on_Steam_Dec_18th|Adventures + Vampire Survivors: Emergency Meeting DLC on Steam Dec 18th]]
+<br>
+<br>
+Content added in version 1.8:
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Atlas Gate|link=Atlas Gate}}
+
+'''3 New [[Adventures]]''':
+* {{slink|Retired Poe Ratcho|link=A Garlic Paradise}}
+* {{slink|Unblinded Imelda Belpaese|link=World of Light and Dark}}
+* {{slink|Miang Moonspell|link=Legacy of the Moonspell (adventure)|txt=Legacy of the Moonspell|dlc=lm}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Rose De Infernas|link=Rose De Infernas}}
+
+'''1 New [[Achievements|Achievement]]''':
+* [[File:Achieve-Atlas Gate.jpg|width=24x24|link=]] '''EXTRA: Adventures''': Obtain the Atlas Gate in [[Boss Rash]].
+<br>
+===Patch 1.8.206 - 18 December 2023===
+Patch Notes: [[Updates/DLC_%26_Patch_1.8.206|DLC & Patch 1.8.206]]
+<br>
+<br>
+Content added in version 1.8.206:
+
+'''1 New [[Expansions|Expansion]]''':
+* {{slink|Impostor Rina|link=Emergency Meeting|dlc=em}}
+
+==Patch 1.7.0 (The Chilling One) - 19 October 2023==
+Patch Notes: [[Updates/New_Content_Patch_1.7.0:_Whiteout|New Content Patch 1.7.0: Whiteout]]
+<br>
+<br>
+Content added in version 1.7:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|She-Moon Eeta|link=She-Moon Eeta}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Glass Fandango|link=Glass Fandango}}
+
+'''2 New [[Evolution|Evolutions]]''':
+* {{slink|Celestial Voulge|link=Celestial Voulge}}, evolution of the Glass Fandango
+* {{slink|Profusione D'Amore|link=Profusione D'Amore}}, evolution of the [[Celestial Dusting]]
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Defang.png|width=24x24|link=Defang]] [[Defang]]
+
+'''2 New [[Relics]]''':
+* {{slink|Antidote|link=Antidote}}
+* {{slink|Chaos Altemanna|link=Chaos Altemanna}}
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Whiteout}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Remedy in the Snow.png|width=24x24|link=]] [[Remedy in the Snow]]
+
+'''6 New [[Achievements]]''':
+* [[File:Achieve-She-Moon.jpg|width=24x24|link=]] '''EXTRA: She-Moon Eeta''': Survive 20 minutes in Whiteout.
+* [[File:Achieve-Glass Fandango.jpg|width=24x24|link=]] '''EXTRA: Glass Fandango''': Get Glass Fandango to Level 7.
+* [[File:Achieve-Whiteout.jpg|width=24x24|link=]] '''EXTRA: Whiteout''': Find 20 [[Orologion|Orologions]].
+* [[File:Achieve-Antidote.jpg|width=24x24|link=]] '''EXTRA: Antidote''': Find the Antidote in Whiteout.
+* [[File:Achieve-Chaos Altemanna.jpg|width=24x24|link=]] '''EXTRA: Chaos Altemanna''': Find the Chaos Altemanna in [[Tiny Bridge]].
+* [[File:Achieve-Celestial Voulge.jpg|width=24x24|link=]] '''EXTRA: Celestial Voulge''': Evolve the Glass Fandango.
+
+==Patch 1.6.0 - 17 August 2023==
+Patch Notes: [[Updates/v1.6.0_patch_notes|v1.6.0 patch notes]]
+<br>
+<br>
+Content added in version 1.6:
+
+'''1 New [[Pickups|Pickup]]''':
+* {{slink|Friendship Amulet}}
+
+'''Misc''':
+* Local co-op mode
+* "Disable Blood" option.
+* "Pixel Font" option.
+* "Border Type" option.
+* Added Twitch integration (Steam only).
+* Released on Nintendo Switch
+* Full switch to new game engine
+
+==Patch 1.5.0 (The Overwhelming One) - 12 June 2023==
+Patch Notes: [[Updates/Patch_1.5.0|Patch 1.5.0]]
+<br>
+<br>
+Content added in version 1.5:
+
+'''1 New [[Evolution]]''':
+* {{slink|Yatta Daikarin|link=Yatta Daikarin}}, evolution of the [[Cherry Bomb]]
+
+'''1 New [[Pickups|Pickup]]''':
+* {{slink|Gold Finger|link=Gold Finger}}
+
+'''3 New [[Relics]]''':
+* {{slink|Trisection|link=Trisection}}
+* {{slink|Chaos Rosalia|link=Chaos Rosalia}}
+* {{slink|Astral Stair Map|link=Astral Stair Map}}
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Astral Stair}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-You only happen once.png|width=24x24|link=]] [[You only happen once]]
+
+'''4 New [[Achievements]]''':
+* [[File:Achieve-Astral Stair.jpg|width=24x24|link=]] '''EXTRA: Astral Stair''': Reach Level 80 in Inverse [[Inlaid Library]].
+* [[File:Achieve-Trisection.jpg|width=24x24|link=]] '''EXTRA: Trisection''': Find the Trisection.
+* [[File:Achieve-Chaos Rosalia.jpg|width=24x24|link=]] '''EXTRA: Chaos Rosalia''': Find the Chaos Rosalia in Astral Stair.
+* [[File:Achieve-Astral Stair Map.jpg|width=24x24|link=]] '''EXTRA: Astral Stair Map''': Find the Astral Stair Map.
+
+==Patch 1.4.0 (The Whimsy One) - 13 April 2023==
+Patch Notes: [[Updates/New_DLC_%26_Patch_1.4.0|New DLC & Patch 1.4.0]]
+<br>
+<br>
+Content added in version 1.4:
+
+'''8 New [[Characters]]''':
+* {{slink|Eleanor Uziron|dlc=tf}}
+* {{slink|Maruto Cuts|dlc=tf}}
+* {{slink|Keitha Muort|dlc=tf}}
+* {{slink|Luminaire Foscari|dlc=tf}}
+* {{slink|Genevieve Gruyère|dlc=tf}}
+* {{slink|Je-Ne-Viv|dlc=tf}}
+* {{slink|Sammy|dlc=tf}}
+* {{slink|Rottin'Ghoul|dlc=tf}}
+
+'''8 New [[Weapons]]''':
+* {{slink|SpellString|dlc=tf}}
+* {{slink|SpellStream|dlc=tf}}
+* {{slink|SpellStrike|dlc=tf}}
+* {{slink|Eskizzibur|dlc=tf}}
+* {{slink|Flash Arrow|dlc=tf}}
+* {{slink|Prismatic Missile|dlc=tf}}
+* {{slink|Shadow Servant|dlc=tf}}
+* {{slink|Party Popper|dlc=tf}}
+
+'''5 New [[Evolutions]]''':
+* {{slink|SpellStrom|dlc=tf}}, union of SpellString, SpellStream and SpellStrike.
+* {{slink|Legionnaire|dlc=tf}}, evolution of the Eskizzibur.
+* {{slink|Millionaire|dlc=tf}}, evolution of the Flash Arrow.
+* {{slink|Luminaire|dlc=tf}}, evolution of the Prismatic Missile.
+* {{slink|Ophion|dlc=tf}}, evolution of the Shadow Servant.
+
+'''1 New [[Passive items|Passive Item]]''':
+* {{slink|Academy Badge|dlc=tf}}
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Seal II.png|width=24x24|link=Seal]] [[Seal|Seal II]]
+
+'''2 New [[Stages]]''':
+* {{StageNavEntry|Lake Foscari}}
+* {{StageNavEntry|Abyss Foscari}}
+
+'''43 New [[Enemies]]''':
+* {{slink|Chompo|dlc=tf}}
+* {{slink|Sammy the Caterpillar|dlc=tf}}
+* {{slink|Brownie|dlc=tf}}
+* {{slink|Wiseparke|dlc=tf}}
+* {{slink|Ceffoose|dlc=tf}}
+* {{slink|Hill Trow|dlc=tf}}
+* {{slink|Sea Trow|dlc=tf}}
+* {{slink|Nutmeg|dlc=tf}}
+* {{slink|Sam the Sundown Clown|dlc=tf}}
+* {{slink|Njuggles|dlc=tf}}
+* {{slink|Vulvio|dlc=tf}}
+* {{slink|Lammuga|dlc=tf}}
+* {{slink|Notadam|dlc=tf}}
+* {{slink|Crocifriggitore|dlc=tf}}
+* {{slink|Snek|dlc=tf}}
+* {{slink|Missing Church|dlc=tf}}
+* {{slink|Green Knight|dlc=tf}}
+* {{slink|Ghostly Apparition|dlc=tf}}
+* {{slink|Avatar of Gaea|dlc=tf}}
+* {{slink|Average Hag|dlc=tf}}
+* {{slink|Maronna|dlc=tf}}
+* {{slink|Hand of Glory|dlc=tf}}
+* {{slink|Fungoman|dlc=tf}}
+* {{slink|Cauld|dlc=tf}}
+* {{slink|The Blinder|dlc=tf}}
+* {{slink|Rotting Ghoul|dlc=tf}}
+* {{slink|Lost Head|dlc=tf}}
+* {{slink|Blood Moss|dlc=tf}}
+* {{slink|Redusa Head|dlc=tf}}
+* {{slink|Rellyfish|dlc=tf}}
+* {{slink|Burning Skull|dlc=tf}}
+* {{slink|Meatball|dlc=tf}}
+* {{slink|Followa|dlc=tf}}
+* {{slink|Cold Cauld|dlc=tf}}
+* {{slink|Edna|dlc=tf}}
+* {{slink|Well Dweller|dlc=tf}}
+* {{slink|Wet Njuggles|dlc=tf}}
+* {{slink|Crocifiggitone|dlc=tf}}
+* {{slink|Still Notadam|dlc=tf}}
+* {{slink|Maronna Meea|dlc=tf}}
+* {{slink|Fomorians|dlc=tf}}
+* {{slink|Glove of Glory|dlc=tf}}
+* {{slink|Je-Ne-Viv|link=Je-Ne-Viv (enemy)|txt=Je-Ne-Viv|dlc=tf}}
+
+'''13 New [[Music]] Tracks''':
+* [[File:Music-Tides of the Foscari.png|width=24x24|link=]] [[Tides of the Foscari (track)|Tides of the Foscari]]
+* [[File:Music-An Introduction to Sorcery.png|width=24x24|link=]] [[An Introduction to Sorcery]]
+* [[File:Music-Slaying Dragons.png|width=24x24|link=]] [[Slaying Dragons]]
+* [[File:Music-Hide and Steal.png|width=24x24|link=]] [[Hide and Steal]]
+* [[File:Music-The Heart of the World.png|width=24x24|link=]] [[The Heart of the World]]
+* [[File:Music-Ashes of the Banished.png|width=24x24|link=]] [[Ashes of the Banished]]
+* [[File:Music-The World Eater.png|width=24x24|link=]] [[The World Eater (track)|The World Eater]]
+* [[File:Music-Kazoo of the Foscari.png|width=24x24|link=]] [[Kazoo of the Foscari]]
+* [[File:Music-An Introduction to Kazoo.png|width=24x24|link=]] [[An Introduction to Kazoo]]
+* [[File:Music-Slaying Kazoos.png|width=24x24|link=]] [[Slaying Kazoos]]
+* [[File:Music-Hide and Kazoo.png|width=24x24|link=]] [[Hide and Kazoo]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Happy Birthday]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Nature]]
+
+'''22 New [[Achievements]]''':
+* [[File:Achieve-Seal.jpg|width=24x24|link=]] '''EXTRA: Seal II''': [[Banish]] 20 or more [[weapons]] in a single run.
+* [[File:Achieve-Eleanor.jpg|width=24x24|link=]] '''Eleanor Uziron''': Find and open the coffin in Lake Foscari.
+* [[File:Achieve-SpellString.jpg|width=24x24|link=]] '''SpellString''': Survive 15 minutes with Eleanor Uziron.
+* [[File:Achieve-SpellStream.jpg|width=24x24|link=]] '''SpellStream''': Get SpellStream to Level 6.
+* [[File:Achieve-SpellStrike.jpg|width=24x24|link=]] '''SpellStrike''': Get SpellStrike to Level 6.
+* [[File:Achieve-Maruto.jpg|width=24x24|link=]] '''Maruto Cuts''': Unite SpellString, SpellStream and SpellStrike.
+* [[File:Achieve-Eskizzibur.jpg|width=24x24|link=]] '''Eskizzibur''': Survive 15 minutes with Maruto Cuts.
+* [[File:Achieve-Keitha.jpg|width=24x24|link=]] '''Keitha Muort''': Evolve the Eskizzibur.
+* [[File:Achieve-Flash Arrow.jpg|width=24x24|link=]] '''Flash Arrow''': Survive 15 minutes with Keitha Muort.
+* [[File:Achieve-Millionaire.jpg|width=24x24|link=]] '''Millionaire''': Evolve the Flash Arrow.
+* [[File:Achieve-Abyss Foscari.jpg|width=24x24|link=]] '''Abyss Foscari''': With Keitha, break the Seal of the Lake.
+* [[File:Achieve-Luminaire Foscari.jpg|width=24x24|link=]] '''Luminaire Foscari''': With Maruto, break the Seal of the Abyss.
+* [[File:Achieve-Genevieve.jpg|width=24x24|link=]] '''Genevieve Gruyère''': With Eleanor, break the Seal of the Banished.
+* [[File:Achieve-Prismatic Missile.jpg|width=24x24|link=]] '''Prismatic Missile''': Survive 15 minutes with Luminaire Foscari.
+* [[File:Achieve-Luminaire.jpg|width=24x24|link=]] '''Luminaire''': Evolve the Prismatic Missile.
+* [[File:Achieve-Shadow Servant.jpg|width=24x24|link=]] '''Shadow Servant''': Survive 15 minutes with Genevieve Gruyère.
+* [[File:Achieve-Ophion.jpg|width=24x24|link=]] '''Ophion''': Evolve the Shadow Servant.
+* [[File:Achieve-Je-Ne-Viv.jpg|width=24x24|link=]] '''Je-Ne-Viv''': Defeat 100000 enemies in a single run with Genevieve Gruyère.
+* [[File:Achieve-Sammy.jpg|width=24x24|link=]] '''Happy Birthday''': Defeat a total of 6000 Sammies.
+* [[File:Achieve-Rottin'Ghoul.jpg|width=24x24|link=]] '''Rottin'Ghoul''': Defeat a total of 6000 Rotting Ghouls.
+* [[File:Achieve-Hyper Lake Foscari.jpg|width=24x24|link=]] '''Hyper Lake Foscari''': Defeat the Avatar of Gaea in Lake Foscari.
+* [[File:Achieve-Hyper Abyss Foscari.jpg|width=24x24|link=]] '''Hyper Abyss Foscari''': Defeat Je-Ne-Viv in Abyss Foscari.
+
+'''1 New [[Expansions|Expansion]]''':
+* {{slink|Keitha Muort|link=Tides of the Foscari|dlc=tf}}
+<br>
+===Patch 1.4.200 - 1 June 2023===
+Patch Notes: [[Updates/1.4.200_-_Bugfixes_%26_tweaks|1.4.200 - Bugfixes & tweaks]]
+<br>
+<br>
+Content added in version 1.4.200:
+
+'''2 New [[Relic|Relics]]''':
+* {{slink|Mt.Moonspell Map|dlc=lm}}
+* {{slink|Lake Foscari Map|dlc=tf}}
+
+'''2 New [[Achievements]]''':
+* [[File:Achieve-Mt.Moonspell Map.jpg|width=24x24|link=]] '''Mt.Moonspell Map''': Find the Mt.Moonspell Map.
+* [[File:Achieve-Lake Foscari Map.jpg|width=24x24|link=]] '''Lake Foscari Map''': Find the Lake Foscari Map.
+
+==Patch 1.3.0 (The Chaos One) - 9 February 2023==
+Patch Notes: [[Updates/Patch_1.3.0|Patch 1.3.0]]
+<br>
+<br>
+Content added in version 1.3:
+
+'''1 New [[Evolution]]''':
+* {{slink|Anima of Mortaccio|link=Anima of Mortaccio}}, evolution of the [[Bone]].
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Charm.png|width=24x24|link=Charm]] [[Charm]]
+
+'''2 New [[Relics]]''':
+* {{slink|Apoplexy|link=Apoplexy}}
+* {{slink|Chaos Malachite|link=Chaos Malachite}}
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Bat Country}}
+
+'''1 New [[Enemies|Enemy]]''':
+* {{slink|Diamond}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Mighty Illusion.png|width=24x24|link=]] [[Mighty Illusion]]
+
+'''3 New [[Achievements]]''':
+* [[File:Achieve-Bat Country.jpg|width=24x24|link=]] '''EXTRA: Bat Country''': Reach Level 80 in Inverse [[Mad Forest]].
+* [[File:Achieve-Apoplexy.jpg|width=24x24|link=]] '''EXTRA: Apoplexy''': Find the Apoplexy at minute 9:00 in Bat Country.
+* [[File:Achieve-Chaos Malachite.jpg|width=24x24|link=]] '''EXTRA: Chaos Malachite''': Find the Chaos Malachite at minute 18:00 in Bat Country.
+
+'''Misc''':
+* {{slink|Eggman}}
+
+==Patch 1.2.0 (The Moon One) - 15 December 2022==
+Patch Notes: [[Updates/DLC_%26_Patch_1.2.0|DLC & Patch 1.2.0]]
+<br>
+<br>
+Content added in version 1.2:
+
+'''8 New [[Characters]]''':
+* {{slink|Miang Moonspell|dlc=lm}}
+* {{slink|Menya Moonspell|dlc=lm}}
+* {{slink|Syuuto Moonspell|dlc=lm}}
+* {{slink|Babi-Onna|dlc=lm}}
+* {{slink|McCoy-Oni|dlc=lm}}
+* {{slink|Megalo Menya Moonspell|dlc=lm}}
+* {{slink|Megalo Syuuto Moonspell|dlc=lm}}
+* {{slink|Gav'Et-Oni ★|dlc=lm}}
+
+'''7 New [[Weapons]]''':
+* {{slink|Silver Wind|dlc=lm}}
+* {{slink|Four Seasons|dlc=lm}}
+* {{slink|Summon Night|dlc=lm}}
+* {{slink|Mirage Robe|dlc=lm}}
+* {{slink|Night Sword|dlc=lm}}
+* {{slink|108 Bocce|dlc=lm}}
+* {{slink|Mille Bolle Blu|dlc=lm}}
+
+'''6 New [[Evolution|Evolutions]]''':
+* {{slink|Festive Winds|dlc=lm}}, evolution of the Silver Wind.
+* {{slink|Godai Shuffle|dlc=lm}}, evolution of the Four Seasons.
+* {{slink|Echo Night|dlc=lm}}, evolution of the Summon Night.
+* {{slink|J'Odore|dlc=lm}}, evolution of the Mirage Robe.
+* {{slink|Muramasa|dlc=lm}}, evolution of the Night Sword.
+* {{slink|Boo Roo Boolle|dlc=lm}}, evolution of the Mille Bolle Blu.
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Mt.Moonspell}}
+
+'''13 New [[Enemies]]''':
+* {{slink|Spiritello|dlc=lm}}
+* {{slink|Tsuchinoko|dlc=lm}}
+* {{slink|Mikoshi-nyudo|dlc=lm}}
+* {{slink|Thunderous Oni|dlc=lm}}
+* {{slink|Yamamba|dlc=lm}}
+* {{slink|Windy Oni|dlc=lm}}
+* {{slink|Tanuki|dlc=lm}}
+* {{slink|Tengu|dlc=lm}}
+* {{slink|Tsuchigumo|dlc=lm}}
+* {{slink|Orochimario|dlc=lm}}
+* {{slink|Hitotsume-kozo|dlc=lm}}
+* {{slink|Kappa|dlc=lm}}
+* {{slink|Big Oni|dlc=lm}}
+
+'''1 New Skin''':
+* {{slink|Peppino (December)|link=Peppino|txt=Christmas Peppino}}
+
+'''6 New [[Music]] Tracks''':
+* [[File:Music-Legacy of the Moonspell.png|width=24x24|link=]] [[Legacy of the Moonspell (track)]]
+* [[File:Music-Festive Breeze.png|width=24x24|link=]] [[Festive Breeze]]
+* [[File:Music-Rumble Kachara.png|width=24x24|link=]] [[Rumble Kachara]]
+* [[File:Music-Haze of Night.png|width=24x24|link=]] [[Haze of Night]]
+* [[File:Music-Hell Night.png|width=24x24|link=]] [[Hell Night]]
+* [[File:Music-Crystal Allure.png|width=24x24|link=]] [[Crystal Allure]]
+
+'''17 New [[Achievements]]''':
+* [[File:Achieve-Miang.jpg|width=24x24|link=]] '''Miang''': Find and open the coffin in Mt.Moonspell.
+* [[File:Achieve-Silver Wind.jpg|width=24x24|link=]] '''Silver Wind''': Survive 15 minutes with Miang Moonspell.
+* [[File:Achieve-Menya.jpg|width=24x24|link=]] '''Menya''': Evolve the Silver Wind.
+* [[File:Achieve-Four Seasons.jpg|width=24x24|link=]] '''Four Seasons''': Survive 15 minutes with Menya Moonspell.
+* [[File:Achieve-Syuuto.jpg|width=24x24|link=]] '''Syuuto''': Evolve the Four Seasons.
+* [[File:Achieve-Summon Night.jpg|width=24x24|link=]] '''Summon Night''': Survive 15 minutes with Syuuto Moonspell.
+* [[File:Achieve-Babi-Onna.jpg|width=24x24|link=]] '''Babi-Onna''': Evolve the Summon Night.
+* [[File:Achieve-Mirage Robe.jpg|width=24x24|link=]] '''Mirage Robe''': Survive 15 minutes with Babi-Onna.
+* [[File:Achieve-McCoy-Oni.jpg|width=24x24|link=]] '''McCoy-Oni''': Evolve the Mirage Robe.
+* [[File:Achieve-108 Bocce.jpg|width=24x24|link=]] '''108 Bocce''': Survive 15 minutes with McCoy-Oni.
+* [[File:Achieve-Megalo Menya.jpg|width=24x24|link=]] '''Megalo Menya''': Defeat 100000 enemies in a single run with Menya Moonspell.
+* [[File:Achieve-Megalo Syuuto.jpg|width=24x24|link=]] '''Megalo Syuuto''': Defeat 100000 enemies in a single run with Syuuto Moonspell.
+* [[File:Achieve-Gav'Et-Oni.jpg|width=24x24|link=]] '''Gav'Et-Oni''': Defeat 6000 Kappa.
+* [[File:Achieve-Night Sword.jpg|width=24x24|link=]] '''Night Sword''': Find a Night Sword.
+* [[File:Achieve-Muramasa.jpg|width=24x24|link=]] '''Muramasa''': Evolve the Night Sword.
+* [[File:Achieve-Boo Roo Boolle.jpg|width=24x24|link=]] '''Boo Roo Boolle''': Evolve the Mille Bolle Blu.
+* [[File:Achieve-Hyper Mt.Moonspell.jpg|width=24x24|link=]] '''Hyper Mt.Moonspell''': Defeat the Orochimario in Mt.Moonspell.
+
+'''1 New [[Expansions|Expansion]]''':
+* {{slink|Miang Moonspell|link=Legacy of the Moonspell|dlc=lm}}
+
+==Patch 1.1.0 (The Tiny One) - 24 November 2022==
+Patch Notes: [[Updates/Patch_1.1.0|Patch 1.1.0]]
+<br>
+<br>
+Content added in version 1.1:
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Seal I.png|width=24x24|link=Seal]] [[Seal]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Tiny Bridge}}
+
+'''4 New [[Enemies]]''':
+* {{slink|Swordian}}
+* {{slink|Kamaitachi}}
+* {{slink|Raiju}}
+* {{slink|Scorej-Oni|link=Scorej-Oni (enemy)}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Scorej-Oni}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Roaring Thunder.png|width=24x24|link=]] [[Roaring Thunder]]
+
+'''2 New [[Achievements]]''':
+* [[File:Achieve-Tiny Bridge.jpg|width=24x24|link=]] '''EXTRA: Tiny Bridge''': Reach Level 80 in Inverse [[Gallo Tower]].
+* [[File:Achieve-Seal.jpg|width=24x24|link=]] '''EXTRA: Seal I''': [[Banish]] 10 or more [[weapons]] in a single run.
+
+==Patch 1.0 (content completion) - 20 October 2022==
+Patch Notes: [[Updates/Patch_1.0|Patch 1.0]]
+<br>
+<br>
+Content added in version 1.0:
+
+'''2 New [[Weapons]]''':
+* {{slink|Greatest Jubilee|link=Greatest Jubilee}}
+* {{slink|Flames of Misspell|link=Flames of Misspell}}
+
+'''1 New [[Evolution]]''':
+* {{slink|Ashes of Muspell|link=Ashes of Muspell}}, evolution of the Flames of Misspell.
+
+'''2 New [[Relics]]''':
+* {{slink|Gracia's Mirror|link=Gracia's Mirror}}
+* {{slink|Seventh Trumpet|link=Seventh Trumpet}}
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Eudaimonia Machine}}
+
+'''4 New [[Enemies]]''':
+* {{slink|The Directer}}
+* {{slink|Undead Head}}
+* {{slink|Undead Eyes}}
+* {{slink|Avatar Infernas|link=Avatar Infernas (enemy)}}
+
+'''5 New Skins''':
+* {{slink|Pugnala Provola (Default)|link=Pugnala Provola|txt=Default Pugnala Provola}}
+* {{slink|Giovanna Grana|txt=Default Giovanna Grana}}
+* {{slink|Poppea Pecorina|txt=Default Poppea Pecorina}}
+* {{slink|Concetta Caciotta (Default)|link=Concetta Caciotta|txt=Default Concetta Caciotta}}
+* {{slink|Mask of the Red Death|txt=Default Mask of the Red Death}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Avatar Infernas|link=Avatar Infernas}}
+
+'''15 New [[Music]] Tracks''':
+* [[File:Music-Vempair Survaivors.png|width=24x24|link=]] [[Vempair Survaivors]]
+* [[File:Music-The Eudaimonia Machine.png|width=24x24|link=]] [[The Eudaimonia Machine]]
+* [[File:Music-Extinguished Flame.png|width=24x24|link=]] [[Extinguished Flame]]
+* [[File:Music-It Stares Back.png|width=24x24|link=]] [[It Stares Back]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Side B (track)|Side B]]
+* [[File:Music-Forest Night Fever.png|width=24x24|link=]] [[Forest Night Fever]]
+* [[File:Music-Libro Inferno.png|width=24x24|link=]] [[Libro Inferno]]
+* [[File:Music-It's Raining Minotaurs.png|width=24x24|link=]] [[It's Raining Minotaurs]]
+* [[File:Music-Castle People.png|width=24x24|link=]] [[Castle People]]
+* [[File:Music-I'm Every Reaper.png|width=24x24|link=]] [[I'm Every Reaper]]
+* [[File:Music-Born to be Undead.png|width=24x24|link=]] [[Born to be Undead]]
+* [[File:Music-Barely Staying Alive.png|width=24x24|link=]] [[Barely Staying Alive]]
+* [[File:Music-I Might Survive.png|width=24x24|link=]] [[I Might Survive]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Blast Processed Treasure A jingle]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Blast Processed Treasure B jingle]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Blast Processed Treasure C jingle]]
+
+'''7 New [[Achievements]]''':
+* [[File:Achieve-Bracelet.jpg|width=24x24|link=]] '''Bracelet''': Survive 30 minutes with either [[Iguana Gallo Valletto|Gallo]] or [[Divano Thelma|Divano]].
+* [[File:Achieve-The Eudaimonia Machine.jpg|width=24x24|link=]] '''The Eudaimonia Machine''': Obtain all standard relics from all stages.
+* [[File:Achieve-Gracia's Mirror.jpg|width=24x24|link=]] '''Gracia's Mirror''': Find the Gracia's Mirror.
+* [[File:Achieve-Seventh Trumpet.jpg|width=24x24|link=]] '''Seventh Trumpet''': Find the Seventh Trumpet.
+* [[File:Achieve-Greatest Jubilee.jpg|width=24x24|link=]] '''Greatest Jubilee''': See the final fireworks.
+* [[File:Achieve-Tri-Bracelet.jpg|width=24x24|link=]] '''Tri-Bracelet''': Evolve the [[Bracelet]] and then the [[Bi-Bracelet]].
+* [[File:Achieve-Candybox.jpg|width=24x24|link=]] '''Candybox''': Discover every standard evolution and union.
+
+'''Misc''':
+* Blast Processed sound effects.
+* Twitch Integration
+<br>
+===Patch 1.0.114 - 30 October 2022===
+Patch Notes: [[Updates/1.0.114_-_Bugfixes_%26_tweaks|1.0.114 - Bugfixes & tweaks]]
+<br>
+<br>
+Content added in version 1.0.114:
+
+'''4 New Skins''':
+* {{slink|Mortaccio (Spoopy)|link=Mortaccio#Spoopy|txt=Halloween Mortaccio}}
+* {{slink|Yatta Cavallo (Spoopy)|link=Yatta Cavallo#Spoopy|txt=Halloween Yatta Cavallo}}
+* {{slink|Bianca Ramba (Spoopy)|link=Bianca Ramba#Spoopy|txt=Halloween Bianca Ramba}}
+* {{slink|O'Sole Meeo (Spoopy)|link=O'Sole Meeo#Spoopy|txt=Halloween O'Sole Meeo}}
+
+==Patch 0.11.0 (The All-In-One) - 18 August 2022==
+Patch Notes: [[Updates/Patch_0.11.0|Patch 0.11.0]]
+<br>
+<br>
+Content added in version 0.11.0:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Queen Sigma|link=Queen Sigma}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Victory Sword|link=Victory Sword}}
+
+'''1 New [[Evolution]]''':
+* {{slink|Sole Solution|link=Sole Solution}}, evolution of the Victory Sword
+
+'''1 New [[Arcanas|Arcana]]''':
+* [[File:Icon-Divine Bloodline.png|width=24x24|link=Divine Bloodline (IX)]] [[Divine Bloodline (IX)|Divine Bloodline]]
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Sole Solution.png|width=24x24|link=]] [[Sole Solution (track)|Sole Solution]]
+
+'''3 New [[Achievements]]''':
+* [[File:Achieve-Victory Sword.jpg|width=24x24|link=]] '''Victory Sword''': Defeat 100000 enemies in a single run with Queen Sigma.
+* [[File:Achieve-Divine Bloodline.jpg|width=24x24|link=]] '''IX - Divine Bloodline''': Reach Level 99 with [[Suor Clerici|Clerici]].
+* [[File:Achieve-Queen Sigma.jpg|width=24x24|link=]] '''Queen Sigma''': Complete the [[Collection]].
+
+'''Misc''':
+* {{slink|Randomazzo|txt=Arcana draft skipping}}
+<br>
+===Patch 0.11.2 - 2 September 2022===
+Patch Notes: [[Updates/Minor_patch_0.11.2|Minor patch 0.11.2]]
+<br>
+<br>
+Content added in version 0.11.2:
+
+'''1 New Skin''':
+* {{slink|Christine Davain (Default)|link=Christine Davain|txt=Default Christine Davain}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Random|link=Random}}
+<br>
+
+===Patch 0.11.3 - 15 September 2022===
+Patch Notes: [[Updates/Minor_patch_0.11.3|Minor patch 0.11.3]]
+<br>
+<br>
+Content added in version 0.11.3:
+
+'''1 New Weapon''':
+* {{slink|Super Candybox II Turbo|link=Super Candybox II Turbo}}
+
+'''1 New Arcana''':
+* [[File:Icon-Blood Astronomia.png|width=24x24|link=Blood Astronomia (XXI)]] [[Blood Astronomia (XXI)|Blood Astronomia]]
+
+'''1 New Enemy''':
+* {{slink|LV128 Golden Bat}}
+
+'''1 New Secret''':
+* {{slink|missingN▯|link=MissingN▯}} (officially)
+
+'''1 New Achievement''':
+* [[File:Achieve-Blood Astronomia.jpg|width=24x24|link=]] '''XXI - Blood Astronomia''': Reach Level 99 with [[Poe Ratcho|Poe]].
+<br>
+
+===Patch 0.11.400 - 17 October 2022===
+Patch Notes: [[Updates/0.11.400_-_Save_Data_changes|0.11.400 - Save Data changes]]
+<br>
+<br>
+Content added in version 0.11.400:
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Needs More Fighting.png|width=24x24|link=]] [[Needs More Fighting]]
+
+==Patch 0.10.0 (The Not One) - 4 August 2022==
+Patch Notes: [[Updates/Patch_0.10.0|Patch 0.10.0]]
+<br>
+<br>
+Content added in version 0.10.0:
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Candybox|link=Candybox}}
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Forbidden Scrolls of Morbane|link=Forbidden Scrolls of Morbane}}
+
+'''1 New [[Arcanas|Arcana]]''':
+* [[File:Icon-Wicked Season.png|width=24x24|link=Wicked Season (XIII)]] [[Wicked Season (XIII)|Wicked Season]]
+
+'''1 New [[Enemies|Enemy]]''':
+* {{slink|Sketamari}}
+
+'''2 New [[Secrets]]''':
+* {{slink|Cosmo Pavone|link=Cosmo Pavone}}
+* {{slink|Big Trouser|link=Big Trouser}}
+
+'''3 New [[Music]] Tracks''':
+* [[File:Music-Temptation of the Occult.png|width=24x24|link=]] [[Temptation of the Occult]]
+* [[File:Music-Unholy Invocation.png|width=24x24|link=]] [[Unholy Invocation]]
+
+'''2 New [[Achievements]]''':
+* [[File:Achieve-Forbidden Scrolls.jpg|width=24x24|link=]] '''Forbidden Scrolls of Morbane''': Find the Forbidden Scrolls of Morbane.
+* [[File:Achieve-Wicked Season.jpg|width=24x24|link=]] '''XIII - Wicked Season''': Reach Level 99 with [[Christine Davain|Christine]].
+
+==Patch 0.9.0 (The Flashy One) - 21 July 2022==
+Patch Notes: [[Updates/Patch_0.9.0|Patch 0.9.0]]
+<br>
+<br>
+Content added in version 0.9.0:
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Bracelet|link=Bracelet}}
+
+'''2 New [[Evolution|Evolutions]]''':
+* {{slink|Bi-Bracelet|link=Bi-Bracelet}}, evolution of the Bracelet
+* {{slink|Tri-Bracelet|link=Tri-Bracelet}}, evolution of the Bi-Bracelet
+
+'''2 New [[Arcanas]]''':
+* [[File:Icon-Gemini.png|width=24x24|link=Gemini (I)]] [[Gemini (I)|Gemini]]
+* [[File:Icon-Twilight Requiem.png|width=24x24|link=Twilight Requiem (II)]] [[Twilight Requiem (II)|Twilight Requiem]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Boss Rash}}
+
+'''2 New [[Enemies]]''':
+* {{slink|Colossal Panther}}
+* {{slink|Tri-Anchors}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Gyorunton|link=Gyorunton}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Dust Elementals.png|width=24x24|link=]] [[Dust Elementals]]
+
+'''3 New [[Achievements]]''':
+* [[File:Achieve-Gemini.jpg|width=24x24|link=]] '''I - Gemini''': Reach Level 99 with [[Pugnala Provola|Pugnala]].
+* [[File:Achieve-Twilight Requiem.jpg|width=24x24|link=]] '''II - Twilight Requiem''': Reach Level 99 with [[Dommario]].
+* [[File:Achieve-Skip.jpg|width=24x24|link=]] '''Skip 5''': Survive 15 minutes in the Boss Rash.
+
+==Patch 0.8.0 (The Winged One) - 7 July 2022==
+Patch Notes: [[Updates/Patch_0.8.0|Patch 0.8.0]]
+<br>
+<br>
+Content added in version 0.8.0:
+
+'''2 New [[Relics]]''':
+* {{slink|Ars Gouda|link=Ars Gouda}}
+* {{slink|Great Gospel|link=Great Gospel}}
+
+'''1 New [[Arcanas|Arcana]]''':
+* [[File:Icon-Game Killer.png|width=24x24|link=Game Killer (0)]] [[Game Killer (0)|Game Killer]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Cappella Magna}}
+
+'''1 New [[Enemies|Enemy]]''':
+* {{slink|The Ender}}
+
+'''4 New Skins''':
+* {{slink|Poe Ratcho|txt=Default Poe Ratcho}}
+* {{slink|Suor Clerici|txt=Default Suor Clerici}}
+* {{slink|Dommario|txt=Default Dommario}}
+* {{slink|Krochi Freetto|txt=Default Krochi Freetto}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Gains Boros|link=Gains Boros}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Before Concession X.png|width=24x24|link=]] [[Cosmic Delight]]
+
+'''3 New [[Achievements]]''':
+* [[File:Achieve-Ars Gouda.jpg|width=24x24|link=]] '''Ars Gouda''': Find the Ars Gouda.
+* [[File:Achieve-Great Gospel.jpg|width=24x24|link=]] '''Great Gospel''': Find the Great Gospel.
+* [[File:Achieve-Game Killer.jpg|width=24x24|link=]] '''Game Killer''': Defeat the [[The Ender|final enemy]] in the Cappella Magna.
+
+==Patch 0.7.3 (The Posh One) - 23 June 2022==
+Patch Notes: [[Updates/Patch_0.7.3|Patch 0.7.3]]
+<br>
+<br>
+Content added in version 0.7.3:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Sir Ambrojoe|link=Sir Ambrojoe}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|La Robba|link=La Robba}}
+
+'''2 New [[Relics]]''':
+* {{slink|Mindbender|link=Mindbender}}
+* {{slink|Grim Grimoire|link=Grim Grimoire}}
+
+'''2 New [[Arcanas]]''':
+* [[File:Icon-Tragic Princess.png|width=24x24|link=Tragic Princess (III)]] [[Tragic Princess (III)|Tragic Princess]]
+* [[File:Icon-Silent Old Sanctuary.png|width=24x24|link=Silent Old Sanctuary (XX)]] [[Silent Old Sanctuary (XX)|Silent Old Sanctuary]]
+
+'''4 New Skins''':
+* {{slink|Arca Ladonna|txt=Default Arca Ladonna}}
+* {{slink|Porta Ladonna|txt=Default Porta Ladonna}}
+* {{slink|Lama Ladonna|txt=Default Lama Ladonna}}
+* {{slink|Zi'Assunta Belpaese|txt=Default Zi'Assunta Belpaese}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Peppino|link=Peppino}}
+
+'''6 New [[Achievements]]''':
+* [[File:Achieve-Grim Grimoire.jpg|width=24x24|link=]] '''Grim Grimoire''': Find the Grim Grimoire.
+* [[File:Achieve-Sir Ambrojoe.jpg|width=24x24|link=]] '''Ambrojoe''': Defeat a total of 6000 [[Stage Killer|Stage Killers]].
+* [[File:Achieve-Tragic Princess.jpg|width=24x24|link=]] '''III - Tragic Princess''': Reach Level 99 with [[Porta Ladonna|Porta]].
+* [[File:Achieve-Silent Old Sanctuary.jpg|width=24x24|link=]] '''XX - Silent Old Sanctuary''': Reach 31 minutes in the [[Dairy Plant]].
+* [[File:Achieve-Reroll.jpg|width=24x24|link=]] '''Reroll 5''': Reach Level 100 with Ambrojoe.
+* [[File:Achieve-Mindbender.jpg|width=24x24|link=]] '''Mindbender''': Fill 100 entries in the [[Collection]].
+
+==Patch 0.7.2 (The Holy One) - 9 June 2022==
+Patch Notes: [[Updates/Patch_0.7.2|Patch 0.7.2]]
+<br>
+<br>
+Content added in version 0.7.2:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Zi'Assunta Belpaese|link=Zi'Assunta Belpaese}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Vento Sacro|link=Vento Sacro}}
+
+'''1 New [[Evolution]]''':
+* {{slink|Fuwalafuwaloo|link=Fuwalafuwaloo}}, union of Vento Sacro and [[Bloody Tear]].
+
+'''1 New [[Passive items|Passive Item]]''':
+* {{slink|Torrona's Box|link=Torrona's Box}}
+
+'''1 New [[PowerUps|PowerUp]]''':
+* {{slink|Torrona's Box|link=Omni}}
+
+'''2 New [[Arcanas]]''':
+* [[File:Icon-Mad Groove.png|width=24x24|link=Mad Groove (VIII)]] [[Mad Groove (VIII)|Mad Groove]]
+* [[File:Icon-Beginning.png|width=24x24|link=Beginning (X)]] [[Beginning (X)|Beginning]]
+
+'''15 New [[Enemies]]''':
+* {{slink|Reaper Trainee}}
+* {{slink|Tetrabrachia}}
+* {{slink|Succubus (enemy)|txt=Succubus}}
+* {{slink|Archon Fiamma}}
+* {{slink|Archon Rame}}
+* {{slink|Archon Oro}}
+* {{slink|The Trickster}}
+* {{slink|Demon Priest}}
+* {{slink|Demon Beast}}
+* {{slink|Archdemon}}
+* {{slink|Stage Killer}}
+* {{slink|Fallen Cherub}}
+* {{slink|Fallen Cherubbello}}
+* {{slink|Fallen Throne}}
+* {{slink|Hag}}
+
+'''4 New Skins''':
+* {{slink|Antonio Belpaese|txt=Default Antonio Belpaese}}
+* {{slink|Imelda Belpaese|txt=Default Imelda Belpaese}}
+* {{slink|Pasqualina Belpaese|txt=Default Pasqualina Belpaese}}
+* {{slink|Gennaro Belpaese|txt=Default Gennaro Belpaese}}
+
+'''2 New [[Secrets]]''':
+* {{slink|Smith IV|link=Smith IV}}
+* {{slink|Minnah Mannarah|link=Minnah Mannarah}}
+
+'''2 New [[Music]] Tracks''':
+* [[File:Music-Before Concession.png|width=24x24|link=]] [[Before Concession]]
+* [[File:Music-Moms are Tough.png|width=24x24|link=]] [[Moms are Tough]]
+
+'''9 New [[Achievements]]''':
+* [[File:Achieve-Cappella Magna.jpg|width=24x24|link=]] '''Cappella Magna''': Reach Level 80 in [[Gallo Tower]].
+* [[File:Achieve-Vento Sacro.jpg|width=24x24|link=]] '''Vento Sacro''': Survive 15 minutes with Zi'Assunta.
+* [[File:Achieve-Omni.jpg|width=24x24|link=]] '''Omni''': Get Torrona's Box to Level 9.
+* [[File:Achieve-Torrona's Box.jpg|width=24x24|link=]] '''Torrona's Box''': Hold 6 different weapon evolutions at once.
+* [[File:Achieve-Coffin.jpg|width=24x24|link=]] '''Zi'Assunta''': Find and open the [[coffin]] in the Cappella Magna.
+* [[File:Achieve-Hyper Cappella Magna.jpg|width=24x24|link=]] '''Hyper Cappella Magna''': Defeat the [[Trinacria]] in the Cappella Magna.
+* [[File:Achieve-Mad Groove.jpg|width=24x24|link=]] '''VIII - Mad Groove''': Reach 31 minutes in the [[Mad Forest]].
+* [[File:Achieve-Beginning.jpg|width=24x24|link=]] '''X - Beginning''': Reach Level 99 with [[Antonio Belpaese|Antonio]].
+* [[File:Achieve-Fuwalafuwaloo.jpg|width=24x24|link=]] '''Fuwalafuwaloo''': Unite Vento Sacro and Bloody Tear.
+
+'''Misc''':
+*First version of [[Cappella Magna]]
+
+'''1 Removed Content''':
+* [[Count]]
+
+==Patch 0.6.1 (The Weird One) - 23 May 2022==
+Patch Notes: [[Updates/Patch_0.6.1|Patch 0.6.1]]
+<br>
+<br>
+Content added in version 0.6.1:
+
+'''2 New [[Characters]]''':
+* {{slink|Iguana Gallo Valletto|link=Iguana Gallo Valletto}}
+* {{slink|Divano Thelma|link=Divano Thelma}}
+
+'''2 New [[Evolution|Evolutions]]''':
+* {{slink|Infinite Corridor|link=Infinite Corridor}}, evolution of the [[Clock Lancet]]
+* {{slink|Crimson Shroud|link=Crimson Shroud}}, evolution of the [[Laurel]]
+
+'''4 New [[Passive items|Passive Items]]''':
+* {{slink|Silver Ring|link=Silver Ring}}
+* {{slink|Gold Ring|link=Gold Ring}}
+* {{slink|Metaglio Left|link=Metaglio Left}}
+* {{slink|Metaglio Right|link=Metaglio Right}}
+
+'''2 New [[Relics]]''':
+* {{slink|Glass Vizard|link=Glass Vizard}}
+* [[File:Icon-Yellow Sign.png|width=24x24|link=]] [[Yellow Sign]]
+
+'''2 New [[Arcanas]]''':
+* [[File:Icon-Out of Bounds.png|width=24x24|link=Out of Bounds (XII)]] [[Out of Bounds (XII)|Out of Bounds]]
+* [[File:Icon-Jail of Crystal.png|width=24x24|link=Jail of Crystal (XIV)]] [[Jail of Crystal (XIV)|Jail of Crystal]]
+
+'''2 New [[Stages]]''':
+* {{StageNavEntry|Moongolow}}
+* {{StageNavEntry|Holy Forbidden}}
+
+'''17 New [[Enemies]]''':
+* {{slink|Serpentvine}}
+* {{slink|Non-Giant Enemy Crab}}
+* {{slink|Sig.ra Blu}}
+* {{slink|Nightshade}}
+* {{slink|Garlic (enemy)|txt=Garlic}}
+* {{slink|Moongolow Atlanteans}}
+* {{slink|Unknown}}
+* {{slink|Trinacria}}
+* {{slink|The Maddener}}
+* {{slink|Fake Fallen Cherub}}
+* {{slink|Fake Fallen Cherubbello}}
+* {{slink|Sun Atlantean}}
+* {{slink|Moon Atlantean}}
+* {{slink|City Atlantean}}
+* {{slink|Volcano Atlantean}}
+* {{slink|Boon Marrabbio (enemy)|txt=Boon Marrabbio}}
+* {{slink|White Hand}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Boon Marrabbio|link=Boon Marrabbio}}
+
+'''2 New [[Music]] Tracks''':
+* [[File:Music-When the Clouds Drown.png|width=24x24|link=]] [[When the Clouds Drown]]
+* [[File:Music-Before Concession X.png|width=24x24|link=]] [[Before Concession X]]
+
+'''8 New [[Achievements]]''':
+* [[File:Achieve-Glass Vizard.jpg|width=24x24|link=]] '''Glass Vizard''': Find and buy the Glass Vizard.
+* [[File:Achieve-Yellow Sign.jpg|width=24x24|link=]] '''I can't see anything...''': Find the Yellow Sign.
+* [[File:Achieve-Moongolow.jpg|width=24x24|link=]] '''Moongolow''': Unlock Hyper mode for 4 stages.
+* [[File:Achieve-Out of Bounds.jpg|width=24x24|link=]] '''XII - Out of Bounds''': Reach 31 minutes in the [[Gallo Tower]].
+* [[File:Achieve-Jail of Crystal.jpg|width=24x24|link=]] '''XIV - Jail of Crystal''': Reach Level 99 with [[Pasqualina Belpaese|Pasqualina]].
+* [[File:Achieve-Skip.jpg|width=24x24|link=]] '''Skip 4''': Survive 15 minutes in Moongolow.
+* [[File:Achieve-Infinite Corridor.jpg|width=24x24|link=]] '''Seeker of the Infinite Corridor''': Obtain the Infinite Corridor.
+* [[File:Achieve-Crimson Shroud.jpg|width=24x24|link=]] '''Seeker of the Crimson Shroud''': Obtain the Crimson Shroud.
+
+==Patch 0.5.0 (The esoteric one) - 12 April 2022==
+Patch Notes: [[Updates/Patch_0.5.0|Patch 0.5.0]]
+<br>
+<br>
+Content added in version 0.5.0:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Giovanna Grana|link=Giovanna Grana}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Gatti Amari|link=Gatti Amari}}
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Randomazzo|link=Randomazzo}}
+
+'''6 New [[Arcanas]]''':
+* [[File:Icon-Awake.png|width=24x24|link=Awake (IV)]] [[Awake (IV)|Awake]]
+* [[File:Icon-Chaos in the Dark Night.png|width=24x24|link=Chaos in the Dark Night (V)]] [[Chaos in the Dark Night (V)|Chaos in the Dark Night]]
+* [[File:Icon-Sarabande of Healing.png|width=24x24|link=Sarabande of Healing (VI)]] [[Sarabande of Healing (VI)|Sarabande of Healing]]
+* [[File:Icon-Slash.png|width=24x24|link=Slash (XVI)]] [[Slash (XVI)|Slash]]
+* [[File:Icon-Lost & Found Painting.png|width=24x24|link=Lost & Found Painting (XVII)]] [[Lost & Found Painting (XVII)|Lost & Found Painting]]
+* [[File:Icon-Heart of Fire.png|width=24x24|link=Heart of Fire (XIX)]] [[Heart of Fire (XIX)|Heart of Fire]]
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Gatti Amari.png|width=24x24|link=]] [[Gatti Amari (track)|Gatti Amari]]
+
+'''10 New [[Achievements]]''':
+* [[File:Achieve-Gatti Amari.jpg|width=24x24|link=]] '''Gatti Amari''': Survive 15 minutes with Giovanna.
+* [[File:Achieve-Randomazzzo.jpg|width=24x24|link=]] '''Randomazzo''': Find the Randomazzo.
+* [[File:Achieve-Coffin.jpg|width=24x24|link=]] '''Giovanna''': Find and open the [[coffin]] in the [[Inlaid Library]].
+* [[File:Achieve-Awake.jpg|width=24x24|link=]] '''IV - Awake''': Reach Level 99 with [[Krochi Freetto|Krochi]].
+* [[File:Achieve-Chaos in the Dark Night.jpg|width=24x24|link=]] '''V - Chaos in the Dark Night''': Reach Level 99 with Giovanna.
+* [[File:Achieve-Sarabande of Healing.jpg|width=24x24|link=]] '''VI - Sarabande of Healing''': Find the Randomazzo.
+* [[File:Achieve-Slash.jpg|width=24x24|link=]] '''XVI - Slash''': Reach Level 99 with [[Lama Ladonna|Lama]].
+* [[File:Achieve-Lost & Found Painting.jpg|width=24x24|link=]] '''XVII - Lost & Found Painting''': Reach Level 99 with [[Poppea Pecorina|Poppea]].
+* [[File:Achieve-Heart of Fire.jpg|width=24x24|link=]] '''XIX - Heart of Fire''': Reach Level 99 with [[Arca Ladonna|Arca]].
+* [[File:Achieve-Banish.jpg|width=24x24|link=]] '''Banish 3''': Fill 80 entries in the [[Collection]].
+<br>
+===Patch 0.5.1 - 24 April 2022===
+Patch Notes: [[Updates/Patch_0.5.1|Patch 0.5.1]]
+<br>
+<br>
+Content added in version 0.5.1:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|O'Sole Meeo|link=O'Sole Meeo}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Celestial Dusting|link=Celestial Dusting}}
+
+'''2 New [[Arcanas]]''':
+* [[File:Icon-Iron Blue Will.png|width=24x24|link=Iron Blue Will (VII)]] [[Iron Blue Will (VII)|Iron Blue Will]]
+* [[File:Icon-Waltz of Pearls.png|width=24x24|link=Waltz of Pearls (XI)]] [[Waltz of Pearls (XI)|Waltz of Pearls]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|The Bone Zone}}
+
+'''3 New [[Enemies]]''':
+* {{slink|Skeleton Panther}}
+* {{slink|Giant Skeleton}}
+* {{slink|Skeletone}}
+
+'''6 New [[Achievements]]''':
+* [[File:Achieve-O'Sole Meeo.jpg|width=24x24|link=]] '''O'Sole Meeo''': Defeat a total of 3000 [[Dragon Shrimp|Dragon Shrimps]].
+* [[File:Achieve-The Bone Zone.jpg|width=24x24|link=]] '''The Bone Zone''': Unlock Hyper mode for 3 stages.
+* [[File:Achieve-Iron Blue Will.jpg|width=24x24|link=]] '''VII - Iron Blue Will''': Reach Level 99 with [[Gennaro Belpaese|Gennaro]].
+* [[File:Achieve-Waltz of Pearls.jpg|width=24x24|link=]] '''XI - Waltz of Pearls''': Reach Level 99 with [[Imelda Belpaese|Imelda]].
+* [[File:Achieve-Reroll.jpg|width=24x24|link=]] '''Reroll 4''': Reach Level 100 with O'Sole.
+* [[File:Achieve-Skip.jpg|width=24x24|link=]] '''Skip 3''': Survive 30 minutes in The Bone Zone.
+
+'''Misc''':
+* {{slink|Randomazzo|txt=Arcana selection toggling}}
+* {{slink|Randomazzo|txt=Random first Arcana pick}}
+<br>
+
+===Patch 0.5.2 (NOT FOR KIDS) - 8 May 2022===
+Patch Notes: [[Updates/Patch_0.5.2|Patch 0.5.2]]
+<br>
+<br>
+Content added in version 0.5.2:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Concetta Caciotta|link=Concetta Caciotta}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Shadow Pinion|link=Shadow Pinion}}
+
+'''2 New [[Evolution|Evolutions]]''':
+* {{slink|Vicious Hunger|link=Vicious Hunger}}, evolution of the [[Gatti Amari]]
+* {{slink|Valkyrie Turner|link=Valkyrie Turner}}, evolution of the Shadow Pinion
+
+'''1 New [[Pickups|Pickup]]''':
+* {{slink|Gilded Clover|link=Gilded Clover}}
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Magic Banger|link=Magic Banger}}
+
+'''2 New [[Arcanas]]''':
+* [[File:Icon-Disco of Gold.png|width=24x24|link=Disco of Gold (XV)]] [[Disco of Gold (XV)|Disco of Gold]]
+* [[File:Icon-Boogaloo of Illusions.png|width=24x24|link=Boogaloo of Illusions (XVIII)]] [[Boogaloo of Illusions (XVIII)|Boogaloo of Illusions]]
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Peji Eighteen.png|width=24x24|link=]] [[Peji Eighteen]]
+
+'''8 New [[Achievements]]''':
+* [[File:Achieve-Shadow Pinion.jpg|width=24x24|link=]] '''Shadow Pinion''': Survive 15 minutes with Concetta.
+* [[File:Achieve-Magic Banger.jpg|width=24x24|link=]] '''Magic Banger''': Find the Magic Banger.
+* [[File:Achieve-Coffin.jpg|width=24x24|link=]] '''Concetta''': Find and open the [[coffin]] in the [[Gallo Tower]].
+* [[File:Achieve-Disco of Gold.jpg|width=24x24|link=]] '''XV - Disco of Gold''': Reach 31 minutes in the [[Inlaid Library]].
+* [[File:Achieve-Boogaloo of Illusions.jpg|width=24x24|link=]] '''XVIII - Boogaloo of Illusions''': Reach Level 99 with Concetta.
+* [[File:Achieve-Banish.jpg|width=24x24|link=]] '''Banish 4''': Fill 90 entries in the [[Collection]].
+* [[File:Achieve-Vicious Hunger.jpg|width=24x24|link=]] '''Vicious Hunger''': Evolve the Gatti Amari.
+* [[File:Achieve-Valkyrie Turner.jpg|width=24x24|link=]] '''Valkyrie Turner''': Evolve the Shadow Pinion.
+
+'''1 Removed Content''':
+* [[Crazy Escape]]
+
+==Patch 0.4.2 - 5 April 2022==
+Patch Notes: [[Updates/Patch_0.4.2|Patch 0.4.2]]
+<br>
+<br>
+Content added in version 0.4.2:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Bianca Ramba|link=Bianca Ramba}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Carréllo|link=Carréllo}}
+
+'''1 New [[Evolution]]''':
+* {{slink|NO FUTURE|link=NO FUTURE}}, evolution of the [[Runetracer]]
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Sorceress' Tears|link=Sorceress' Tears}}
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Gallo Tower}}
+
+'''17 New [[Enemies]]''':
+* {{slink|Skullino}}
+* {{slink|Skulorosso}}
+* {{slink|Scarleton}}
+* {{slink|Dragon Shrimp}}
+* {{slink|Elite Devil}}
+* {{slink|Undead Mage}}
+* {{slink|Ghiavolo}}
+* {{slink|Bloodbath}}
+* {{slink|Impefinger}}
+* {{slink|Harzia}}
+* {{slink|Gallo (enemy)}}
+* {{slink|Archon Disco}}
+* {{slink|Archon Spada}}
+* {{slink|Manticore}}
+* {{slink|Giant Enemy Crab}}
+* {{slink|The Drowner}}
+* {{slink|Meat Golem}}
+
+'''2 New [[Secrets]]''':
+* {{slink|Toastie|link=Toastie}}
+* {{slink|Leda|link=Leda}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Gaze up at the Stars.png|width=24x24|link=]] [[Gaze up at the Stars]]
+
+'''7 New [[Achievements]]''':
+* [[File:Achieve-Gallo Tower.jpg|width=24x24|link=]] '''Gallo Tower''': Reach Level 60 in [[Dairy Plant]].
+* [[File:Achieve-Sorceress' Tears.jpg|width=24x24|link=]] '''Sorceress' Tears''': Find the Sorceress' Tears.
+* [[File:Achieve-Ramba.jpg|width=24x24|link=]] '''Bianca Ramba''': Defeat a total of 3000 [[Milk Elemental|Milk Elementals]].
+* [[File:Achieve-Hyper Gallo Tower.jpg|width=24x24|link=]] '''Hyper Gallo Tower''': Defeat the [[Giant Enemy Crab]] in the Gallo Tower.
+* [[File:Achieve-Reroll.jpg|width=24x24|link=]] '''Reroll 3''': Reach Level 100 with Bianca Ramba.
+* [[File:Achieve-Banish.jpg|width=24x24|link=]] '''Banish 2''': Fill 70 entries in the [[Collection]].
+* [[File:Achieve-NO FUTURE.jpg|width=24x24|link=]] '''NO FUTURE''': Evolve the [[Runetracer]].
+
+==Patch 0.3.0 - 2 March 2022==
+Patch Notes: [[Updates/Patch_0.3.0|Patch 0.3.0]]
+<br>
+<br>
+Content added in version 0.3.0:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Poppea Pecorina|link=Poppea Pecorina}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Song of Mana|link=Song of Mana}}
+
+'''1 New [[Evolution]]:'''
+* {{slink|Mannajja|link=Mannajja}}, evolution of the Song of Mana
+
+'''1 New [[Relics|Relic]]''':
+* {{slink|Milky Way Map|link=Milky Way Map}}
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Dairy Plant}}
+
+'''20 New [[Enemies]]''':
+* {{slink|Merman}}
+* {{slink|The Stalker}}
+* {{slink|Lizard Rook}}
+* {{slink|Twin Snakes}}
+* {{slink|Milk Elemental}}
+* {{slink|Lizard Pawn}}
+* {{slink|Minotaur}}
+* {{slink|Jellyfish}}
+* {{slink|Skeleton Ninja}}
+* {{slink|Mignotaur}}
+* {{slink|Twin Demons}}
+* {{slink|Lost Twin}}
+* {{slink|Melone}}
+* {{slink|Archon Ascia}}
+* {{slink|Archon Lancia}}
+* {{slink|Tritont}}
+* {{slink|Big Golem}}
+* {{slink|Skelewing}}
+* {{slink|Sword Guardian}}
+* {{slink|Gallotrice}}
+
+'''2 New [[Music]] Tracks''':
+* [[File:Music-Iron Green Intent.png|width=24x24|link=]] [[Iron Green Intent]]
+* [[File:Music-Song Of Mana.png|width=24x24|link=]] [[Song Of Mana]]
+
+'''6 New [[Achievements]]''':
+* [[File:Achieve-Dairy Plant.jpg|width=24x24|link=]] '''Dairy Plant''': Reach Level 40 in [[Inlaid Library]].
+* [[File:Achieve-Song Of Mana.jpg|width=24x24|link=]] '''Song of Mana''': Survive 15 minutes with Poppea.
+* [[File:Achieve-Milky Way Map.jpg|width=24x24|link=]] '''Milky Way Map''': Find the Milky Way Map.
+* [[File:Achieve-Coffin.jpg|width=24x24|link=]] '''Poppea''': Find and open the [[coffin]] in the Dairy Plant.
+* [[File:Achieve-Hyper Dairy Plant.jpg|width=24x24|link=]] '''Hyper Dairy Plant''': Defeat the [[Sword Guardian]] in the Dairy Plant.
+* [[File:Achieve-Mannajja.jpg|width=24x24|link=]] '''Mannajja''': Evolve the Song of Mana.
+<br>
+===Patch 0.3.1 (the cute one) - 12 March 2022===
+Patch Notes: [[Updates/Patch_0.3.1|Patch 0.3.1]]
+<br>
+<br>
+Content added in version 0.3.1:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Christine Davain|link=Christine Davain}}
+
+'''1 New [[Evolution]]''':
+* {{slink|Gorgeous Moon|link=Gorgeous Moon}}, evolution of the [[Pentagram]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Il Molise}}
+
+'''7 New [[Enemies]]''':
+* {{slink|Sad Molisano}}
+* {{slink|Happy Molisano}}
+* {{slink|Containers}}
+* {{slink|Molisano Grosso}}
+* {{slink|Cute Molisano}}
+* {{slink|Old Molisano}}
+* {{slink|Dead Molisano}}
+
+'''4 New [[Achievements]]''':
+* [[File:Achieve-Christine.jpg|width=24x24|link=]] '''Christine''': Get Pentagram to Level 7.
+* [[File:Achieve-Il Molise.jpg|width=24x24|link=]] '''Il Molise''': Unlock Hyper mode for 3 stages.
+* [[File:Achieve-Skip.jpg|width=24x24|link=]] '''Skip 1''': Survive 15 minutes in Il Molise.
+* [[File:Achieve-Gorgeous Moon.jpg|width=24x24|link=]] '''Gorgeous Moon''': Evolve the Pentagram.
+<br>
+
+===Patch 0.3.2 - 25 March 2022===
+Patch Notes: [[Updates/Patch_0.3.2|Patch 0.3.2]]
+<br>
+<br>
+Content added in version 0.3.2:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Pugnala Provola|link=Pugnala Provola}}
+
+'''2 New [[Weapons]]''':
+* {{slink|Phiera Der Tuphello|link=Phiera Der Tuphello}}
+* {{slink|Eight The Sparrow|link=Eight The Sparrow}}
+
+'''1 New [[Evolution]]''':
+* {{slink|Phieraggi|link=Phieraggi}}, union of Phiera Der Tuphello and Eight The Sparrow
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Banish.png|width=24x24|link=Banish]] [[Banish]]
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Red & Blue.png|width=24x24|link=]] [[Red & Blue]]
+
+'''5 New [[Achievements]]''':
+* [[File:Achieve-Phiera Der Tuphello.jpg|width=24x24|link=]] '''Phiera Der Tuphello''': Survive 10 minutes with Pugnala.
+* [[File:Achieve-Eight The Sparrow.jpg|width=24x24|link=]] '''Eight The Sparrow''': Survive 15 Minutes with Pugnala.
+* [[File:Achieve-Coffin.jpg|width=24x24|link=]] '''Pugnala''': Find and open the [[coffin]] in the [[Mad Forest]].
+* [[File:Achieve-Banish.jpg|width=24x24|link=]] '''Banish 1''': Fill 60 entries in the [[Collection]].
+* [[File:Achieve-Phieraggi.jpg|width=24x24|link=]] '''Phieraggi''': Unite Phiera Der Tuphello and Eight The Sparrow.
+
+==Patch 0.2.0 - 4 November 2021==
+Patch Notes: [[Updates/v0.2.0_now_available|v0.2.0 now available]]
+<br>
+<br>
+Content added in version 0.2.0:
+
+'''2 New [[Characters]]''':
+* {{slink|Arca Ladonna|link=Arca Ladonna}}
+* {{slink|Porta Ladonna|link=Porta Ladonna}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Pentagram|link=Pentagram}}
+
+'''4 New [[Achievements]]''':
+* [[File:Achieve-Pentagram.jpg|width=24x24|link=]] '''Pentagram''': Survive 20 minutes with any character.
+* [[File:Achieve-Arca.jpg|width=24x24|link=]] '''Arca''': Get [[Fire Wand]] to Level 4.
+* [[File:Achieve-Porta.jpg|width=24x24|link=]] '''Porta''': Get [[Lightning Ring]] to Level 4.
+* [[File:Achieve-Hyper Mad Forest.jpg|width=24x24|link=]] '''Hyper Mad Forest''': Defeat the giant [[Venus]] in the Mad Forest.
+
+'''Misc''':
+* [[Hyper Mode]]
+<br>
+===Patch 0.2.4 - 24 December 2021===
+Patch Notes: [[Updates/Patch_0.2.4:_Tweaks_and_minor_content_update|Patch 0.2.4: Tweaks and minor content update]]
+<br>
+<br>
+Content added in version 0.2.4:
+
+'''2 New [[Evolution|Evolutions]]''':
+*{{slink|Bloody Tear|link=Bloody Tear}}, evolution of the [[Whip]].
+*{{slink|Heaven Sword|link=Heaven Sword}}, evolution of the [[Cross]].
+<br>
+===Patch 0.2.5 - 2 January 2022===
+Patch Notes: [[Updates/Patch_0.2.5:_new_stage_and_achievements|Patch 0.2.5: new stage and achievements]]
+<br>
+<br>
+Content added in version 0.2.5:
+
+'''2 New [[Passive items|Passive Items]]''':
+* {{slink|Pummarola|link=Pummarola}}
+* {{slink|Stone Mask|link=Stone Mask}}
+
+'''2 New [[PowerUps]]''':
+* [[File:PowerUp-Recovery.png|width=24x24|link=Recovery]] [[Recovery]]
+* [[File:PowerUp-Greed.png|width=24x24|link=Greed]] [[Greed]]
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Inlaid Library}}
+
+'''13 New [[Enemies]]''':
+* {{slink|Dust Elemental}}
+* {{slink|Sig.ra Rossi}}
+* {{slink|Musc Musc}}
+* {{slink|Sneaky Head}}
+* {{slink|Musc Musc}}
+* {{slink|Mummy}}
+* {{slink|Testa di Mano}}
+* {{slink|Lionhead}}
+* {{slink|Merdusa}}
+* {{slink|Undead Witch}}
+* {{slink|Undead Sassy Witch}}
+
+* {{slink|Nesufritto}}
+* {{slink|Skullone}}
+* {{slink|Count}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Reincarnated Echoes.png|width=24x24|link=]] [[Crazy Escape]]
+
+'''11 New [[Achievements]]''':
+* [[File:Achieve-Inlaid Library.jpg|width=24x24|link=]] '''Inlaid Library''': Reach level 20 in [[Mad Forest]].
+* [[File:Achieve-Pummarola.jpg|width=24x24|link=]] '''Pummarola''': Survive 5 minutes with [[Gennaro Belpaese|Gennaro]].
+* [[File:Achieve-Stone Mask.jpg|width=24x24|link=]] '''Stone Mask''': Find a Stone Mask.
+* [[File:Achieve-Hyper Inlaid Library.jpg|width=24x24|link=]] '''Hyper Inlaid Library''': Defeat the [[Nesuferit]] in the Inlaid Library.
+* [[File:Achieve-Bloody Tear.jpg|width=24x24|link=]] '''Bloody Tear''': Evolve the [[Whip]].
+* [[File:Achieve-Holy Wand.jpg|width=24x24|link=]] '''Holy Wand''': Evolve the [[Magic Wand]].
+* [[File:Achieve-Thousand Edge.jpg|width=24x24|link=]] '''Thousand Edge''': Evolve the [[Knife]].
+* [[File:Achieve-Death Spiral.jpg|width=24x24|link=]] '''Death Spiral''': Evolve the [[Axe]].
+* [[File:Achieve-Unholy Vespers.jpg|width=24x24|link=]] '''Unholy Vespers''': Evolve the [[King Bible]].
+* [[File:Achieve-Heaven Sword.jpg|width=24x24|link=]] '''Heaven Sword''': Evolve the [[Cross]].
+* [[File:Achieve-Hellfire.jpg|width=24x24|link=]] '''Hellfire''': Evolve the [[Fire Wand]].
+
+'''Misc''':
+* [[PowerUp]] refunding.
+<br>
+
+===Patch 0.2.7 - 10 January 2022===
+Patch Notes: [[Updates/Patch_0.2.7_-_small_update_%26_a_lot_of_text|Patch 0.2.7 - small update & a lot of text]]
+<br>
+<br>
+Content added in version 0.2.7:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Poe Ratcho|link=Poe Ratcho}}
+
+'''1 New [[Achievements|Achievement]]''':
+* [[File:Achieve-Poe.jpg|width=24x24|link=]] '''Poe''': Get [[Garlic]] to Level 7.
+<br>
+===Patch 0.2.9 - 21 January 2022===
+Patch Notes: [[Updates/35th_Anniversary_Patch|35th Anniversary Patch]]
+<br>
+<br>
+Content added in version 0.2.9:
+
+'''2 New [[Evolution|Evolutions]]''':
+* {{slink|Soul Eater|link=Soul Eater}}, evolution of the [[Garlic]].
+* {{slink|Vandalier|link=Vandalier}}, union of [[Peachone]] and [[Ebony Wings]]
+
+'''1 New [[Pickups|Pickup]]''':
+* {{slink|Nduja Fritta Tanto|link=Nduja Fritta Tanto}}
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Exdash Exiviiq|link=Exdash Exiviiq}}
+
+'''2 New [[Achievements]]''':
+* [[File:Achieve-Soul Eater.jpg|width=24x24|link=]] '''Soul Eater''': Evolve the Garlic.
+* [[File:Achieve-Vandalier.jpg|width=24x24|link=]] '''Vandalier''': Unite Ebony Wings and Peachone.
+<br>
+===Patch 0.2.10 - 30 January 2022===
+Patch Notes: [[Updates/Patch_0.2.10_and_news|Patch 0.2.10 and news]]
+<br>
+<br>
+Content added in version 0.2.10:
+
+'''2 New [[Characters]]''':
+* {{slink|Suor Clerici|link=Suor Clerici}}
+* {{slink|Dommario|link=Dommario}}
+
+'''1 New [[Stages|Stage]]''':
+* {{StageNavEntry|Green Acres}}
+
+'''1 New [[Music]] Track''':
+* [[File:Music-Reincarnated Echoes.png|width=24x24|link=]] [[Reincarnated Echoes]]
+
+'''3 New [[Achievements]]''':
+* [[File:Achieve-Clerici.jpg|width=24x24|link=]] '''Suor Clerici''': Recover a total of 1000 HP.
+* [[File:Achieve-Dommario.jpg|width=24x24|link=]] '''Dommario''': Earn 5000 gold coins in a single run.
+* [[File:Achieve-Green Acres.jpg|width=24x24|link=]] '''Green Acres''': Unlock Hyper mode for 2 stages.
+
+'''Misc''':
+* Epilepsy warning on game boot.
+<br>
+===Patch 0.2.11 - 5 February 2022===
+Patch Notes: [[Updates/Patch_0.2.11|Patch 0.2.11]]
+<br>
+<br>
+Content added in version 0.2.11:
+
+'''1 New [[Characters|Character]]''':
+* {{slink|Krochi Freetto|link=Krochi Freetto}}
+
+'''1 New [[Evolution]]''':
+* {{slink|La Borra|link=La Borra}}, evolution of the [[Santa Water]]
+
+'''1 New [[Passive items|Passive Item]]''':
+* {{slink|Tirajisú|link=Tirajisú}}
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Revival.png|width=24x24|link=Revival]] [[Revival]]
+
+'''1 New [[Music]] Track''':
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[No Mortals Allowed]]
+
+'''3 New [[Achievements]]''':
+* [[File:Achieve-Tiragisú.jpg|width=24x24|link=]] '''Tiragisú''': Survive 20 minutes with Krochi.
+* [[File:Achieve-Krochi.jpg|width=24x24|link=]] '''Krochi''': Defeat a total of 100000 enemies.
+* [[File:Achieve-La Borra.jpg|width=24x24|link=]] '''La Borra''': Evolve the Santa Water.
+<br>
+===Patch 0.2.12 - 13 February 2022===
+Patch Notes: [[Updates/Patch_0.2.12_-_small_update|Patch 0.2.12 - small update]]
+<br>
+<br>
+Content added in version 0.2.12:
+
+'''1 New [[Evolution]]''':
+* {{slink|Thunder Loop|link=Thunder Loop}}, evolution of the [[Lightning Ring]]
+
+'''2 New [[PowerUps]]''':
+* [[File:PowerUp-Reroll.png|width=24x24|link=Reroll]] [[Reroll]]
+* [[File:PowerUp-Skip.png|width=24x24|link=Skip]] [[Skip]]
+
+'''1 New [[Secrets|Secret]]''':
+* {{slink|Mask of the Red Death|link=Mask of the Red Death}}
+
+'''3 New [[Achievements]]''':
+* [[File:Achieve-Reroll.jpg|width=24x24|link=]] '''Reroll 1''': Reach Level 100 with [[Mortaccio]].
+* [[File:Achieve-Skip.jpg|width=24x24|link=]] '''Skip 2''': Survive 30 minutes in [[Green Acres]].
+* [[File:Achieve-Thunder Loop.jpg|width=24x24|link=]] '''Thunder Loop''': Evolve the [[Lightning Ring]].
+<br>
+===Patch 0.2.13 - 19 February 2022===
+Patch Notes: [[Updates/What_a_horrible_night_to_have_a_Patch_0.2.13|What a horrible night to have a Patch 0.2.13]]
+<br>
+<br>
+Content added in version 0.2.13:
+
+'''2 New [[Characters]]''':
+* {{slink|Lama Ladonna|link=Lama Ladonna}}
+* {{slink|Yatta Cavallo|link=Yatta Cavallo}}
+
+'''1 New [[Weapons|Weapon]]''':
+* {{slink|Cherry Bomb|link=Cherry Bomb}}
+
+'''1 New [[Passive items|Passive Item]]''':
+* {{slink|Skull O'Maniac|link=Skull O'Maniac}}
+
+'''1 New [[PowerUps|PowerUp]]''':
+* [[File:PowerUp-Curse.png|width=24x24|link=Curse]] [[Curse]]
+
+'''4 New [[Achievements]]''':
+* [[File:Achieve-Lama.jpg|width=24x24|link=]] '''Lama''': Survive for 20 minutes with at least 10% curse.
+* [[File:Achieve-Skull O'Maniac.jpg|width=24x24|link=]] '''Skull O'Maniac''': Survive 30 minutes with Lama.
+* [[File:Achieve-Cavallo.jpg|width=24x24|link=]] '''Yatta Cavallo''': Defeat a total of 3000 [[Lionhead|Lion Heads]].
+* [[File:Achieve-Reroll.jpg|width=24x24|link=]] '''Reroll 2''': Reach Level 100 with Yatta Cavallo
+
+==Patch 0.1.0 - 27 October 2021==
+Patch Notes: [[Updates/There_exist_tales_that_don't_exist.|There exist tales that don't exist.]]
+<br>
+<br>
+In version 0.1.0, the following content was available in the game:
+
+'''5 [[Characters]]''':
+* {{slink|Antonio Belpaese|link=Antonio Belpaese}}
+* {{slink|Imelda Belpaese|link=Imelda Belpaese}}
+* {{slink|Pasqualina Belpaese|link=Pasqualina Belpaese}}
+* {{slink|Gennaro Belpaese|link=Gennaro Belpaese}}
+* {{slink|Mortaccio|link=Mortaccio}}
+
+'''16 [[Weapons]]''':
+* {{slink|Whip|link=Whip}}
+* {{slink|Magic Wand|link=Magic Wand}}
+* {{slink|Knife|link=Knife}}
+* {{slink|Axe|link=Axe}}
+* {{slink|Cross|link=Cross}}
+* {{slink|King Bible|link=King Bible}}
+* {{slink|Fire Wand|link=Fire Wand}}
+* {{slink|Garlic|link=Garlic}}
+* {{slink|Santa Water|link=Santa Water}}
+* {{slink|Runetracer|link=Runetracer}}
+* {{slink|Lightning Ring|link=Lightning Ring}}
+* {{slink|Peachone|link=Peachone}}
+* {{slink|Ebony Wings|link=Ebony Wings}}
+* {{slink|Clock Lancet|link=Clock Lancet}}
+* {{slink|Laurel|link=Laurel}}
+* {{slink|Bone|link=Bone}}
+
+'''5 [[Evolution|Evolutions]]''':
+* {{slink|Holy Wand|link=Holy Wand}}, evolution of the Magic Wand.
+* {{slink|Thousand Edge|link=Thousand Edge}}, evolution of the Knife.
+* {{slink|Death Spiral|link=Death Spiral}}, evolution of the Axe.
+* {{slink|Unholy Vespers|link=Unholy Vespers}}, evolution of the King Bible.
+* {{slink|Hellfire|link=Hellfire}}, evolution of the Fire Wand.
+
+'''12 [[Passive items|Passive Items]]''':
+* {{slink|Spinach|link=Spinach}}
+* {{slink|Armor|link=Armor (item)|txt=Armor}}
+* {{slink|Hollow Heart|link=Hollow Heart}}
+* {{slink|Empty Tome|link=Empty Tome}}
+* {{slink|Candelabrador|link=Candelabrador}}
+* {{slink|Bracer|link=Bracer}}
+* {{slink|Spellbinder|link=Spellbinder}}
+* {{slink|Duplicator|link=Duplicator}}
+* {{slink|Wings|link=Wings}}
+* {{slink|Attractorb|link=Attractorb}}
+* {{slink|Clover|link=Clover}}
+* {{slink|Crown|link=Crown}}
+
+'''12 [[PowerUps]]''':
+* [[File:PowerUp-Max Health.png|width=24x24|link=Max Health]] [[Max Health]]
+* [[File:PowerUp-Armor.png|width=24x24|link=Armor (stat)]] [[Armor (stat)|Armor]]
+* [[File:PowerUp-MoveSpeed.png|width=24x24|link=Move Speed]] [[Move Speed]]
+* [[File:PowerUp-Might.png|width=24x24|link=Might]] [[Might]]
+* [[File:PowerUp-Speed.png|width=24x24|link=Speed]] [[Speed]]
+* [[File:PowerUp-Duration.png|width=24x24|link=Duration]] [[Duration]]
+* [[File:PowerUp-Area.png|width=24x24|link=Area]] [[Area]]
+* [[File:PowerUp-Cooldown.png|width=24x24|link=Cooldown]] [[Cooldown]]
+* [[File:PowerUp-Amount.png|width=24x24|link=Amount]] [[Amount]]
+* [[File:PowerUp-Magnet.png|width=24x24|link=Magnet]] [[Magnet]]
+* [[File:PowerUp-Luck.png|width=24x24|link=Luck]] [[Luck]]
+* [[File:PowerUp-Growth.png|width=24x24|link=Growth]] [[Growth]]
+
+'''10 [[Pickups]]''':
+* {{slink|Experience Gem}}
+* {{slink|Gold Coin|link=Gold Coin (pickup)|txt=Gold Coin}}
+* {{slink|Coin Bag}}
+* {{slink|Rich Coin Bag}}
+* {{slink|Treasure Chest}}
+* {{slink|Rosary}}
+* {{slink|Orologion}}
+* {{slink|Vacuum}}
+* {{slink|Floor Chicken}}
+* {{slink|Little Clover}}
+
+'''1 [[Stages|Stage]]''':
+* {{StageNavEntry|Mad Forest}}
+
+'''12 [[Enemies]]''':
+* {{slink|Pipeestrello}}
+* {{slink|Zombie}}
+* {{slink|Skeleton}}
+* {{slink|Ghost}}
+* {{slink|Mudman}}
+* {{slink|Flower Wall}}
+* {{slink|Mantichana}}
+* {{slink|Giant Bat}}
+* {{slink|Werewolf}}
+* {{slink|Big Mummy}}
+* {{slink|Venus}}
+* {{slink|The Reaper}}
+
+'''5 [[Music]] Tracks''':
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Side A (track)|Side A]]
+* [[File:Music-The Beginning.png|width=24x24|link=]] [[The Beginning]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Treasure A jingle]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Treasure B jingle]]
+* [[File:Music-No Mortals Allowed.png|width=24x24|link=]] [[Treasure C jingle]]
+
+'''19 [[Achievements]]''':
+* [[File:Achieve-Wings.jpg|width=24x24|link=]] '''Wings''': Reach Level 5.
+* [[File:Achieve-Crown.jpg|width=24x24|link=]] '''Crown''': Reach Level 10.
+* [[File:Achieve-Hollow Heart.jpg|width=24x24|link=]] '''Hollow Heart''': Survive 1 minute with any character.
+* [[File:Achieve-Runetracer.jpg|width=24x24|link=]] '''Runetracer''': Survive 5 minutes with Pasqualina.
+* [[File:Achieve-Peachone.jpg|width=24x24|link=]] '''Peachone''': Survive 10 Minutes with any character.
+* [[File:Achieve-Bracer.jpg|width=24x24|link=]] '''Bracer''': Get King Bible to Level 4.
+* [[File:Achieve-Candelabrador.jpg|width=24x24|link=]] '''Candelabrador''': Get Santa Water to Level 4.
+* [[File:Achieve-Duplicator.jpg|width=24x24|link=]] '''Duplicator''': Get Magic Wand to Level 7.
+* [[File:Achieve-Ebony Wings.jpg|width=24x24|link=]] '''Ebony Wings''': Get Peachone to Level 7.
+* [[File:Achieve-Spellbinder.jpg|width=24x24|link=]] '''Spellbinder''': Get Runetracer to Level 7.
+* [[File:Achieve-Empty Tome.jpg|width=24x24|link=]] '''Empty Tome''': Hold 6 different weapons at once.
+* [[File:Achieve-Fire Wand.jpg|width=24x24|link=]] '''Fire Wand''': Destroy 20 [[Light source|light sources]].
+* [[File:Achieve-Garlic.jpg|width=24x24|link=]] '''Garlic''': Find 5 Floor Chickens.
+* [[File:Achieve-Clover.jpg|width=24x24|link=]] '''Clover''': Find a Little Clover.
+* [[File:Achieve-Magnet.jpg|width=24x24|link=]] '''Magnet''': Find a Vacuum.
+* [[File:Achieve-Clock Lancet.jpg|width=24x24|link=]] '''Clock Lancet''': Find an Orologion.
+* [[File:Achieve-Cross.jpg|width=24x24|link=]] '''Cross''': Find a Rosary.
+* [[File:Achieve-Mortaccio.jpg|width=24x24|link=]] '''Mortaccio''': Defeat a total of 3000 [[Skeleton|Skeletons]].
+* [[File:Achieve-Lightning Ring.jpg|width=24x24|link=]] '''Lightning Ring''': Defeat a total of 5000 enemies.
+
+==External links==
+*[https://store.steampowered.com/news/app/1794680 Vampire Survivors Steam News Hub]
+[[Category:Vampire Survivors]]

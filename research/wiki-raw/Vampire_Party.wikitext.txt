@@ -1,0 +1,55 @@
+﻿{{italic title}}
+{{Infobox Game
+|name1 = ''Vampire Party''
+|image = Vampire Party.jpg
+|developer = [[poncle]]
+|publisher = poncle
+|release =
+* '''Windows''': 18 December, 2026
+|engine = Unity
+|genre = Party
+|platforms = Windows
+|website = 
+}}
+'''''Vampire Party''''' is a party game developed and published by [[poncle]], serving as the second spin-off of {{VS}}. This game was released on Steam for Microsoft Windows on 18 December 2026 and was launched for free for the first 2 days before being priced at $1.99.{{CiteGeneral|url=https://store.steampowered.com/app/5711280/Vampire_Party/|title=Vampire Party on Steam|author=poncle|date=|accessdate=18 December 2026|publisher=|archiveurl=https://megalodon.jp/2026-1219-0533-00/https://store.steampowered.com:443/app/5711280/Vampire_Party/|archivedate=18 December 2026|quote=}}
+
+==Premise==
+{{Quote|In Vampire Party, accidents happen while up to 4 players throw rocks at each other.|Official Steam description}}
+
+==Gameplay==
+In ''Vampire Party'', the player can choose between a free-for-all for 4 players or a 2v2 match. The player can then choose an unlocked stage, then through the pool of unlocked characters, and their weapon of choosing.
+
+After the mode, stage, character(s), and weapon(s) are all selected, the player is tasked to survive for as long as they could through three rounds, lasting 90 seconds each. During these rounds, the player can damage others and/or score points by throwing garlic-shaped rocks or other stage objects at opponents, throwing off opponents themselves, or throwing missiles at them, which can deal area damage. Players can accumulate enough stamina to get to use their weapons, which can be evolved through stray {{Cslink|Evolution}} gems.
+
+Players can die, and once they do, they will remain dead for the rest of the round and turned into a ghost character like {{Slink|Toastie}}. The ghost character can possess bombs and choose to make them detonate at any moment. They can also do a loud ghost-like "oooooo" noise while floating around the stage, though they will get to be revived in the succeeding rounds, if there are any. The player with the highest score accumulated through the three rounds eventually wins a run.
+
+As the player progresses through the game, they will get to unlock and access more stages, characters, and weapons. Furthermore, if the player completes a full round in [[Tiny Bridge]], they can unlock the [[Planar Bazaar]], where they can buy exclusive characters and weapons with coins that are collected from stages.
+
+==Contents==
+*[[Vampire Party/Stages|Stages]]
+*[[Vampire Party/Characters|Characters]]
+*[[Vampire Party/Weapons|Weapons]]
+*[[Vampire Party/Planar Bazaar|Planar Bazaar]]
+*[[Vampire Party/Achievements|Achievements]]
+*[[Vampire Party/Version history|Version history]]
+
+==Trivia==
+*{{slink|Poe Ratcho}} is featured in the desktop icon and the Steam box art of the game.
+*In the character selection menu, the Announcer says "Choose your Vampire Party" instead of "Choose your Vampire Survivor" like in {{vs}} after accessing the [[Character Selection]] menu and after having obtained the {{slink|MP Shout}}.
+**It is a joke on swapping the game title while losing the actual meaning from the prompt.
+**Sung Won Cho, also known as ProZD, retains his role as the Announcer.
+*Garlic, as a weapon, is absent from this game. However, it instead appears as a throwable object.
+*{{Sprite link|La Robba}}'s evolution appears in this game despite it having released before the update that brought the evolution.
+*Within the announcement for ''Vampire Party'', poncle mentioned that a couple of party games, particularly [[w:Poy Poy|''Poy Poy'']] and [[w:Crash Bash|''Crash Bash'']], were the inspirations for this game.{{CiteGeneral|url=https://store.steampowered.com/app/5711280/Vampire_Party/|title=Vampire Survivors - Vampire Party is out now! - Steam News|author=poncle|date=|accessdate=18 December 2026|publisher=|archiveurl=https://megalodon.jp/2026-1219-0645-51/https://store.steampowered.com:443/news/app/1794680/view/562550611789218288|archivedate=18 December 2026|quote=}}
+*The ghost characters are different for each player, depending on their number.
+**Player 1's ghost is {{slink|Toastie}}.
+**Player 2's ghost is {{slink|Exdash Exiviiq}}.
+**Player 3's ghost is {{slink|Smith IV}}.
+**Player 4's ghost is a green ghost that is not based on an existing character.
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://store.steampowered.com/app/5711280 ''Vampire Party'' on Steam]
+{{MediaNav}}

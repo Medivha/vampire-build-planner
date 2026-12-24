@@ -1,0 +1,63 @@
+﻿{{Infobox Arcana
+|type = Darkana
+|name = Colorful Wall (VII)
+|arcana name = Colorful Wall
+|image = [[File:Sprite-Colorful Wall (VII).png]]
+|release = 15 December 2026
+|update = FINAL UPDATE
+|id = D07_COLORFUL_WALL
+|icon = [[File:Icon-Colorful Wall.png]]
+|description = Bouncy projectiles gain an extra bounce or Duration. Projectiles might duplicate after bouncing. Hitting enemies with bouncing projectiles might make them bouncy.
+|affects = {{Sprite|Runetracer|xsmall}}{{Sprite|NO FUTURE|xsmall}}{{Sprite|Bone|xsmall}}{{Sprite|Anima of Mortaccio|xsmall}}{{Sprite|Cherry Bomb|xsmall}}{{Sprite|Yatta Daikarin|xsmall}}{{Sprite|Carréllo|xsmall}}{{Sprite|Celestial Dusting|xsmall}}{{Sprite|Profusione D'Amore|xsmall}}{{Sprite|La Robba|xsmall}}{{Sprite|Vergamena|xsmall}}{{Sprite|One Disserting Angel|xsmall}}{{Sprite|Garneton|xsmall}}{{Sprite|Carnagon Heart|xsmall}}{{Sprite|Tonn'omoto|xsmall}}{{Sprite|Mart-Hello|xsmall}}{{Sprite|Hammer-Dah|xsmall}}{{Sprite|Mille Bolle Blu|xsmall}}{{Sprite|Boo Roo Boolle|xsmall}}{{Sprite|FireBall|xsmall}}{{Sprite|Party Popper|xsmall}}{{Sprite|Party Pooper|xsmall}}{{Sprite|Clear Debris|xsmall}}{{Sprite|Clear Asteroids|xsmall}}{{Sprite|Hats|xsmall}}{{Sprite|Kick|xsmall}}{{Sprite|Triangle Kick|xsmall}}{{Sprite|Eagle Gun|xsmall}}{{Sprite|Pendragon|xsmall}}{{Sprite|Jetstream|xsmall}}{{Sprite|Spirit Rings|xsmall}}{{Sprite|Rings of Calamity|xsmall}}{{Sprite|Emerald Rapture|xsmall}}{{Sprite|Emerald Wave|xsmall}}{{Sprite|Curved Knife|xsmall}}{{Sprite|Bwaka Knife|xsmall}}{{Sprite|Stellar Blade|xsmall}}{{Sprite|Globus|xsmall}}{{Sprite|Speculo Globus|xsmall}}{{Sprite|Carnage Heart|xsmall}}{{Sprite|Gros Michel|xsmall}}{{Sprite|Cavendish|xsmall}}{{Sprite|Clover|link=Luck|xsmall}}[[File:Icon-Iron Blue Will.png|24x24px|link=Iron Blue Will (VII)]][[File:Icon-Waltz of Pearls.png|24x24px|link=Waltz of Pearls (XI)]]
+|unlock = Deal a total of 1000000 damage with [[Cannone Ladonna]]'s timed explosions.
+|notes = 
+}}
+{{quote|Bouncy projectiles gain an extra bounce or Duration. Projectiles might duplicate after bouncing. Hitting enemies with bouncing projectiles might make them bouncy.}}
+'''Colorful Wall (VII)''' is one of the [[Arcanas#Darkanas|Darkanas]] in {{VS}}. It is unlocked by dealing a total of 1,000,000 damage with {{slink|Cannone Ladonna}}'s timed explosions after obtaining the {{slink|Darkasso}}.
+
+==Overview==
+While Colorful Wall (VII) is active, projectiles from the following weapons will either get an extra bounce or extra {{Slink|Duration}}, can duplicate after bouncing, and can make enemies they hit become bouncy:
+
+* {{slink|Runetracer}}, {{slink|NO FUTURE}} and {{slink|Carnage Heart}}
+* {{slink|Bone}} and {{slink|Anima of Mortaccio}}
+* {{slink|Cherry Bomb}} and {{slink|Yatta Daikarin}}
+* {{slink|Carréllo}}
+* {{slink|Celestial Dusting}} and {{slink|Profusione D'Amore}}
+* {{slink|La Robba}}
+* {{slink|Vergamena}} and {{slink|One Disserting Angel}}
+* {{slink|Garneton}} and {{slink|Carnagon Heart}}
+* {{slink|Tonn'omoto}}
+* {{slink|Mart-Hello}} and {{slink|Hammer-Dah}}
+* {{slink|Mille Bolle Blu}} and {{slink|Boo Roo Boolle}}
+* {{slink|FireBall}}
+* {{slink|Party Popper}} and {{slink|Party Pooper}}
+* {{slink|Clear Debris}} and {{slink|Clear Asteroids}}
+* {{slink|Hats}}
+* {{slink|Kick}} and {{slink|Triangle Kick}}
+* {{slink|Eagle Gun}} and {{slink|Pendragon}}
+* {{slink|Jetstream}}
+* {{slink|Spirit Rings}} and {{slink|Rings of Calamity}}
+* {{slink|Emerald Rapture}} and {{slink|Emerald Wave}}
+* {{slink|Curved Knife}} and {{slink|Bwaka Knife}}
+* {{slink|Stellar Blade}}
+* {{slink|Globus}} and {{slink|Speculo Globus}}
+* {{slink|Gros Michel}} and {{slink|Cavendish}}
+
+Colorful Wall (VII) will also affect the weapons affected by {{slink|Iron Blue Will (VII)}} and {{slink|Waltz of Pearls (XI)}}, but only if the player also has those arcana too.
+
+==Update history==
+{{UH|
+* {{UL|update=FINAL UPDATE|date=15 December 2026}}
+** Added to game.
+
+* {{UL|type=beta|update=Public-beta changelog and status [Steam] v1.17.111|date=16 November 2026}}
+** Released in beta version.
+}}
+
+==Trivia==
+*The name of this Arcana is a reference to the song "{{CastlevaniaWiki|The_Discolored_Wall|The Discolored Wall}}", which is the theme song for {{CastlevaniaWiki|Bloodlines_Stage_3|The Leaning Tower of Pisa}} in ''{{CastlevaniaWiki|Castlevania:_Bloodlines|Castlevania: Bloodlines}}''.
+* Colorful Wall (VII) can be unlocked in the {{slink|Forbidden Scrolls of Morbane}} by casting the [[Spells|spell]] "orracli", the reverse of "ilcarro" or "the chariot" in Italian. 
+** This makes Colorful Wall (VII) a representation of [[w:The Chariot (tarot card)|The Chariot]] Major Arcana card in reverse position.
+
+{{stub}}
+{{ArcanaNav}}

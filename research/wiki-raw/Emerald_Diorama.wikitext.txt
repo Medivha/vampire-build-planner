@@ -1,0 +1,85 @@
+﻿{{italic title}}
+{{Otheruses|the DLC}}
+{{Infobox Expansion
+|name = Emerald Diorama
+|image = Emerald Diorama.png
+|release = 10 April 2025
+|update = Vampire Survivors: Emerald Diorama is free and out now
+|platform = [https://store.steampowered.com/app/3451100/Vampire_Survivors_Emerald_Diorama/ Steam], [https://www.xbox.com/en-gb/games/store/vampire-survivors-emerald-diorama/9mxk10m5fn2p Xbox], [https://store.playstation.com/en-gb/product/EB0324-PPSA21703_00-0600084489103006 PlayStation], [https://www.nintendo.com/en-gb/DLC/Vampire-Survivors-Emerald-Diorama-2802638.html Nintendo Switch], [https://store.epicgames.com/en-US/p/vampire-survivors-vampire-survivors-emerald-diorama-9ac68f Epic Game Store], iOS, Android
+|price = Free
+|theme = ''[[w:SaGa: Emerald Beyond|SaGa: Emerald Beyond]]''
+}}
+{{Quote|''In a universe where a single level up choice can change everything, the SaGa: Emerald Beyond characters stand shoulder to shoulder with the Vampire Survivors, united to face their next adventure together. Will the Vampire Survivors be graced by the presence of a vampire? We doubt it, but never say never.''|Official description}}
+'''''Emerald Diorama''''' is the sixth expansion for ''[[Vampire Survivors]]'', released on 10 April 2025. It is the first free expansion to the game. It is themed around the role-playing video game ''[[w:SaGa: Emerald Beyond|SaGa: Emerald Beyond]]''.
+
+==Features==
+'''12+ New [[Characters#Emerald Diorama|Characters]]'''
+
+An eclectic cast of bizarre SaGa protagonists join the Survivors, including:
+
+* {{slink|Tsunanori Mido}} - A fate-forged master of Kugutsu puppets. 
+* {{slink|Ameya Aisling}} - An undercover witch searching for her lost magic (and cats)
+* {{slink|Bonnie Blair}} & {{slink|Formina Franklyn}} - A duo of daring detectives who fight side-by-side with fists and firearms.
+* {{slink|Diva No. 5}} - A songstress mech forsaken for singing a forbidden melody, travelling between different worlds (and robotic bodies) in search of her heart. 
+* '''And Many More! -''' including a teacher of heroes, an Emperor unthawed, and a Dismal King with some bloodthirsty tendencies...
+
+
+'''16+ New Weapons & the [[Glimmer]] mechanic'''
+
+40 new ways to attack, including base [[weapons]], [[evolution]]s, and the sensational Glimmer mechanic from the SaGa series. Whenever you attack with these weapons, there's a chance to spontaneously learn a special technique through the Glimmer system. Swords, magics, punches, and missiles: all the variety of SaGa gets represented!
+
+* {{slink|Fleuret}} - stab enough encroaching enemies and you'll Glimmer the Crystalline Carve, letting you freeze foes whilst cutting them down. 
+* {{slink|Pressure Point}} - unleash a barrage of martial arts blows at close range to Glimmer the far-reaching fire jab Shenlong Firefist.
+* {{slink|Hecaton Machine Gun}} - shoot a blistering salvo of interestingly inaccurate bullets to Glimmer the Bombarding Fire technique, blasting baddies with a massive upheaval of the earth. 
+* {{slink|Hyperion Bazooka}} - master these high-power missiles that explode as they penetrate through hordes of foes to Glimmer the Cosmic Rave to massively multiply your firepower.
+
+
+'''Character parties'''
+
+No JRPG DLC is complete without a squad of odd allies to pal around with. Level up Tsunanori Mido to summon up to 4 Kugutsu puppets, fighting independently with their own weapons in a defensive cross formation. Pick either Bonnie or Formina to play as both intrepid investigators, combining punches and pistols for a powerful partnership. And in the darkness of Yomi, rumours swirl of a Dismal King who can enthrall defeated foes to make his own army of allies…
+
+
+'''Showstopper'''
+
+Survivors never give up! When a SaGa character reaches critical HP they fight back from the brink with a Showstopper, a brief burst of bonus Might, decreased Cooldown, and a little extra Luck to help them survive whatever precarious situation you’ve put them in with a tempest of powered-up projectiles.   
+
+
+'''A New World-Weaving Stage'''
+
+Follow the Emerald Wave through [[Emerald Diorama (stage)|a diorama of interwoven worlds]], the perfect setting to walk sideways while mowing down masses of unusual monsters and bonkers bosses. 
+
+
+'''Remixes of Stupendous SaGa Emerald Beyond [[Music#Emerald Diorama|Tracks]]''' 
+
+🎵"[[A Fierce Engagement - VS version]]"
+
+🎵"[[A Quick Warm-Up - VS version]]"
+
+🎵"[[Against All Odds - VS version]]"
+
+🎵"[[CCPD, Moving Out! - VS version]]"
+
+🎵"[[Darkness Incarned - VS version]]"
+
+🎵"[[Emerald Destinies - VS version]]"
+
+🎵"[[Feel the Beat - VS version]]"
+
+🎵"[[The World's Heartbeat - VS version]]"
+
+🎵"[[Yumeha, Chipper as Ever! - VS version]]"
+
+==Unlock guide==
+{{Main|Unlock Guides#Emerald Diorama}}
+
+==Videos==
+{{#ev:youtube|vrb7lTnklrw|500||Trailer}}
+{{#ev:youtube|DOVsSlOkl2c|500||Story about this DLC}}
+{{#ev:youtube|KFQPjTzRKYc|500||Glimmer Guide}}
+
+==Trivia==
+*The reason why this DLC was made is because Luca Galante, the creator of ''Vampire Survivors'' and the head of [[poncle]], is a long time fan of the [https://sagawiki.org/ ''SaGa'' games]. This prompted poncle to reach out to Square Enix, the owners of the ''SaGa'' IP, to include content from [[wikipedia:SaGa: Emerald Beyond|''SaGa: Emerald Beyond'']] onto ''Vampire Survivors'', which Square Enix allowed poncle to do so.{{CiteGeneral|url = https://poncle.games/emerald-diorama-faq|title = poncle {{!}} Emerald Diorama FAQ|accessdate =27 September 2026}}
+
+==References==
+{{reflist}}
+{{ExpansionNav}}

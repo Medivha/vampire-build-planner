@@ -1,0 +1,33 @@
+{
+  "name": "vs-build-planner",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Vampire Survivors Build Planner — up to date through patch 1.17 (Biggus Discus)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:e2e": "node scripts/e2e-check.mjs",
+    "data:assets": "node scripts/extract-fork-assets.mjs",
+    "data:build": "node scripts/build-dataset.mjs",
+    "data:strategies": "node scripts/build-strategies.mjs",
+    "data:check": "vitest run tests/dataset.test.ts"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "puppeteer-core": "^24.0.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}

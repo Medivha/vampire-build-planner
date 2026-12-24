@@ -1,0 +1,32 @@
+{
+  "_comment": "Wiki display name -> planner item id, for names that do not normalise to the fork's item name. Keys are matched case/accent/punctuation-insensitively.",
+  "weapon": {
+    "Tirajisú": "revival"
+  },
+  "passive": {
+    "Tirajisú": "revival",
+    "Tiragisú": "revival",
+    "Mini Crewmate": "minicrewmate",
+    "Mini Engineer": "miniengineer",
+    "Mini Ghost": "minighost",
+    "Mini Shapeshifter": "minishapeshifter",
+    "Mini Guardian": "miniguardian",
+    "Mini Impostor": "miniimpostor",
+    "Mini Scientist": "miniscientist",
+    "Chaos Malachite": "chaosmalachite",
+    "Chaos Rosalia": "chaosrosalia",
+    "Chaos Lazulia": "chaoslazulia",
+    "Chaos Altemanna": "chaosaltemanna"
+  },
+  "character": {
+    "Mortaccio": "mortaccio",
+    "Yatta Cavallo": "cavallo",
+    "Bianca Ramba": "ramba",
+    "O'Sole Meeo": "osole",
+    "Real Trio": "realtrio"
+  },
+  "boost": {
+    "Clover": "luck",
+    "Clover (Luck)": "luck"
+  }
+}

@@ -1,0 +1,157 @@
+﻿{{Infobox Weapon
+|name = Vergamena
+|sprite = Sprite-Vergamena.png
+|icon = Icon-Vergamena.png
+|type = Normal
+|id = EX_VERGAMENA1
+|caption = Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration.
+|evolution = One Disserting Angel
+|evolution-item = Chaos Jet
+|max-level = 8
+|rarity = 20
+|damage = 10
+|area = 100%
+|speed = 100%
+|duration = 2 seconds
+|amount = 1
+|delay = 0.75 seconds
+|cooldown = 6 seconds
+|interval = 0.1 seconds
+|pool = 50
+|max-damage = 40 (+30)
+|max-area = 130% (+30%)
+|max-amount = 4 (+3)
+|max-speed = 180% (+80%)
+|max-duration = 3 seconds (+1 second)
+|max-cooldown = 5 seconds (-1 second)
+}}
+'''Vergamena''' is a [[weapon]] in {{VS}}. It is the starting weapon of {{slink|Real Trio}}.
+
+Its [[evolution]] is {{slink|One Disserting Angel}}, which requires {{slink|Chaos Jet}} and reaching level 80 while playing as Real Trio. 
+
+==Effects==
+Vergamena fires black-and-red projectiles depending on which of the player's stats is the highest between {{Slink|Might}}, {{Slink|Speed}}, and {{Slink|Duration}}:
+* If Might is the highest, Vergamena will fire a boulder at the nearest enemy, dealing damage to nearby enemies an an area.
+* If Speed is the highest, Vergamena will fire a series of bouncing orbs at the nearest enemy.
+* If Duration is the highest, Vergamena will summon a stationary orb at the player's location that lashes out at nearby enemies with dark tendrils.
+
+Vergamena will prioritize the Might-based attack over Speed and Duration, even when all 3 stats are equal. If Speed and Duration are equal, it will prioritize the Duration-based attack. 
+
+Increasing {{Slink|Amount}} will increase the number of orbs and tendrils spawned by the Speed and Duration-based attacks. Amount appears to have no effect on the Might-based attack.
+
+Additionally, certain sources of stats, like the Might provided by {{Slink|Silent Old Sanctuary (XX)}} are not considered when deciding Vergamena's attacks.
+
+Vergamena has a 0.75 second [[Weapon#Stats|Hitbox Delay]], meaning that the same enemy cannot be hit more often than every 0.75 seconds by the same projectile. However, because all active delays are reset simultaneously as soon as any one elapses, some enemies may get hit more often. 
+
+===Arcanas===
+* {{Slink|Colorful Wall (VII)}} - Vergamena's {{Slink|Speed}}-based attack's orbs have increased [[Duration]] and a {{Slink|Luck}}-based chance to both duplicate when damaging enemies and to turn damaged enemies Bouncy.
+
+==Levels==
+Vergamena has 8 levels. At max level, Vergamena has +30 [[Base Damage]], +80% [[Speed]], +30% [[Area]], +3 [[Amount]], +1 second of [[Duration]] and -1 second of [[Cooldown]].
+{| class="wikitable"
+!Level!!Description
+|-
+|Level 1||Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration.
+|-
+|Level 2||Effect lasts 0.5 seconds longer. Cooldown reduced by 0.5 seconds.
+|-
+|Level 3||Fires 1 more projectile. Base Damage up by 10.
+|-
+|Level 4||Base Area up by 15%. Base Speed up by 40%.
+|-
+|Level 5||Fires 1 more projectile. Base Damage up by 10.
+|-
+|Level 6||Effect lasts 0.5 seconds longer. Cooldown reduced by 0.5 seconds.
+|-
+|Level 7||Fires 1 more projectile. Base Damage up by 10.
+|-
+|Level 8||Base Area up by 15%. Base Speed up by 40%.
+|}
+
+===Limit Break===
+With [[Limit Break]], Vergamena can be further leveled up.
+{| class="wikitable"
+!Description!!Rarity!!Max Total
+|-
+|[[Might]] +0.5%<ref>[[Base Damage]] +0.5</ref>||10||-
+|-
+|[[Area]] +2.5%||10||1000%
+|-
+|[[Speed]] +5%||10||300%
+|-
+|[[Duration]] +100%<ref>[[Duration]] +100ms</ref>||1||6.0 seconds
+|-
+|[[Amount]] +1||1||20
+|}
+<references/>
+
+==Combos==
+{{Combos/start}}
+
+===Stats and passive items===
+{{Combos/stats
+|might = 1
+|health = 2
+|note-health = With [[Divine Bloodline (IX)]], flat damage bonus is affected by the difference between [[Max Health]] and current Health
+|cooldown = 1
+|area = 1
+|speed = 1
+|duration = 1
+|amount = 1 
+|luck = 2
+|note-luck = With [[Sapphire Mist (I)]], extra activation chance is affected by [[Luck]]. With [[Colorful Wall (VII)]], duplication chance and chance to turn enemies Bouncy are both affected by Luck
+|box = 1
+|note-box = Affected by [[Might]], [[Speed]], [[Duration]], and [[Area]]
+|silver = 1
+|left = 2
+|note-left = = With [[Divine Bloodline (IX)]], flat damage bonus is affected by the difference between [[Max Health]] and current Health
+|badge = 1
+|note-badge = Affected by [[Amount]]
+}}
+
+===Arcanas===
+{{Combos/arcana
+|awake = 1
+|note-awake = Indirectly affected by bonuses to [[Might]], [[Speed]], [[Duration]], and [[Area]]. With [[Divine Bloodline (IX)]], flat damage bonus is affected by the difference between [[Max Health]] and current Health
+|chaos = 1
+|note-chaos = Indirectly affected by bonuses to [[Speed]]
+|divine = 1
+|note-divine = Indirectly affected by bonuses to flat damage
+|beginning = 1
+|note-beginning = Indirectly affected by bonuses to [[Amount]]
+|wicked = 2
+|note-wicked = With [[Sapphire Mist (I)]], extra activation chance is indirectly affected by bonuses to [[Luck]]. With [[Colorful Wall (VII)]], duplication chance and chance to turn enemies Bouncy are both indirectly affected by bonuses to Luck
+|painting = 1
+|note-painting = Indirectly affected by bonuses to [[Duration]]
+|illusions = 1
+|note-illusions = Indirectly affected by bonuses to [[Area]]
+|sanctuary = 1
+|note-sanctuary = Indirectly affected by bonuses to [[Might]] and [[Cooldown]]
+}}
+
+{{Combos/darkana
+|sapphire = 1
+|note-sapphire = Indirectly affected by bonuses to weapon activation amount
+|anathema = 1
+|note-anathema = Indirectly affected by bonuses to [[stats]]
+|wall = 1
+|heir = 1
+|note-heir = Indirectly affected by bonuses to [[Might]] provided by [[Scorched Soul]]s
+}}
+{{Combos/end}}
+
+==Update history==
+{{UH|
+* {{UL|update=FINAL UPDATE|date=15 December 2026}}
+** Added to game.
+
+* {{UL|type=beta|update=Public-beta changelog and status [Steam] v1.17.111|date=16 November 2026}}
+** Released in beta version.
+}}
+
+==Trivia==
+* The name "Vergamena" comes as a reference to the ''Vergamena di Gallo'', the final objective of the [[Gallo Tower (ARG)]].
+** "Vergamena" is a twist of the Italian word for "parchment", being "pergamena".
+
+{{stub}}
+{{WeaponNav}}

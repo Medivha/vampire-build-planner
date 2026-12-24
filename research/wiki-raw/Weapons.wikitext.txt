@@ -1,0 +1,5010 @@
+﻿{{External|vc=Attack cards}}
+[[File:Icon-Whip.png|thumb|[[Whip]] is the first weapon the player gets when they enter the [[Mad Forest]] as [[Antonio]].]]
+'''Weapons''' are used by the [[character]] to fend off [[enemy|enemies]], each having its own unique way of doing so. Most weapons deal damage to enemies, while some apply debuffs to enemies or buffs to the player.
+
+The player can select up to six different weapons from level-ups, but it is possible to carry more by picking up weapons that [[Passive item#Stage items|generate with the stage]]. Most weapons must be unlocked before they can be offered to the player.
+
+Most weapons are unique, which means a character can only gain a weapon once per run, and there is no way to get the same weapon multiple times (even if it is consumed). Exceptions include single-use weapons like {{slink|Candybox}} or {{slink|Arma Dio}}.
+
+==Obtaining==
+Normally, each character has access to one of the base weapons as their starting weapon and is able to obtain additional base weapons as they [[level up]]. Rarity determines the [[level up#Mechanics|weight]] of how often that weapon shows up in the pool of possible weapons and [[passive item]]s during the level-up screen and when opening {{slink|Treasure Chest|txt=Treasure Chests}}.
+
+===Upgrading===
+There is a certain [[Level up#Receiving owned items|chance]] for weapons that the player has already owned to be offered to them upon level-up. If an already owned weapon is selected, it will be upgraded to a higher level, and it will gain certain stat bonuses unique to the weapon. When a weapon is fully leveled, it cannot appear in the level-up options anymore. Upgrading a weapon will also reset its {{stat|Cooldown}} and activate it instantly, which is useful for powerful weapons with long Cooldown.
+
+===Evolution===
+{{Main|Evolution}}
+When a base weapon is fully leveled and its corresponding passive item is obtained, it can be transformed into an evolved weapon by collecting a {{slink|Treasure Chest 2|link=Treasure Chest|txt=Treasure Chest}}. Some weapons only need to be fully leveled for them to evolve. Not all weapons have an evolution.
+
+Evolution actually works by removing the base weapon and acquiring the evolved one (with a few exceptions), which means whenever a weapon is evolved, all the effects of the original weapon will be lost, and the evolved weapon's Cooldown starts from zero (which is noticeable for weapons with long Cooldown, like [[Santa Water]]). Evolved weapons also remove the base weapon regardless of whether obtained by normal evolution rules or not (for example, obtaining an evolution by {{slink|Super Candybox II Turbo}} will also remove its base weapon).
+
+Certain characters ({{slink|Mortaccio}}, {{slink|Yatta Cavallo}}, {{slink|Bianca Ramba}}, and {{slink|O'Sole Meeo}}) automatically evolve their starting weapon when they morph into a new form, provided that the player has obtained the required [[relic]] and met the necessary condition.
+
+==Stats==
+Weapons have different stats, which define their functions.
+
+See [[Weapons/Overview Stats|Overview Stats]] for a list of base stats of the weapons.
+
+{|class="wikitable mw-collapsible sticky-header" style="width:100%"
+|+
+!colspan="4"|Weapon Stats
+|-
+|style="width:10%"|'''Max Level'''
+|style="width:40%"|The highest level the weapon can be upgraded to.
+|style="width:10%"|'''Rarity'''
+|style="width:40%"|The weight of the weapon in the pool of weapons and passive items.
+|-
+|'''Base Damage'''
+|The damage dealt by a single projectile per hit. Modified by [[Might]] stat.<ref>''The damage displayed with the "Damage Numbers" option ticked shows a randomized value within ±5 of the scaled base damage, but this is only a visual feature and the damage dealt by a weapon is always the same.''</ref>
+|'''Area'''
+|The base area of the weapon. Modified by [[Area]] stat.
+|-
+|'''Speed'''
+|The base projectile speed of the weapon. Modified by [[Speed]] stat.
+|'''Amount'''
+|The amount of projectiles fired per use. Modified by [[Amount]] stat.
+|-
+|'''Duration'''
+|The duration of the weapon's effect. Modified by [[Duration]] stat.
+|'''Pierce'''
+|The number of enemies a single projectile can hit before being used up.
+|-
+|'''Cooldown'''
+|The time required for the weapon to be used again. There is a trigger for the cooldown to start after a weapon's duration ends. Modified by [[Cooldown]] stat.
+|'''Projectile Interval'''
+|The time required for an additional projectile to be fired between each Cooldown. Can overlap with another set of shots even before it finishes shooting.
+|-
+|'''Hitbox Delay'''
+|The time before the same enemy can be hit by the same projectile again. All delays refresh simultaneously as soon as one fully counts down.
+|'''Knockback'''
+|The [[knockback]] dealt multiplier of the weapon. Determines the strength of the knockback effect along with the enemy's knockback taken multiplier and movement speed.
+|-
+|'''Pool Limit'''
+|The maximum amount of projectiles that can be on screen.
+|'''Chance'''
+|The chance of a special effect happening. Modified by [[Luck]] stat. Technically, [[Critical Hit|Crit Chance]] is a separate stat but both have not been used at the same time yet.
+|-
+|'''Crit Multi'''
+|Damage multiplier applied to [[Critical Hit|critical hits]].
+|'''Block by Walls'''
+|Can the projectile be blocked by obstacles.
+|}
+{{reflist}}
+==Types==
+There are base, [[Evolution|evolutions or unions]], and special weapons.
+
+See [[Weapons/Combos|Combos]] for a list of which [[passive item]]s and their corresponding [[player stats]] affect which weapon.
+
+Certain weapons are counted as specific weapon type, which will interact with certain effects. This include:
+
+* {{slink|Fire damage}} weapons, which have synergy with {{Slink|Heir of Fate (XIX)}}, {{Slink|Dario Bossi|dlc=oc}}, [[Whiteout]] and [[The Coop]].
+* {{slink|Hell damage}} weapons, which have synergy with {{Slink|Baal'Thasar|dlc=bm}}.
+* {{slink|Blood damage}} weapons, which have synergy with {{Slink|Megalo Syuuto Moonspell|dlc=lm}} and {{Slink|Baal'Thasar|dlc=bm}}.
+
+Despite not listed as a weapon type, certain weapons have [[Freeze]] effect and synergies with various [[Arcanas]] such as {{Slink|Crystal Cries (XII)}}.
+
+===Base Weapons===
+Base weapons can be chosen by leveling up. Most of them are locked behind [[achievements]] at first.
+{| class="sortable mw-collapsible wikitable sticky-header"
+|+
+! style="width:5%" |Icon
+! style="width:10%" |Weapon
+! style="width:35%" |Description
+! style="width:5%" |Base Damage
+! style="width:5%" |Max Level
+! style="width:5%" |Rarity
+! style="width:30%" |General Information
+! style="width:15%" |Unlock Requirements
+!Evolution
+!Belongs To
+!Sold By
+!Unlock Cost in [[Adventures]]
+|-
+|[[File:Sprite-Whip.png|32px|center]]
+|[[Whip]]
+|''Attacks horizontally, passes through enemies.''
+|10
+|8
+|100
+|
+*Starting weapon of {{Slink|Antonio Belpaese}}
+*Ignores Speed and Duration
+|Unlocked by default.
+|{{Slink|Bloody Tear}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Magic Wand.png|32px|center]]
+|[[Magic Wand]]
+|''Fires at the nearest enemy.''
+|10
+|8
+|100
+|
+*Starting weapon of {{Slink|Imelda Belpaese}}
+*One of the starting weapons of {{Slink|Innocent Devil (Wood Rod)|link=Innocent Devil#Wood Rod|txt=Wood Rod|dlc=oc}}
+*Ignores Duration
+|Unlocked by default.
+|{{Slink|Holy Wand}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Knife.png|32px|center]]
+|[[Knife]]
+|''Fires quickly in the faced direction.''
+|6.5
+|8
+|100
+|
+*Starting weapon of {{Slink|Gennaro Belpaese}}
+*One of the optional starting weapons of {{Slink|Zephyr|dlc=oc}}
+*Ignores Duration
+|Unlocked by default.
+|{{Slink|Thousand Edge}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Axe.png|32px|center]]
+|[[Axe]]
+|''High damage, high Area scaling.''
+|20
+|8
+|100
+|
+*Starting weapon of {{Slink|Lama Ladonna}} and {{Slink|Axe Armor|dlc=oc}}
+*Possible starting weapon of {{Slink|missingN▯}}
+*Ignores Duration
+|Unlocked by default.
+|{{Slink|Death Spiral}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Cross.png|32px|center]]
+|[[Cross]]
+|''Aims at nearest enemy, has boomerang effect.''
+|5
+|8
+|80
+|
+*Starting weapon of {{Slink|Krochi Freetto}}
+*Ignores Duration
+|Find a {{Slink|Rosary}}.
+|{{Slink|Heaven Sword}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|140}}
+|-
+|[[File:Sprite-King Bible.png|32px|center]]
+|[[King Bible]]
+|''Orbits around the character.''
+|10
+|8
+|80
+|
+*Starting weapon of {{Slink|Dommario}}
+*Scales with all stat bonuses
+*Best with Speed, Duration, and Area
+|Unlocked by default.
+|{{Slink|Unholy Vespers}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Fire Wand.png|32px|center]]
+|[[Fire Wand]]
+|''Fires at a random enemy, deals heavy damage.''
+|20
+|8
+|80
+|
+*Starting weapon of {{Slink|Arca Ladonna}} and {{Slink|Slogra and Gaibon (Gaibon)|link=Slogra and Gaibon#Gaibon|txt=Gaibon|dlc=oc}}
+*One of the starting weapons of {{Slink|Innocent Devil (Wood Rod)|link=Innocent Devil#Wood Rod|txt=Wood Rod|dlc=oc}}
+*Ignores Duration
+|Destroy 20 [[light source|light sources]].
+|{{Slink|Hellfire}}
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Garlic.png|32px|center]]
+|[[Garlic]]
+|''Damages nearby enemies. Reduces resistance to knockback and freeze.''
+|5
+|8
+|70
+|
+*Starting weapon of {{Slink|Poe Ratcho}} and {{Slink|Innocent Devil (Bitterfly)|link=Innocent Devil#Bitterfly|txt=Bitterfly|dlc=oc}}
+*Ignores Amount, Duration, and Speed
+|Consume 5 {{Slink|Floor Chicken|txt=Floor Chickens}}.
+|{{Slink|Soul Eater}}
+|{{Slink|Candybox}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Santa Water.png|32px|center]]
+|[[Santa Water]]
+|''Generates damaging zones.''
+|10
+|8
+|100
+|
+*Starting weapon of {{Slink|Suor Clerici}}
+*Ignores Speed
+|Unlocked by default.
+|{{Slink|La Borra}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Runetracer.png|32px|center]]
+|[[Runetracer]]
+|''Passes through enemies, bounces around.''
+|10
+|8
+|80
+|
+*Starting weapon of {{Slink|Pasqualina Belpaese}}
+*Scales with all stat bonuses
+*Best with Speed and Duration
+|Survive 5 minutes with {{Slink|Pasqualina Belpaese|txt=Pasqualina}}.
+|{{Slink|NO FUTURE}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|140}}
+|-
+|[[File:Sprite-Lightning Ring.png|32px|center]]
+|[[Lightning Ring]]
+|''Strikes at random enemies.''
+|15
+|8
+|80
+|
+*Starting weapon of {{Slink|Porta Ladonna}}
+*One of the starting weapons of {{Slink|Innocent Devil (Wood Rod)|link=Innocent Devil#Wood Rod|txt=Wood Rod|dlc=oc}}
+*Ignores Speed and Duration
+|Defeat a total of 5,000 enemies.
+|{{Slink|Thunder Loop}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Pentagram.png|32px|center]]
+|[[Pentagram]]
+|''Erases everything in sight.''
+| {{NA|style=text-align:left;}}
+|8
+|60
+|
+*Starting weapon of {{Slink|Christine Davain}}
+*Ignores everything but Cooldown and Luck
+|Survive 20 minutes with any character.
+|{{Slink|Gorgeous Moon}}
+|{{Slink|Candybox}}
+|
+|{{Cost|155}}
+|-
+|[[File:Sprite-Peachone.png|32px|center]]
+|[[Peachone]]
+|''Bombards in a circling zone.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Toastie}}
+*{{Slink|Cosmo Pavone}} starts with it as hidden weapon
+*Area orbits clockwise around the player
+*Scales with all stat bonuses
+|Survive 10 minutes with any character.
+| rowspan="2" |{{Slink|Vandalier}}
+|{{Slink|Candybox}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Ebony Wings.png|32px|center]]
+|[[Ebony Wings]]
+|''Bombards in a circling zone.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Exdash Exiviiq}}
+*{{Slink|Cosmo Pavone}} starts with it as hidden weapon
+*Area orbits counterclockwise around the player
+*Scales with all stat bonuses
+|Get {{Slink|Peachone}} to Level 7.
+|{{Slink|Candybox}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Phiera Der Tuphello.png|32px|center]]
+|[[Phiera Der Tuphello]]
+|''Fires quickly in four fixed directions.''
+|5
+|8
+|50
+|
+*One of the starting weapons of {{Slink|Pugnala Provola}}
+*Ignores Duration
+|Survive 10 minutes with {{Slink|Pugnala Provola|txt=Pugnala}}.
+| rowspan="2" |{{Slink|Phieraggi}}
+|{{Slink|Candybox}}
+|
+|{{Cost|140}}
+|-
+|[[File:Sprite-Eight The Sparrow.png|32px|center]]
+|[[Eight The Sparrow]]
+|''Fires quickly in four fixed directions.''
+|5
+|8
+|50
+|
+*One of the starting weapons of {{Slink|Pugnala Provola}}
+*Ignores Duration
+|Survive 15 minutes with {{Slink|Pugnala Provola|txt=Pugnala}}.
+|{{Slink|Candybox}}
+|
+|{{Cost|140}}
+|-
+|[[File:Sprite-Gatti Amari.png|32px|center]]
+|[[Gatti Amari]]
+|''Summons capricious projectiles. Might interact with pickups.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Giovanna Grana}}
+*Scales with all stat bonuses and Luck
+*Cats have unique interaction with [[Pickup]]s
+*Best with Luck and {{Slink|Floor Chicken}}
+|Survive 15 minutes with {{Slink|Giovanna Grana|txt=Giovanna}}.
+|{{Slink|Vicious Hunger}}
+|{{Slink|Candybox}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Song of Mana.png|32px|center]]
+|[[Song of Mana]]
+|''Attacks vertically, passes through enemies.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Poppea Pecorina}}
+*Ignores Speed and Amount
+|Survive 15 minutes with {{Slink|Poppea Pecorina|txt=Poppea}}.
+|{{Slink|Mannajja}}
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Shadow Pinion.png|32px|center]]
+|[[Shadow Pinion]]
+|''Generating damaging zones when moving, strikes when stopping.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Concetta Caciotta}}
+*Scales with all stat bonuses and [[Move Speed]]
+|Survive 15 minutes with {{Slink|Concetta Caciotta|txt=Concetta}}.
+|{{Slink|Valkyrie Turner}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Clock Lancet.png|32px|center]]
+|[[Clock Lancet]]
+|''Chance to freeze enemies in time.''
+| {{NA|style=text-align:left;}}
+|7
+|70
+|
+*Starting weapon of {{Slink|Iguana Gallo Valletto}}
+*Ignores Might, Speed, Amount, and Area
+|Find an {{Slink|Orologion}}.
+|{{Slink|Infinite Corridor}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Laurel.png|32px|center]]
+|[[Laurel]]
+|''Shields from damage when active.''
+| {{NA|style=text-align:left;}}
+|7
+|60
+|
+*Starting weapon of {{Slink|Divano Thelma}}
+*Ignores everything but Cooldown
+|Unlocked by default.
+|{{Slink|Crimson Shroud}}
+|{{Slink|Candybox}}
+|
+|{{Cost|10}}0
+|-
+|[[File:Sprite-Vento Sacro.png|32px|center]]
+|[[Vento Sacro]]
+|''Stronger with continuous movement. Can deal critical damage.''
+|2
+|8
+|50
+|
+*Starting weapon of {{Slink|Zi'Assunta Belpaese}}
+*Scales with all stat bonuses, Move Speed, and Luck
+|Survive 15 minutes with {{Slink|Zi'Assunta Belpaese|txt=Zi'Assunta}}.
+|{{Slink|Fuwalafuwaloo}}
+|{{Slink|Candybox}}
+|
+|{{Cost|140}}
+|-
+|[[File:Sprite-Bone.png|32px|center]]
+|[[Bone]]
+|''Throws a bouncing projectile.''
+|5
+|8
+|1
+|
+*Starting weapon of {{Slink|Mortaccio}} and {{Slink|Fake Trevor|link=Fake Trio#Trevor|txt=Fake Trevor|dlc=oc}}
+*Scales with all stat bonuses
+|Start with{{Slink|Mortaccio}}.
+|{{Slink|Anima of Mortaccio}}
+|{{Slink|Candybox}}{{Slink|Gold Finger}}
+|{{Slink|Merchant}} for {{Cost|1,000}}
+|{{Cost|60}}
+|-
+|[[File:Sprite-Cherry Bomb.png|32px|center]]
+|[[Cherry Bomb]]
+|''Throws a bouncing projectile. Explodes, sometimes.''
+|10
+|8
+|1
+|
+*Starting weapon of {{Slink|Yatta Cavallo}}
+*Scales with all stat bonuses and Luck
+|Start with {{Slink|Yatta Cavallo|txt=Cavallo}}.
+|{{Slink|Yatta Daikarin}}
+|{{Slink|Candybox}}{{Slink|Gold Finger}}
+|{{Slink|Merchant}} for {{Cost|1,000}}
+|{{Cost|60}}
+|-
+|[[File:Sprite-Carréllo.png|32px|center]]
+|[[Carréllo]]
+|''Throws a bouncing projectile. Number of bounces affected by Amount.''
+|10
+|8
+|1
+|
+*Starting weapon of {{Slink|Bianca Ramba}}
+*Ignores Duration
+|Start with {{Slink|Bianca Ramba|txt=Ramba}}.
+|{{Slink|Carrozza!}}
+|{{Slink|Candybox}}{{Slink|Gold Finger}}
+|{{Slink|Merchant}} for {{Cost|1,000}}
+|{{Cost|60}}
+|-
+|[[File:Sprite-Celestial Dusting.png|32px|center]]
+|[[Celestial Dusting]]
+|''Throws a bouncing projectile. Cooldown reduces when moving.''
+|5
+|8
+|1
+|
+*Starting weapon of {{Slink|O'Sole Meeo}}
+*Ignores Speed
+*Scales with Move Speed
+|Start with {{Slink|O'Sole Meeo|txt=O'Sole}}.
+|{{Slink|Profusione D'Amore}}
+|{{Slink|Candybox}}{{Slink|Gold Finger}}
+|{{Slink|Merchant}} for {{Cost|1,000}}
+|{{Cost|60}}
+|-
+|[[File:Sprite-La Robba.png|32px|center]]
+|[[La Robba]]
+|''Generates bouncing projectiles.''
+|10
+|8
+|1
+|
+*Starting weapon of {{Slink|Sir Ambrojoe}}
+*Scales with all stat bonuses
+*Best with Duration and Speed
+|Start with {{Slink|Sir Ambrojoe|txt=Ambrojoe}}.
+|None
+|{{Slink|Candybox}}
+|{{Slink|Merchant}} for {{Cost|1,000}}
+|{{Cost|80}}
+|-
+|[[File:Sprite-Greatest Jubilee.png|32px|center]]
+|[[Greatest Jubilee]]
+|''Has a chance to summon light sources.''
+|10
+|9
+|20
+|
+*Ignores Speed
+*Scales with Luck
+|Complete [[Eudaimonia Machine]] after having started and exited a run in Endless mode and a run in Inverse mode.
+|None
+|{{Slink|Candybox}}{{Slink|Gold Finger}}
+|
+|{{Cost|300}}
+|-
+|[[File:Sprite-Bracelet.png|32px|center]]
+|[[Bracelet]]
+|''Fires three projectiles at a random enemy.''
+|10
+|6
+|40
+|
+*Starting weapon of {{Slink|Gyorunton}} and {{Slink|Fake Sypha|link=Fake Trio#Sypha|txt=Fake Sypha|dlc=oc}}
+*Scales with all stat bonuses
+|Survive 30 minutes with either {{Slink|Iguana Gallo Valletto|txt=Gallo}} or {{Slink|Divano Thelma|txt=Divano}}.
+|{{Slink|Bi-Bracelet}}
+|{{Slink|Candybox}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Candybox.png|32px|center]]
+|[[Candybox]]
+|''Allows you to choose any unlocked base weapon.''
+| {{NA|style=text-align:left;}}
+|1
+|2
+|
+*Starting weapon of {{Slink|Big Trouser}}
+*Can be picked by {{Slink|Alucard|link=Alucard#Candybox|txt=Alucard|dlc=oc}},{{Slink|Shanoa|link=Shanoa#Candybox|txt=Shanoa|dlc=oc}}, and {{Slink|Soma Cruz|link=Soma Cruz#Candybox|txt=Soma Cruz|dlc=oc}} as starting weapon (needs unlocking)
+*Rarity affected by Luck
+*Can turn into most unlocked base weapon
+|Discover every standard evolution and union.
+|None
+|
+|
+|{{Cost|2000}}
+|-
+|[[File:Sprite-Victory Sword.png|32px|center]]
+|[[Victory Sword]]
+|''Strikes with a combo attack at the nearest enemy. Retaliates.''
+|5
+|12
+| 30
+|
+*Starting weapon of {{Slink|Queen Sigma}}
+*Ignores Speed and Duration
+*Scale with Luck and [[Armor (stat)|Armor]]
+|Defeat 100,000 enemies in a single run with {{Slink|Queen Sigma|txt=Sigma}}.
+|None
+|{{Slink|Candybox}}{{Slink|Gold Finger}}
+|
+|{{Cost|1080}}
+|-
+|[[File:Sprite-Flames of Misspell.png|32px|center]]
+|[[Flames of Misspell]]
+|''Emits cones of flames.''
+|10
+|8
+|30
+|
+*Starting weapon of {{Slink|Avatar Infernas}}
+*Scales with all stat bonuses
+|Unlock {{Slink|Avatar Infernas|txt=Avatar}}.
+|{{Slink|Ashes of Muspell}}
+|{{Slink|Candybox}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Pako Battiliar.png|32px|center]]
+|[[Pako Battiliar]]
+|''May retaliate when losing health.''
+|20
+| 8
+|60
+|
+* Starting weapon of {{Slink|Bat Robbert}}
+* Ignores Duration
+|Defeat a total of 161,616 bats.
+|{{Slink|Mazo Familiar}}
+|{{Slink|Candybox}}
+|
+|{{Cost|140}}
+|-
+|[[File:Sprite-Ammo Appalate.png|32px|center]]
+|[[Ammo Appalate]]
+|''Aims at an enemy in the faced direction. Stockpiles projectiles when enemies are out of range.''
+|5
+|8
+|60
+|
+* Starting weapon of {{Slink|Zi'Appunta Belpaese}}
+* Ignores Duration
+|Defeat a total of 251,096 shooting enemies.
+|{{Slink|Gunastrophe}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Garneton.png|32px|center]]
+|[[Garneton]]
+|''Fires a volley of bouncy cannonballs.''
+|20
+|8
+|60
+|
+* Starting weapon of {{slink|Cannone Ladonna}}
+* Best with: {{Slink|Duration}}, {{Slink|Amount}}
+|Defeat 1999 self-destructing enemies.
+|{{Slink|Carnagon Heart}}
+|{{Slink|Candybox}}
+|
+|{{cost|100}}
+|-
+|[[File:Sprite-Unearthly Bolt.png|32px|center]]
+|[[Unearthly Bolt]]
+|''Critical hits generate damaging zones. Revivals affect damage of consecutive critical strikes.''
+|10
+|8
+|70
+|
+* Starting weapon of {{Slink|Big Troubler}}
+|Defeat 1 {{Slink|Bat Dragon}}.
+|{{Slink|Spirit Disturbance}}
+|{{Slink|Candybox}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Glass Fandango.png|32px|center]]
+|[[Glass Fandango]]
+|''Stronger with movement, Orologions, and against frozen enemies''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|She-Moon Eeta}}
+*Ignores Speed and Duration
+|Get {{Slink|Glass Fandango}} to Level 7.
+|{{Slink|Celestial Voulge}}
+|{{Slink|Candybox}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Penshin Fatcha.png|32px|center]]
+|[[Penshin Fatcha]]
+|''A selection of aquatic armaments that can evolve endlessly.''
+|{{NA|style=text-align:left;}}
+|1
+|50
+|
+* Starting weapon of {{Slink|Para Kooleo}}
+|Evolve the {{Slink|Penshin Fatcha}}.
+| rowspan="7" |{{Slink|Miracle of Multiplication}}
+|{{Slink|Candybox}}
+|
+|{{Cost|153}}
+|-
+|[[File:Sprite-Tonno Subito.png|32px|center]]
+|[[Tonno Subito]]
+|''Basic tuna. Level up bonuses focus on Speed.''
+|10
+|6
+| {{NA|style=text-align:left;}}
+|
+* Starting weapon of {{Slink|Para Kooleo (Tonno Subito)|txt=Para Kooleo|link=Para Kooleo#Tonno Subito}}
+|Unlocked by default when {{Slink|Penshin Fatcha}} is acquired.
+|
+|
+|
+|-
+|[[File:Sprite-Tonnado.png|32px|center]]
+|[[Tonnado]]
+|''Whipped tuna. Level up bonuses focus on Duration.''
+|10
+|6
+| {{NA|style=text-align:left;}}
+|
+* Starting weapon of {{Slink|Para Kooleo (Tonnado)|txt=Para Kooleo|link=Para Kooleo#Tonnado}}
+|Evolve the {{Slink|Tonno Subito}}.
+|
+|
+|
+|-
+|[[File:Sprite-Tonn'omoto.png|32px|center]]
+|[[Tonn'omoto]]
+|''Freshwater tuna. Level up bonuses focus on Cooldown.''
+|10
+|6
+| {{NA|style=text-align:left;}}
+|
+* Starting weapon of {{Slink|Para Kooleo (Tonn'omoto)|txt=Para Kooleo|link=Para Kooleo#Tonn'omoto}}
+|Evolve the {{Slink|Tonnado}}.
+|
+|
+|
+|-
+|[[File:Sprite-Tonn'oddeeo.png|32px|center]]
+|[[Tonn'oddeeo]]
+|''Heavenly tuna. Level up bonuses focus on Amount.''
+|10
+|6
+| {{NA|style=text-align:left;}}
+|
+* Starting weapon of {{Slink|Para Kooleo (Tonn'oddeeo)|txt=Para Kooleo|link=Para Kooleo#Tonn'oddeeo}}
+|Evolve the {{Slink|Tonn'omoto}}.
+|
+|
+|
+|-
+|[[File:Sprite-Tonne.png|32px|center]]
+|[[Tonne]]
+|''King-sized tuna. Level up bonuses focus on Area. Amount affects hit box frequency instead.''
+|15
+|6
+| {{NA|style=text-align:left;}}
+|
+* Starting weapon of {{Slink|Para Kooleo (Tonne)|txt=Para Kooleo|link=Para Kooleo#Tonne}}
+|Evolve the {{Slink|Tonn'oddeeo}}.
+|
+|
+|
+|-
+|[[File:Sprite-Unsurpassed.png|32px|center]]
+|[[Unsurpassed]]
+|''Premium tuna. Level up bonuses focus on Might.''
+|10
+|6
+| {{NA|style=text-align:left;}}
+|
+* Starting weapon of {{Slink|Para Kooleo (Unsurpassed)|txt=Para Kooleo|link=Para Kooleo#Unsurpassed}}
+|Evolve the {{Slink|Tonne}}.
+|
+|
+|
+|-
+|[[File:Sprite-Santa Javelin.png|32px|center]]
+|[[Santa Javelin]]
+|''Duration affects Amount. Can deal critical damage.''
+|20
+|8
+|60
+|
+*Starting weapon of {{Slink|Santa Ladonna}}
+*Ignores Speed
+|Get {{Slink|Santa Javelin}} to Level 7.
+|{{Slink|Seraphic Cry}}
+|{{Slink|Candybox}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Gaze of Gaea.png|32px|center]]
+|[[Gaze of Gaea]]
+|''Might Defang enemies.''
+|5
+|8
+|50
+|
+* Starting weapon of {{Slink|Gazebo}}
+* Ignores Speed
+|Defeat 0 enemies in [[The Coop]].
+|{{Slink|Embrace of Gaea}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Magi-Stone.png|32px|center]]
+|[[Magi-Stone]]
+|''Deals fixed damage based on Weapon Level.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Chula-Reh}}
+* Ignores Might and Duration
+|Get {{Slink|Magi-Stone}} to Level 7.
+|{{Slink|Kyra-Stones}}
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Mart-Hello.png|32px|center]]
+|[[Mart-Hello]]
+|''Has a Luck-based chance to fire many projectiles and turn enemies bouncy. Can deal Luck-based critical damage.''
+|20
+|8
+|100
+|
+* Starting weapon of {{Slink|Amberborne}}
+* Best with: {{Slink|Luck}}
+|Get {{Slink|Mart-Hello}} to Level 7.
+|{{Slink|Hammer-Dah}}
+|{{Slink|Candybox}}
+|
+|{{cost|300}}
+|-
+|[[File:Sprite-Vergamena.png|32px|center]]
+|[[Vergamena]]
+|''Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Real Trio}}
+|Unlock {{Slink|Real Trio}}
+|{{Slink|One Disserting Angel}}
+|{{Slink|Candybox}}
+|
+|{{cost|800}}
+|-
+|[[File:Sprite-Phas3r.png|32px|center]]
+|[[Phas3r]]
+|''Generates thin damaging zones. High Amount scaling.''
+|5
+|8
+|50
+|
+*Starting weapon of {{Slink|Space Dude}}
+*Ignores Speed and Duration
+|Get {{Slink|Phas3r}} to Level 7.
+|{{Slink|Photonstorm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-Chaos Rune.png|32px|center]]
+|[[Chaos Rune]]
+|''Speed and Duration affect the number of hit boxes instead.''
+|10
+|8
+|40
+|
+|Cast the [[spells|spell]] "guinigigi".
+|{{Slink|Wicked Ruler}}
+|{{Slink|Candybox}}
+|
+|
+|-
+|[[File:Sprite-Arma Dio.png|32px|center]]
+|[[Arma Dio]]
+|''Allows you to choose an extra passive weapon.''
+| {{NA|style=text-align:left;}}
+|1
+|30
+|
+*Rarity affected by Luck
+*Rings, Metaglios, as well as most DLC passive items, cannot be picked
+|Find an {{Slink|Arma Dio}}.
+|None
+|{{Slink|Candybox}}
+|
+|{{Cost|500}}
+|-
+|[[File:Sprite-Silver Wind.png|32px|center]]
+|[[Silver Wind]] {{DLCBadge|lm}}
+|''Defeated enemies might drop hearts.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Miang Moonspell|dlc=lm}}
+*Scales with all stat bonuses and Luck
+|Survive 15 minutes with {{Slink|Miang Moonspell|txt=Miang|dlc=lm}}.
+|{{Slink|Festive Winds|dlc=lm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Four Seasons.png|32px|center]]
+|[[Four Seasons]]  {{DLCBadge|lm}}
+|''Generates 4 explosions. Amount and Duration affect damage instead.''
+|5
+|8
+|50
+|
+*Starting weapon of {{Slink|Menya Moonspell|dlc=lm}}
+*Amount and Duration increase damage instead
+*Ignores Speed
+|Survive 15 minutes with {{Slink|Menya Moonspell|txt=Menya|dlc=lm}}.
+|{{Slink|Godai Shuffle|dlc=lm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Summon Night.png|32px|center]]
+|[[Summon Night]] {{DLCBadge|lm}}
+|''Generates damaging zones above the character.''
+|10
+| 8
+|50
+|
+*Starting weapon of {{Slink|Syuuto Moonspell|dlc=lm}}
+*Ignores Speed
+|Survive 15 minutes with {{Slink|Syuuto Moonspell|txt=Syuuto|dlc=lm}}.
+|{{Slink|Echo Night|dlc=lm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|124}}
+|-
+|[[File:Sprite-Mirage Robe.png|32px|center]]
+|[[Mirage Robe]] {{DLCBadge|lm}}
+|''Generates freezing static projectiles with a chance to explode.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Babi-Onna|dlc=lm}}
+*Ignores Speed
+*Scales with Luck
+|Survive 15 minutes with {{Slink|Babi-Onna|dlc=lm}}.
+|{{Slink|J'Odore|dlc=lm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Night Sword.png|32px|center]]
+|[[Night Sword]] {{DLCBadge|lm}}
+|''Retaliates with a bonus damage affected by Greed. Might steal hearts.''
+| 5
+|8
+|30
+|
+*Starting weapon of {{Slink|Megalo Syuuto Moonspell|dlc=lm}}
+*Ignores Speed and Duration
+*Scales with Armor and Greed
+|Find the {{Slink|Night Sword|dlc=lm}} in [[Mt.Moonspell]].
+|{{Slink|Muramasa|dlc=lm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Mille Bolle Blu.png|32px|center]]
+|[[Mille Bolle Blu]] {{DLCBadge|lm}}
+|''Fires lingering projectiles.''
+|5
+|8
+|1
+|
+*Starting weapon of {{Slink|Gav'Et-Oni ★|dlc=lm}}
+*Scales with all stat bonuses
+|Start with {{Slink|Gav'Et-Oni ★|dlc=lm}}.
+|{{Slink|Boo Roo Boolle|dlc=lm}}
+|{{Slink|Candybox}}
+|{{Slink|Merchant}} for {{Cost|1,000}}
+|{{Cost|80}}
+|-
+|[[File:Sprite-108 Bocce.png|32px|center]]
+|[[108 Bocce]] {{DLCBadge|lm}}
+|''Actually it's just 8. Damage affected by the difference between Curse and Luck.''
+|12
+|8
+|10
+|
+*Starting weapon of {{Slink|McCoy-Oni|dlc=lm}}
+*Ignores Speed, Duration, and Amount
+*Scales with Luck or Curse
+|Survive 15 minutes with {{Slink|McCoy-Oni|dlc=lm}}.
+|{{Slink|Road to Heaven|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|108}}
+|-
+|[[File:Sprite-LunarMight.png|32px|center]]
+|[[LunarMight]] {{DLCBadge|lm}}
+|''Generate a damaging zone that slightly increases Might.''
+|5
+|6
+|70
+|
+*Starting weapon of  {{Slink|Spiritoso|dlc=lm}}
+*One of the starting weapons of {{Slink|Gekkojin|link=Gekkojin#LunarMight|txt=Gekkojin|dlc=lm}}
+|Get {{Slink|LunarMight|dlc=lm}} to Level 6.
+| rowspan="3" |{{Slink|LunarFlight|dlc=lm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-LunarSight.png|32px|center]]
+|[[LunarSight]] {{DLCBadge|lm}}
+|''Generates damaging zones that occasionally follow the character.''
+|10
+|6
+|70
+|
+*One of the starting weapons of {{Slink|Gekkojin|link=Gekkojin#LunarSight|txt=Gekkojin|dlc=lm}}
+|Get {{Slink|LunarSight|dlc=lm}} to Level 6.
+|{{Slink|Candybox}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-LunarBight.png|32px|center]]
+|[[LunarBight]] {{DLCBadge|lm}}
+|''Has a chance to slow down enemies hit.''
+|10
+|6
+|70
+|
+*One of the starting weapons of {{Slink|Gekkojin|link=Gekkojin#LunarBight|txt=Gekkojin|dlc=lm}}
+|Get {{Slink|LunarBight|dlc=lm}} to Level 6.
+|{{Slink|Candybox}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-Scarlet Needle.png|32px|center]]
+|[[Scarlet Needle]] {{DLCBadge|bm}}
+|''Damaging needles pin the nearest enemy in place.''
+|1.5
+|8
+|80
+|
+*Starting weapon of {{Slink|Malice Bloodmoon|dlc=bm}}
+|Survive 15 minutes with {{Slink|Malice Bloodmoon|txt=Malice|dlc=bm}}.
+|{{Slink|Cardinal Rain|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|300}}
+|-
+|[[File:Sprite-Ashella.png|32px|center]]
+|[[Ashella]] {{DLCBadge|bm}}
+|''Can deal critical hits.''
+|10
+|8
+|60
+|
+*Starting weapon of {{Slink|Calogero Bloodmoon|dlc=bm}}
+|Survive 15 minutes with {{Slink|Calogero Bloodmoon|txt=Calogero|dlc=bm}}.
+|{{Slink|Bloodlust|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|400}}
+|-
+|[[File:Sprite-Incineration.png|32px|center]]
+|[[Incineration]] {{DLCBadge|bm}}
+|''Erases enemies in the faced direction.''
+|100
+|8
+|40
+|
+*Starting weapon of {{Slink|Ashtart|dlc=bm}}
+|Survive 15 minutes with {{Slink|Ashtart|dlc=bm}}.
+|{{Slink|Dust to Dust|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|300}}
+|-
+|[[File:Sprite-Screams from the Void.png|32px|center]]
+|[[Screams from the Void]] {{DLCBadge|bm}}
+|''Unleash screams with high knockback. Retaliates.''
+|10
+|8
+|70
+|
+*Starting weapon of {{Slink|Congregation|dlc=bm}}
+|Get {{Slink|Screams from the Void|dlc=bm}} to Level 7.
+|{{Slink|Forbidden Siren|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|400}}
+|-
+|[[File:Sprite-Blacken Firmament.png|32px|center]]
+|[[Blacken Firmament]] {{DLCBadge|bm}}
+|''Erasing a random enemy, occasionally leaving a damaging tear in reality.''
+|10
+|8
+|30
+|
+*Starting weapon of {{Slink|Baal'Thasar|dlc=bm}}
+|Survive 15 minutes with {{Slink|Baal'Thasar|dlc=bm}}.
+|{{Slink|Damnation|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|800}}
+|-
+|[[File:Sprite-108 Responsive Prayers.png|32px|center]]
+|[[108 Responsive Prayers]] {{DLCBadge|bm}}
+|''Actually it's just 16. Damage affected by the difference between Curse and Luck.''
+|10
+|8
+|10
+|
+*Starting weapon of {{Slink|Jaman Jato|dlc=bm}}
+|Start with {{Slink|Jaman Jato|dlc=bm}}.
+|{{Slink|Road to Heaven|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|108}}
+|-
+|[[File:Sprite-FireFall.png|32px|center]]
+|[[FireFall]] {{DLCBadge|bm}}
+|''Strikes at the furthest enemy. Damage further multiplied by Might.''
+|20
+|6
+|70
+|
+*One of the starting weapons of {{Slink|Sargon|link=Sargon#FireFall|txt=Sargon|dlc=bm}}
+|Survive 15 minutes with {{Slink|Sargon|dlc=bm}}.
+| rowspan="3" |{{Slink|FireStall|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-FireBall.png|32px|center]]
+|[[FireBall]] {{DLCBadge|bm}}
+|''Generates at expanding damaging zone. Damage multiplied by Area.''
+|10
+|6
+|70
+|
+*One of the starting weapons of {{Slink|Sargon|link=Sargon#FireBall|txt=Sargon|dlc=bm}}
+|Get {{Slink|FireBall|dlc=bm}} to Level 6.
+|{{Slink|Candybox}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-FireWall.png|32px|center]]
+|[[FireWall]] {{DLCBadge|bm}}
+|''Generates a directional damaging zone. Greatly affected by Amount.''
+|5
+|6
+|70
+|
+*One of the starting weapons of {{Slink|Sargon|link=Sargon#FireWall|txt=Sargon|dlc=bm}}
+|Get {{Slink|FireWall|dlc=bm}} to Level 6.
+|{{Slink|Candybox}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-Descent Into Misery.png|32px|center]]
+|[[Descent Into Misery]] {{DLCBadge|bm}}
+|''Cursed item. Amount affects damage. Critical hits or changing movement direction ensure extra attacks.''
+|10
+|9
+|50
+|
+*Starting weapon of {{Slink|Nameless Fool|dlc=bm}}
+|Find {{Slink|Descent Into Misery|dlc=bm}} in [[Red Moon Manor]].
+|{{Slink|Shimmering Sands|dlc=bm}}
+|{{Slink|Candybox}}
+|
+|{{Cost|50}}
+|-
+|[[File:Sprite-SpellString.png|32px|center]]
+|[[SpellString]] {{DLCBadge|tf}}
+|''Strikes at nearby enemies. Damage multiplied by Speed.''
+|5
+| 6
+|70
+|
+*Starting weapon of {{Slink|Eleanor Uziron|dlc=tf}}
+*Ignores Area and Duration
+|Survive 15 minutes with {{Slink|Eleanor Uziron|txt=Eleanor|dlc=tf}}.
+| rowspan="3" |{{Slink|SpellStrom|dlc=tf}}
+|{{Slink|Candybox}}
+|
+|{{Cost|90}}
+|-
+|[[File:Sprite-SpellStream.png|32px|center]]
+|[[SpellStream]] {{DLCBadge|tf}}
+|''Generates an expanding damaging zone. Damage multiplied by Area.''
+|5
+|6
+|70
+|
+*Ignores Amount
+|Get {{Slink|SpellStream|dlc=tf}} to Level 6.
+|{{Slink|Candybox}}
+|
+|{{Cost|90}}
+|-
+|[[File:Sprite-SpellStrike.png|32px|center]]
+|[[SpellStrike]] {{DLCBadge|tf}}
+|''Strikes at the nearest enemy. Damage further multiplied by Might.''
+|20
+|6
+|70
+|
+* Ignores Area and Duration
+* Best with Might
+|Get {{Slink|SpellStrike|dlc=tf}} to Level 6.
+|{{Slink|Candybox}}
+|
+|{{Cost|90}}
+|-
+|[[File:Sprite-Eskizzibur.png|32px|center]]
+|[[Eskizzibur]] {{DLCBadge|tf}}
+|''Attacks nearby enemies. Retaliates.''
+| 10
+|8
+|50
+|
+* Starting weapon of {{Slink|Maruto Cuts|dlc=tf}}
+*Ignores Duration and Speed
+*Scales with Armor
+|Survive 15 minutes with {{Slink|Maruto Cuts|txt=Maruto|dlc=tf}}.
+|{{Slink|Legionnaire|dlc=tf}}
+|{{Slink|Candybox}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Flash Arrow.png|32px|center]]
+|[[Flash Arrow]] {{DLCBadge|tf}}
+|''Can deal critical damage. Amount affects damage instead.''
+|10
+|8
+| 50
+|
+*Starting weapon of {{Slink|Keitha Muort|dlc=tf}}
+*Ignores Duration
+*Scales with Luck
+|Survive 15 minutes with {{Slink|Keitha Muort|txt=Keitha|dlc=tf}}.
+|{{Slink|Millionaire|dlc=tf}}
+|{{Slink|Candybox}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Prismatic Missile.png|32px|center]]
+|[[Prismatic Missile]] {{DLCBadge|tf}}
+|''Generates explosions around the character. Affected by the first chosen Arcana between [[Twilight Requiem (II)|II]], [[Jail of Crystal (XIV)|XIV]], or [[Heart of Fire (XIX)|XIX]].''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Luminaire Foscari|dlc=tf}}
+*Ignores Duration
+|Survive 15 minutes with {{Slink|Luminaire Foscari|txt=Luminaire|dlc=tf}}.
+|{{Slink|Luminaire|dlc=tf}}
+|{{Slink|Candybox}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Shadow Servant.png|32px|center]]
+|[[Shadow Servant]] {{DLCBadge|tf}}
+|''Has a chance to slow enemies down.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Genevieve Gruyère|dlc=tf}} and {{Slink|Je-Ne-Viv|dlc=tf}}
+*Scales with all stat bonuses and Luck
+|Survive 15 minutes with {{Slink|Genevieve Gruyère|txt=Genevieve|dlc=tf}}.
+|{{Slink|Ophion|dlc=tf}}
+|{{Slink|Candybox}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-Party Popper.png|32px|center]]
+|[[Party Popper]] {{DLCBadge|tf}}
+|''Throws bouncing projectiles.''
+|5
+|8
+|1
+|
+*Starting weapon of {{Slink|Rottin'Ghoul|dlc=tf}}
+*Scales with all stat bonuses
+|Start with {{Slink|Rottin'Ghoul|dlc=tf}}.
+|None
+|{{Slink|Candybox}}
+|{{Slink|Merchant}} for {{Cost|1,000}}
+|{{Cost|79}}
+|-
+|[[File:Sprite-Report!.png|32px|center]]
+|[[Report!]] {{DLCBadge|em}}
+|''Damages enemies and pushes them away.''
+|6.5
+|8
+|50
+|
+* Starting weapon of {{Slink|Crewmate Dino|dlc=em}}
+*Ignores Duration
+|Survive 15 minutes with {{Slink|Crewmate Dino|txt=Crewmate|dlc=em}}.
+|{{Slink|Emergency Meeting|link=Emergency Meeting (weapon)|txt=Emergency Meeting|dlc=em}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Lucky Swipe.png|32px|center]]
+|[[Lucky Swipe]] {{DLCBadge|em}}
+|''The amount of attacks is affected by Amount and by low Luck.''
+|10
+| 8
+|50
+|
+*Starting weapon of {{Slink|Engineer Gino|dlc=em}}
+*Ignores Duration
+|Survive 15 minutes with {{Slink|Engineer Gino|txt=Engineer|dlc=em}}.
+|{{Slink|Crossed Wires|dlc=em}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Lifesign Scan.png|32px|center]]
+|[[Lifesign Scan]] {{DLCBadge|em}}
+|''Restores HP based on Amount and Recovery.''
+| {{NA|style=text-align:left;}}
+|8
+|40
+|
+*Starting weapon of {{Slink|Ghost Lino|dlc=em}}
+*Area affects other players
+*Ignores Might, Duration, and Speed
+|Get {{Slink|Lifesign Scan|dlc=em}} to Level 7.
+|{{Slink|Paranormal Scan|dlc=em}}
+|{{Slink|Candybox}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Just Vent.png|32px|center]]
+|[[Just Vent]] {{DLCBadge|em}}
+|''Destroys or heavily damages enemies. Amount affects how many times it can trigger.''
+|200
+| 8
+|50
+|
+* Starting weapon of {{Slink|Shapeshifter Nino|dlc=em}}
+*Ignores Speed
+|Survive 15 minutes with {{Slink|Shapeshifter Nino|txt=Shapeshifter|dlc=em}}.
+|{{Slink|Unjust Ejection|dlc=em}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Clear Debris.png|32px|center]]
+|[[Clear Debris]] {{DLCBadge|em}}
+|''Generates projectile spawning zones that follow the player.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Guardian Pina|dlc=em}}
+|Reach Level 50 with {{Slink|Guardian Pina|txt=Guardian|dlc=em}}.
+|{{Slink|Clear Asteroids|dlc=em}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Sharp Tongue.png|32px|center]]
+|[[Sharp Tongue]] {{DLCBadge|em}}
+|''Strikes enemies in front of you. Damage multiplied by Recovery.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Impostor Rina|dlc=em}}
+*Ignores Duration
+|Survive 15 minutes with {{Slink|Impostor Rina|txt=Impostor|dlc=em}}.
+|{{Slink|Impostongue|dlc=em}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Science Rocks.png|32px|center]]
+|[[Science Rocks]] {{DLCBadge|em}}
+|''Generates zones that explode when touched by a player. Amount affects the number of explosion clusters.''
+|10
+|8
+|50
+|
+*Starting weapon of {{Slink|Scientist Mina|dlc=em}}
+* Ignores Speed
+|Reach Level 50 with {{Slink|Scientist Mina|txt=Scientist|dlc=em}}.
+|{{Slink|Rocket Science|dlc=em}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Hats.png|32px|center]]
+|[[Hats]] {{DLCBadge|em}}
+|''Throws cute bouncing projectiles with random properties.''
+|10
+|8
+|1
+|
+*Starting weapon of {{Slink|Horse|dlc=em}}
+|Start with {{Slink|Horse|dlc=em}}.
+|None
+|{{Slink|Candybox}}
+|{{Slink|Merchant}} for {{Cost|1,000}}
+|{{Cost|80}}
+|-
+|[[File:Sprite-Long Gun.png|32px|center]]
+|[[Long Gun]] {{DLCBadge|og}}
+|''Fires constantly in the faced direction.''
+|5
+|8
+|50
+|
+* Starting weapon of {{Slink|Bill Rizer|dlc=og}}
+* Ignores Duration
+|Survive 15 minutes with {{Slink|Bill Rizer|txt=Bill|dlc=og}}.
+|{{Slink|Prototype A|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Short Gun.png|32px|center]]
+|[[Short Gun]] {{DLCBadge|og}}
+|''Fires bursts of decaying projectiles horizontally.''
+|20
+|8
+|50
+|
+* Starting weapon of {{Slink|Lance Bean|dlc=og}}
+* Ignores Duration
+* Best with Amount and Area
+|Survive 15 minutes with {{Slink|Lance Bean|txt=Lance|dlc=og}}.
+|{{Slink|Prototype B|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Spread Shot.png|32px|center]]
+|[[Spread Shot]] {{DLCBadge|og}}
+|''Fires in a wide spread in the faced direction.''
+|10
+|8
+|50
+|
+* Starting weapon of {{Slink|Ariana|dlc=og}}
+* Ignores Duration
+|Survive 15 minutes with {{Slink|Ariana|dlc=og}}.
+|{{Slink|Prototype C|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-C-U-Laser.png|32px|center]]
+|[[C-U-Laser]] {{DLCBadge|og}}
+|''Fires a piercing projectile in the faced direction.''
+|5
+|8
+|50
+|
+* Starting weapon of {{Slink|Lucia Zero|dlc=og}}
+* Best with Duration
+|Survive 15 minutes with {{Slink|Lucia Zero|txt=Lucia|dlc=og}}.
+|{{Slink|Pronto Beam|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Firearm.png|32px|center]]
+|[[Firearm]] {{DLCBadge|og}}
+|''Fires spinning projectiles at the nearest enemy.''
+|8
+|8
+|50
+|
+* Starting weapon of {{Slink|Brad Fang|dlc=og}}
+* Best with Duration and Speed
+|Survive 15 minutes with {{Slink|Brad Fang|txt=Brad|dlc=og}}.
+|{{Slink|Fire-L3GS|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Sonic Bloom.png|32px|center]]
+|[[Sonic Bloom]] {{DLCBadge|og}}
+|''Fires growing projectiles in the faced direction.''
+|7.5
+|8
+|50
+|
+* Starting weapon of {{Slink|Browny|dlc=og}}
+* Best with Might
+|Survive 15 minutes with {{Slink|Browny|dlc=og}}.
+|{{Slink|Wave Beam|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Homing Miss.png|32px|center]]
+|[[Homing Miss]] {{DLCBadge|og}}
+|''Fires exploding projectiles that home in on enemies.''
+|20
+|8
+|50
+|
+* Starting weapon of {{Slink|Stanley|dlc=og}}
+* Ignores Duration
+* Best with Amount and Area
+|Survive 15 minutes with {{Slink|Stanley|dlc=og}}.
+|{{Slink|Multistage Missiles|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Diver Mines.png|32px|center]]
+|[[Diver Mines]] {{DLCBadge|og}}
+|''Fires explosive projectiles that travel along walls.''
+|10
+|8
+|50
+|
+* Starting weapon of {{Slink|Newt Plissken|dlc=og}}
+* Best with Duration and Speed
+|Survive 15 minutes with {{Slink|Newt Plissken|txt=Newt|dlc=og}}.
+|{{Slink|Atmo-Torpedo|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Blade Crossbow.png|32px|center]]
+|[[Blade Crossbow]] {{DLCBadge|og}}
+|''Fires homing projectiles that spin in place when they hit.''
+|4
+|8
+|50
+|
+* Starting weapon of {{Slink|Sheena Etranzi|dlc=og}}
+* Best with Area and Duration
+|Survive 15 minutes with {{Slink|Sheena Etranzi|txt=Sheena|dlc=og}}.
+|{{Slink|BFC2000-AD}} {{DLCBadge|og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Prism Lass.png|32px|center]]
+|[[Prism Lass]] {{DLCBadge|og}}
+|''Has a small chance to freeze enemies.''
+|8
+|8
+|50
+|
+* Starting weapon of {{Slink|Probotector|dlc=og}}
+* Best with Area
+|Survive 15 minutes with {{Slink|Probotector|dlc=og}}.
+|{{Slink|Time Warp|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Metal Claw.png|32px|center]]
+|[[Metal Claw]] {{DLCBadge|og}}
+|''Cooldown is affected by missing health.''
+|40
+|8
+|50
+|
+* Starting weapon of {{Slink|Colonel Bahamut|dlc=og}}
+* Ignores Speed and Duration
+* Best with Max Health and Armor
+|Survive 15 minutes with {{Slink|Colonel Bahamut|txt=Bahamut|dlc=og}}.
+|{{Slink|Big Fuzzy Fist|dlc=og}}
+|{{Slink|Candybox}}
+|
+|{{Cost|140}}
+|-
+|[[File:Sprite-Alchemy Whip.png|32px|center]]
+|[[Alchemy Whip]] {{DLCBadge|oc}}
+|''Grows stronger every time a boss enemy is defeated.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Leon Belmont|dlc=oc}}
+* Ignores Speed and Duration
+|Survive 6 minutes with {{Slink|Leon Belmont|txt=Leon|dlc=oc}}.
+|{{Slink|Vampire Killer}}{{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Morning Star|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Wind Whip.png|32px|center]]
+|[[Wind Whip]] {{DLCBadge|oc}}
+|''Damage affected by growth.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Simon Belmont|dlc=oc}}
+* Scales with Growth
+|Survive 12 minutes with {{Slink|Simon Belmont|txt=Simon|dlc=oc}}.
+|{{Slink|Spirit Tornado Tip}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Morning Star|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Platinum Whip.png|32px|center]]
+|[[Platinum Whip]] {{DLCBadge|oc}}
+|''Every 3rd activation fires projectiles in fixed directions.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Richter Belmont|dlc=oc}}
+|Survive 18 minutes with {{Slink|Richter Belmont|txt=Richter|dlc=oc}}.
+|{{Slink|Cross Crasher Tip}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Morning Star|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Dragon Water Whip.png|32px|center]]
+|[[Dragon Water Whip]] {{DLCBadge|oc}}
+|''Every 7th activation fires a snaking dragon projectile.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Trevor Belmont|dlc=oc}}
+|Survive 10 minutes with {{Slink|Trevor Belmont|txt=Trevor|dlc=oc}}.
+|{{Slink|Hydrostormer Tip}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Morning Star|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Sonic Whip.png|32px|center]]
+|[[Sonic Whip]] {{DLCBadge|oc}}
+|''Chance to instant kill based on curse.''
+|5
+|8
+|80
+|
+* Starting weapon of {{Slink|Sonia Belmont|dlc=oc}}
+* Scales with Curse and Luck
+|Survive 8 minutes with {{Slink|Sonia Belmont|txt=Sonia|dlc=oc}}.
+|{{Slink|Crissaegrim Tip}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Morning Star|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Jet Black Whip.png|32px|center]]
+|[[Jet Black Whip]] {{DLCBadge|oc}}
+|''Strikes at the nearest enemy and generates a linear damaging zone.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Christopher Belmont|dlc=oc}}
+* One of the starting weapons of {{Slink|Soleil Belmont|dlc=oc}}
+|Survive 14 minutes with {{Slink|Christopher Belmont|txt=Christopher|dlc=oc}}.
+|{{Slink|Mormegil Tip}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Morning Star|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Vibhuti Whip.png|32px|center]]
+|[[Vibhuti Whip]] {{DLCBadge|oc}}
+|''Strikes at the nearest enemy and generates a cluster of explosions.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Juste Belmont|dlc=oc}}
+* One of the starting weapons of {{Slink|Soleil Belmont|dlc=oc}}
+* Ignores Duration
+|Survive 16 minutes with {{Slink|Juste Belmont|txt=Juste|dlc=oc}}.
+|{{Slink|Daybreaker Tip}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Morning Star|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Vanitas Whip.png|32px|center]]
+|[[Vanitas Whip]] {{DLCBadge|oc}}
+|''Strikes at the nearest enemy and generates a perpendicular damaging zone. Zone damage affected by MaxHealth.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Julius Belmont|dlc=oc}}
+* One of the starting weapons of {{Slink|Soleil Belmont|dlc=oc}}
+* Ignores Speed and Duration
+* Scales with Max Health
+|Survive 20 minutes with {{Slink|Julius Belmont|txt=Julius|dlc=oc}}.
+|{{Slink|Aurablaster Tip}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Morning Star|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Shuriken.png|32px|center]]
+|[[Shuriken]] {{DLCBadge|oc}}
+|''Fires projectiles in the faced direction.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Quincy Morris|dlc=oc}}
+|Get {{Slink|Shuriken|dlc=oc}} to Level 2.
+|{{Slink|Yagyu Shuriken}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Curved Knife.png|32px|center]]
+|[[Curved Knife]] {{DLCBadge|oc}}
+|''Fires a spinning projectile at random enemy.''
+|8
+|8
+|80
+|
+* Starting weapon of {{Slink|Grant Danasty|dlc=oc}}
+* One of the starting weapons of {{Slink|Innocent Devil (Pumpkin)|link=Innocent Devil#Pumpkin|txt=Pumpkin|dlc=oc}}
+* One of the optional starting weapons of {{Slink|Zephyr|dlc=oc}}
+|Get {{Slink|Curved Knife|dlc=oc}} to Level 1.
+|{{Slink|Bwaka Knife}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Javelin.png|32px|center]]
+|[[Javelin]] {{DLCBadge|oc}}
+|''Fires a penetrating projectile in a fixed direction.''
+|10
+|8
+|70
+|
+* Starting weapon of {{Slink|Jonathan Morris|dlc=oc}}
+|Get {{Slink|Javelin|dlc=oc}} to Level 3.
+|{{Slink|Long Inus}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Discus.png|32px|center]]
+|[[Discus]] {{DLCBadge|oc}}
+|''Fires a defensive projectile.''
+|10
+|8
+|70
+|
+* Starting weapon of {{Slink|Maxim Kischine|dlc=oc}}
+|Get {{Slink|Discus|dlc=oc}} to Level 5.
+|{{Slink|Stellar Blade}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Iron Ball.png|32px|center]]
+|[[Iron Ball]] {{DLCBadge|oc}}
+|''Damage affected by Armor.''
+|20
+|8
+|60
+|
+* Starting weapon of {{Slink|John Morris|dlc=oc}}
+* Scales with Armor
+|Get {{Slink|Iron Ball|dlc=oc}} to Level 4.
+|{{Slink|Wrecking Ball}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Silver Revolver.png|32px|center]]
+|[[Silver Revolver]] {{DLCBadge|oc}}
+|''Fires a powerful projectile, six times.''
+|30
+|8
+|60
+|
+* Starting weapon of {{Slink|Henry|dlc=oc}}
+|Get {{Slink|Silver Revolver|dlc=oc}} to Level 6.
+|{{Slink|Jewel Gun}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Hand Grenade.png|32px|center]]
+|[[Hand Grenade]] {{DLCBadge|oc}}
+|''Fires an exploding projectile.''
+|10
+|8
+|50
+|
+* Starting weapon of {{Slink|Soma Cruz|dlc=oc}}
+|Get {{Slink|Hand Grenade|dlc=oc}} to Level 7.
+|{{Slink|The RPG}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Wine Glass.png|32px|center]]
+|[[Wine Glass]] {{DLCBadge|oc}}
+|''Throws an exploding projectile.''
+|10
+|8
+|50
+|
+* Starting weapon of {{Slink|Vlad Tepes Dracula|dlc=oc}} and {{Slink|Megalo Dracula|dlc=oc}}
+|Get {{Slink|Wine Glass|dlc=oc}} to Level 8.
+|{{Slink|Meal Ticket}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Raging Fire.png|32px|center]]
+|[[Raging Fire]] {{DLCBadge|oc}}
+|''Generates an exploding damaging zone.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Charlotte Aulin|dlc=oc}} and {{Slink|Familiar (Sacred Cardinal)|link=Familiar#Sacred Cardinal|txt=Sacred Cardinal|dlc=oc}}
+* Best with Cooldown and Duration
+|Evolve the {{Slink|Raging Fire|dlc=oc}}.
+|{{Slink|Salamender}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Ice Fang.png|32px|center]]
+|[[Ice Fang]]{{DLCBadge|oc}}
+|''Generates damaging zones in a straight line.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Sypha Belnades|dlc=oc}} and {{Slink|Familiar (Sacred Tiger)|link=Familiar#Sacred Tiger|txt=Sacred Tiger|dlc=oc}}
+* Best with Cooldown and Duration
+|Evolve the {{Slink|Ice Fang|dlc=oc}}.
+|{{Slink|Cocytus}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Gale Force.png|32px|center]]
+|[[Gale Force]] {{DLCBadge|oc}}
+|''Fires light-hitting projectiles backwards.''
+|3
+|8
+|60
+|
+* Starting weapon of {{Slink|Julia Laforeze|dlc=oc}}
+* Best with Cooldown and Duration
+|Evolve the {{Slink|Gale Force|dlc=oc}}.
+|{{Slink|Pneuma Tempestas}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Rock Riot.png|32px|center]]
+|[[Rock Riot]] {{DLCBadge|oc}}
+|''Fires projectiles from a fixed location.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Carrie Fernandez|dlc=oc}} and {{Slink|Familiar (Sacred Turtle)|link=Familiar#Sacred Turtle|txt=Sacred Turtle|dlc=oc}}
+* Best with Cooldown and Duration
+|Evolve the {{Slink|Rock Riot|dlc=oc}}.
+|{{Slink|Gemma Torpor}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Fulgur.png|32px|center]]
+|[[Fulgur]] {{DLCBadge|oc}}
+|''Strikes at fixed locations.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Yoko Belnades|dlc=oc}} and {{Slink|Familiar (Sacred Dragon)|link=Familiar#Sacred Dragon|txt=Sacred Dragon|dlc=oc}}
+* Best with Cooldown and Duration
+|Evolve the {{Slink|Fulgur|dlc=oc}}.
+|{{Slink|Tenebris Tonitrus}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Keremet Bubbles.png|32px|center]]
+|[[Keremet Bubbles]] {{DLCBadge|oc}}
+|''Fires slow moving damaging zones.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Rinaldo Gandolfi|dlc=oc}}
+* Best with Cooldown and Duration
+|Evolve the {{Slink|Keremet Bubbles|dlc=oc}}.
+|{{Slink|Keremet Morbus}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Hex.png|32px|center]]
+|[[Hex]] {{DLCBadge|oc}}
+|''Generates a moving damaging zone. Damage affected by Curse.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Elizabeth Bartley|dlc=oc}}
+* Best with Cooldown and Duration
+|Evolve the {{Slink|Hex|dlc=oc}}.
+|{{Slink|Nightmare}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Refectio.png|32px|center]]
+|[[Refectio]] {{DLCBadge|oc}}
+|''Generates a damaging zone that also provides light healing.''
+|5
+|8
+|60
+|
+* Starting weapon of {{Slink|Mina Hakuba|dlc=oc}} and {{Slink|Faerie|link=Familiar|txt=Faerie|dlc=oc}}
+* Best with Cooldown and Duration
+|Evolve the {{Slink|Refectio|dlc=oc}}.
+|{{Slink|Sanctuary}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Mace.png|32px|center]]
+|[[Mace]] {{DLCBadge|oc}}
+|''Amount affects number of hits.''
+|30
+|8
+|60
+|
+* Starting weapon of {{Slink|Hector|dlc=oc}}
+|Inflict a total of 50,000 damage with the {{Slink|Mace|dlc=oc}}.
+|{{Slink|Stamazza}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Star Flail.png|32px|center]]
+|[[Star Flail]] {{DLCBadge|oc}}
+|''Fires lingering projectiles. Damage multiplied by Recovery.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Sara Trantoul|dlc=oc}}
+* {{slink|Astarte|dlc=oc}} starts with it as hidden weapon
+* Best with Amount and Recovery
+|Inflict a total of 60,000 damage with the {{Slink|Star Flail|dlc=oc}}.
+|{{Slink|Moon Rod}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Alucard Spear.png|32px|center]]
+|[[Alucard Spear]] {{DLCBadge|oc}}
+|''Executes a spinning attack when changing horizontal direction.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Eric Lecarde|dlc=oc}}
+|Inflict a total of 30,000 damage with the {{Slink|Alucard Spear|dlc=oc}}.
+|{{Slink|Thunderbolt Spear}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|
+|{{Cost|200}}
+|-
+|[[File:Sprite-Trident.png|32px|center]]
+|[[Trident]] {{DLCBadge|oc}}
+|''Strikes at fixed locations.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Isaac|dlc=oc}}, {{Slink|Innocent Devil (Imp)|link=Innocent Devil#Imp|txt=Imp|dlc=oc}}, and {{Slink|Slogra and Gaibon|link=Slogra and Gaibon#Slogra|txt=Slogra|dlc=oc}}
+|Inflict a total of 40,000 damage with the {{Slink|Trident|dlc=oc}}.
+|{{Slink|Gungnir-Souris}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Iron Shield.png|32px|center]]
+|[[Iron Shield]] {{DLCBadge|oc}}
+|''Retaliates by shooting lingering projectiles.''
+|5
+|8
+|50
+|
+* Starting weapon of {{Slink|Vincent Dorin|dlc=oc}}
+* Best with Armor and {{Slink|Parm Aegis}}
+|Inflict a total of 70,000 damage with the {{Slink|Iron Shield|dlc=oc}}.
+|{{Slink|Dark Iron Shield}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|
+|{{Cost|140}}
+|-
+|[[File:Sprite-Guardian's Targe.png|32px|center]]
+|[[Guardian's Targe]] {{DLCBadge|oc}}
+|''Summons defensive followers. Overhealing triggers additional follower's attacks.''
+|10
+|8
+|50
+|
+* Starting weapon of {{Slink|Maria Renard|dlc=oc}}
+* Best with Recovery and Duration
+|Inflict a total of 80,000 damage with the {{Slink|Guardian's Targe|dlc=oc}}.
+|{{Slink|Sacred Beasts Tower Shield}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Tyrfing.png|32px|center]]
+|[[Tyrfing]] {{DLCBadge|oc}}
+|''Has boomerang effect, can deal critical damage.''
+|10
+|8
+|80
+|
+* Starting weapon of {{Slink|Reinhardt Schneider|dlc=oc}}
+|Inflict a total of 20,000 damage with the {{Slink|Tyrfing|dlc=oc}}.
+|{{Slink|Rune Sword}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Alucart Sworb.png|32px|center]]
+|[[Alucart Sworb]] {{DLCBadge|oc}}
+|''Allegedly strikes at the nearest enemy.''
+|5
+|8
+|50
+|
+* Starting weapon of {{Slink|Alucard|dlc=oc}}
+|Inflict a total of 10,000 damage with the {{Slink|Alucart Sworb|dlc=oc}}.
+|{{Slink|Alucard Swords}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|
+|{{Cost|97}}
+|-
+|[[File:Sprite-Confodere.png|center|32x32px]]
+|[[Confodere]] {{DLCBadge|oc}}
+|''Attack nearby enemies. Speed affects damage.''
+|6
+|6
+|80
+|
+* Starting weapon of {{Slink|Shanoa|dlc=oc}}
+|Defeat 1,000 enemies with {{Slink|Shanoa|dlc=oc}}.
+|{{Slink|Vol Confodere}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Globus.png|32px|center]]
+|[[Globus]] {{DLCBadge|oc}}
+|''Fires two bouncing projectiles. Amount affects Duration.''
+|5
+|8
+|60
+|
+* Starting weapon of {{Slink|Saint Germain|dlc=oc}}
+* Best with Speed and Duration
+|Defeat 5,000 enemies with {{Slink|Saint Germain|dlc=oc}}.
+|{{Slink|Nitesco}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Optical Shot.png|32px|center]]
+|[[Optical Shot]] {{DLCBadge|oc}}
+|''Fires two penetrating projectiles.''
+|10
+|8
+|60
+|
+* Starting weapon of {{Slink|Albus|dlc=oc}}
+* Ignores Duration
+|Defeat 2,000 enemies with {{Slink|Albus|dlc=oc}}.
+|{{Slink|Acerbatus}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Dextro Custos.png|32px|center]]
+|[[Dextro Custos]] {{DLCBadge|oc}}
+|''Summons Cerberus' fiery head in faced direction.''
+|20
+|6
+|160
+|
+* One of optional starting weapons of {{Slink|Cornell|dlc=oc}}
+* Ignores Speed and Duration
+|Get {{Slink|Dextro Custos|dlc=oc}} to Level 6.
+| rowspan="3" |{{Slink|Trinum Custodem}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Sinestro Custos.png|center|32x32px]]
+|[[Sinestro Custos]] {{DLCBadge|oc}}
+|''Summons Cerberus' icy head in faced direction.''
+|20
+|6
+|70
+|
+* One of optional starting weapons of {{Slink|Cornell|link=Cornell#Sinestro Custos|txt=Cornell|dlc=oc}}
+* Ignores Speed and Duration
+|Get {{Slink|Sinestro Custos|dlc=oc}} to Level 6.
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Centralis Custos.png|32px|center]]
+|[[Centralis Custos]] {{DLCBadge|oc}}
+|''Summons Cerberus' vengeful head. Boosts Armor, Recovery and Cooldown when damaged.''
+|8
+|6
+|70
+|
+* Ignores Speed
+|Defeat 7,000 enemies with {{Slink|Cornell|dlc=oc}}.
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Dominus Anger.png|32px|center]]
+|[[Dominus Anger]] {{DLCBadge|oc}}
+|''Fires a penetrating projectile. Drains health.''
+|10
+|6
+|50
+|
+* One of optional starting weapons of {{Slink|Barlowe|dlc=oc}}
+* Best with Recovery and Max Health
+|Get {{Slink|Dominus Anger|dlc=oc}} to Level 6.
+| rowspan="3" |{{Slink|Power of Sire}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|166}}
+|-
+|[[File:Sprite-Dominus Hatred.png|32px|center]]
+|[[Dominus Hatred]] {{DLCBadge|oc}}
+|''Fires projectiles from above. Drains health.''
+|10
+|6
+|50
+|
+* One of optional starting weapons of {{Slink|Barlowe|link=Barlowe#Dominus Hatred|txt=Barlowe|dlc=oc}}
+* Best with Recovery and Max Health
+|Get {{Slink|Dominus Hatred|dlc=oc}} to Level 6.
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|166}}
+|-
+|[[File:Sprite-Dominus Agony.png|32px|center]]
+|[[Dominus Agony]] {{DLCBadge|oc}}
+|''Increases Might, Speed, Duration, and Area. Drains Health.''
+|{{NA|style=text-align:left;}}
+|6
+|50
+|
+* One of optional starting weapons of {{Slink|Megalo Dracula|dlc=oc}}
+* Best with Recovery and Max Health
+|Defeat 8,000 enemies with {{Slink|Barlowe|dlc=oc}}.
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|166}}
+|-
+|[[File:Sprite-Sonic Dash.png|32px|center]]
+|[[Sonic Dash]] {{DLCBadge|oc}}
+|''Increases Move Speed by 10% per level and damages nearby enemies. Area and speed increases damage.''
+|5
+|8
+|50
+|
+* Starting weapon of {{Slink|Nathan Graves|dlc=oc}}
+* Ignores Amount
+|Defeat 6,000 enemies with {{Slink|Nathan Graves|txt=Nathan|dlc=oc}}.
+|{{Slink|Rapidus Fio}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Luminatio.png|32px|center]]
+|[[Luminatio]] {{DLCBadge|oc}}
+|''Fires spinning projectiles made of light.''
+|10
+|6
+|60
+|
+* Starting weapon of {{Slink|Lisa Tepes|dlc=oc}}
+* One of the starting weapons of {{Slink|Celia Fortner|dlc=oc}}
+* Best with Duration.
+|Defeat 3,000 enemies with {{Slink|Lisa Tepes|txt=Lisa|dlc=oc}}.
+|{{Slink|Vol Luminatio}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Umbra.png|32px|center]]
+|[[Umbra]] {{DLCBadge|oc}}
+|''Fires spinning projectiles made of darkness.''
+|10
+|6
+|60
+|
+* Starting weapon of {{Slink|Shaft|dlc=oc}}
+* One of the starting weapons of {{Slink|Celia Fortner|dlc=oc}}
+* Best with Duration.
+|Defeat 4,000 enemies with {{Slink|Shaft|dlc=oc}}.
+|{{Slink|Vol Umbra}} {{DLCBadge|oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|
+|{{Cost|160}}
+|-
+|[[File:Sprite-Morning Star.png|32px|center]]
+|[[Morning Star]]{{DLCBadge|oc}}
+|''Allows you to choose from a selection of magic whips.''
+|{{NA|style=text-align:left;}}
+|1
+|2
+|
+* Optional starting weapon of certain eligible characters.
+|Evolve all 8 magic whip lines.
+|None
+|
+|
+|{{Cost|600}}
+|-
+|[[File:Sprite-Coat of Arms.png|32px|center]]
+|[[Coat of Arms]]{{DLCBadge|oc}}
+|''Allows you to choose from a selection of vampire-killing tools.''
+|{{NA|style=text-align:left;}}
+|1
+|2
+|
+* Optional starting weapon of certain eligible characters.
+* {{Slink|Hugh Baldwin|dlc=oc|txt=Hugh}} may have it as a 4th upgrade option until Level 15.
+|Evolve all 16 vampire-killing tool lines.
+|None
+|
+|
+|{{Cost|600}}
+|-
+|[[File:Sprite-Belnades' Spellbook.png|32px|center]]
+|[[Belnades' Spellbook]]{{DLCBadge|oc}}
+|''Allows you to choose from a selection of spells.''
+|{{NA|style=text-align:left;}}
+|1
+|2
+|
+* Optional starting weapon of certain eligible characters.
+* {{Slink|Juste Belmont|dlc=oc}} may have it as a 4th upgrade option until Level 7.
+|Evolve all 8 spell lines.
+|None
+|
+|
+|{{Cost|600}}
+|-
+|[[File:Sprite-Spectral Sword.png|32px|center]]
+|[[Spectral Sword]]{{DLCBadge|oc}}
+|''Allows you to choose from a selection of magic weapons.''
+|{{NA|style=text-align:left;}}
+|1
+|2
+|
+* Optional starting weapon of certain eligible characters.
+|Evolve all 8 magic weapon lines.
+|None
+|
+|
+|{{Cost|600}}
+|-
+|[[File:Sprite-Ebony Diabologue.png|32px|center]]
+|[[Ebony Diabologue]]{{DLCBadge|oc}}
+|''Allows you to choose from a selection of ambiguous powers.''
+|{{NA|style=text-align:left;}}
+|1
+|2
+|
+* Optional starting weapon of certain eligible characters.
+* {{Slink|Barlowe|dlc=oc}} may have it as a 4th upgrade option until Level 11.
+|Evolve all 8 glyph lines.
+|None
+|
+|
+|{{Cost|600}}
+|-
+|[[File:Sprite-Valmanway.png|32px|center]]
+|[[Valmanway]]{{DLCBadge|oc}}
+|''Fires faster when moving.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Hugh Baldwin|dlc=oc}}
+* Best with Move Speed
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Million Cut|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Icebrand.png|32px|center]]
+|[[Icebrand]]{{DLCBadge|oc}}
+|''Fires lingering projectiles. Might freeze enemies.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Frozenshade|dlc=oc}}
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Ninth Circle|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Arrow of Goth.png|32px|center]]
+|[[Arrow of Goth]]{{DLCBadge|oc}}
+|''Critical hits maximise amount of projectiles.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Alamaric Sniper|dlc=oc}}
+* Ignores Duration
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Dies Irae|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Aura Blast.png|32px|center]]
+|[[Aura Blast]]{{DLCBadge|oc}}
+|''Generates explosions sideways.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Wind|dlc=oc}}
+* Ignores Speed and Duration
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Kardía Phlegeton|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Kaiser Knuckle.png|32px|center]]
+|[[Kaiser Knuckle]]{{DLCBadge|oc}}
+|''Throws a flurry of close-range punches.''
+|20
+|8
+|80
+|
+* Starting weapon of {{Slink|Morris Baldwin|dlc=oc}}
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Lapiste Tepisto|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Pocket Knife.png|32px|center]]
+|[[Pocket Knife]]{{DLCBadge|oc}}
+|''Throws a short-lived knife in the faced direction.''
+|6.5
+|8
+|80
+|
+* Starting weapon of {{slink|Genya Arikado|dlc=oc}} and {{slink|Fake Grant|link=Fake Trio#Grant|txt=Fake Grant|dlc=oc}}
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Claimh Solais|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Spectral Sword|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Svarog Statue.png|32px|center]]
+|[[Svarog Statue]]{{DLCBadge|oc}}
+|''Geneartes damaging zones when moving.''
+|5
+|8
+|20
+|
+* Starting weapon of {{Slink|Ukoback|link=Innocent Devil|txt=Ukoback|dlc=oc}}
+* {{Slink|Leon Belmont|dlc=oc}} automatically acquires it at Level 5
+* Ignores Speed
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Darkness Illusion|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Troll Bomb.png|32px|center]]
+|[[Troll Bomb]]{{DLCBadge|oc}}
+|''This one doesn't bounce.''
+|1000
+|8
+|20
+|
+* Starting weapon of {{Slink|Cave Troll|dlc=oc}}
+* One of the starting weapons of {{Slink|Innocent Devil (Pumpkin)|link=Innocent Devil|txt=Pumpkin|dlc=oc}}
+* Best with Cooldown and Amount
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Carnage Heart|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Hydro Storm.png|32px|center]]
+|[[Hydro Storm]]{{DLCBadge|oc}}
+|''Generates damaging waves based on Projectile Speed and Duration.''
+|3
+|8
+|20
+|
+* Starting weapon of {{Slink|Atlantis Shrine Wizard|dlc=oc}}
+* Ignores Amount
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Hydro Pump Climax|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Grand Cross.png|32px|center]]
+|[[Grand Cross]]{{DLCBadge|oc}}
+|''Summons holy light.''
+|30
+|8
+|20
+|
+* Starting weapon of {{Slink|Tera|dlc=oc}}
+* Best with Cooldown and Revival
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Arch Angle|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Coat of Arms|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Summon Spirit.png|32px|center]]
+|[[Summon Spirit]] {{DLCBadge|oc}}
+|''Fires a homing projectile.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Blackmore|dlc=oc}} and {{Slink|Innocent Devil (Alleged Ghost)|link=Innocent Devil#Alleged Ghost|txt=Alleged Ghost|dlc=oc}}
+* Best with Duration
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Spirit of Light|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Soul Steal.png|32px|center]]
+|[[Soul Steal]]{{DLCBadge|oc}}
+|''Damages all enemies in sight and attempts to turn them into hearts.''
+|6
+|8
+|1
+|
+* Starting weapon of {{Slink|Jiangshi|dlc=oc}}
+* Best with Cooldown and Luck
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Power of Lire|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Dark Rift.png|32px|center]]
+|[[Dark Rift]]{{DLCBadge|oc}}
+|''Generates vertical damaging zones.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Count Olrox|dlc=oc}} and {{Slink|Megalo Olrox|dlc=oc}}
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Legacy of Death: Soul River|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Sword Brothers.png|32px|center]]
+|[[Sword Brothers]]{{DLCBadge|oc}}
+|''Grants a brief moment of Invulnerability and generates a damaging wave.''
+|30
+|8
+|20
+|
+* Starting weapon of {{Slink|Ruler Sword|dlc=oc}}
+* Ignores Speed and Duration
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Vjaya Sisters|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Ebony Diabologue|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Summon Spirit Tornado.png|32px|center]]
+|[[Summon Spirit Tornado]]{{DLCBadge|oc}}
+|''Summons spirits that will occasionally pick up XP gems for you.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Persephone|dlc=oc}}
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Venus Crescent|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Anura.png|32px|center]]
+|[[Anura]]{{DLCBadge|oc}}
+|''Summons frogs that damage enemies as they jump.''
+|10
+|8
+|20
+|
+* Starting weapon of {{Slink|Drolta Tzuentes|dlc=oc}}
+|Purchase each weapon from the {{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} at least once.
+|{{Slink|Dark Frogamorphosis|dlc=oc}}
+|{{Slink|Candybox}}{{Slink|Belnades' Spellbook|dlc=oc}}
+|{{Slink|Master Librarian|txt=Master Librarian|link=Master Librarian (Merchant)|dlc=oc}} for {{Cost|2800}}
+|{{Cost|2800}}
+|-
+|[[File:Sprite-Endo Gears.png|32px|center]]
+|[[Endo Gears]] {{DLCBadge|oc}}
+|''Also triggers other clockwork weapons. Damage increased by Amount and currently found [[Orologion|Orologions]].''
+|10
+|9
+|20
+|
+* One of optional starting weapons of {{Slink|Annette|dlc=oc}}
+* One of four Clockwork weapons
+* Best with Speed and Duration
+| rowspan="4" |Be the {{Slink|Clock Tower|dlc=oc}}.
+| rowspan="4" |{{Slink|Clock Tower|dlc=oc}}
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Peri Pendulum.png|32px|center]]
+|[[Peri Pendulum]]{{DLCBadge|oc}}
+|''Also triggers other clockwork weapons. Damage increased by Amount and currently found Orologions.''
+|10
+|9
+|20
+|
+* One of optional starting weapons of {{Slink|Annette|dlc=oc}}
+* One of four Clockwork weapons
+* Best with Speed and Duration
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Myo Lift.png|32px|center]]
+|[[Myo Lift]]{{DLCBadge|oc}}
+|''Also triggers other clockwork weapons. Damage increased by Amount and currently found Orologions.''
+|10
+|9
+|20
+|
+* One of optional starting weapons of {{Slink|Annette|dlc=oc}}
+* One of four Clockwork weapons
+* Best with Speed and Duration
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Epi Head.png|center|32x32px]]
+|[[Epi Head]]{{DLCBadge|oc}}
+|''Also triggers other clockwork weapons. Damage increased by Amount and currently found Orologions.''
+|10
+|9
+|20
+|
+* One of optional starting weapons of {{Slink|Annette|dlc=oc}}
+* One of four Clockwork weapons
+* Best with Speed and Duration
+|{{Slink|Candybox}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Familiar Forge.png|32px|center]]
+|[[Familiar Forge]]{{DLCBadge|oc}}
+|''Allows you to summon a familiar.''
+|{{NA|style=text-align:left;}}
+|1
+|6
+|
+* Starting weapon of {{Slink|Young Maria Renard|dlc=oc}}
+|Find a {{Slink|Familiar Forge|dlc=oc}} in [[Ode to Castlevania (stage)|Ode To Castlevania]].
+|None
+|{{Slink|Candybox}}
+|
+|{{Cost|500}}
+|-
+|[[File:Sprite-Fleuret.png|32px|center]]
+|[[Fleuret]] {{DLCBadge|ed}}
+|''Speed affects damage. Can glimmer the "Crystalline Carve" tech.''
+|6
+|6
+|50
+|
+* One of optional starting weapons of {{Slink|Tsunanori Mido|dlc=ed}}
+* Ignores Duration
+|Get the {{Slink|Fleuret|dlc=ed}} to Level 6.
+|{{Slink|Dress Sword|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Town Sword.png|32px|center]]
+|[[Town Sword]] {{DLCBadge|ed}}
+|''Strikes in the faced direction. Can glimmer the "Swallow Slice" tech.''
+|6.5
+|6
+|50
+|
+* One of optional starting weapons of {{Slink|Siugnas|dlc=ed}}
+* Ignores Speed and Duration
+|Get the {{Slink|Town Sword|dlc=ed}} to Level 6.
+|{{Slink|Lordstar|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Splashers.png|32px|center]]
+|[[Splashers]] {{DLCBadge|ed}}
+|''Duration affects damage. Can glimmer the "Dual Whirlwind" tech.''
+|20
+|8
+|50
+|
+* One of optional starting weapons of {{Slink|Tsunanori Mido (Splashers)|link=Tsunanori Mido#Splashers|txt=Tsunanori Mido|dlc=ed}}
+* Best with Duration
+|Get {{Slink|Splashers|dlc=ed}} to Level 6.
+|{{Slink|Pursuant Blades|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Flamberge.png|32px|center]]
+|[[Flamberge]] {{DLCBadge|ed}}
+|''Throws spinning swords upwards. Can glimmer the "Bull Crush" tech.''
+|20
+|6
+|50
+|
+* Starting weapon of {{Slink|Final Emperor|dlc=ed}}
+* Ignores Speed and Duration
+|Find the {{Slink|Flamberge|dlc=ed}} in [[Emerald Diorama (stage)|Emerald Diorama]] and fully evolve it.
+|{{Slink|Zweihander|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Punch.png|32px|center]]
+|[[Punch]] {{DLCBadge|ed}}
+|''Attacks sideways. Can glimmer the "Raksha" tech.''
+|6.5
+|6
+|50
+|
+* One of optional starting weapons of {{Slink|Bonnie Blair|dlc=ed}}
+* Starting weapon of {{Slink|Kugutsu (Sukune)|link=Kugutsu#Sukune|txt=Kugutsu: Sukune|dlc=ed}}
+|Get {{Slink|Punch|dlc=ed}} to Level 6.
+|{{Slink|Pressure Point|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Kick.png|32px|center]]
+|[[Kick]] {{DLCBadge|ed}}
+|''Deal more damage when at full health. Can glimmer the "Thunder Kick" tech.''
+|10
+|8
+|50
+|
+* One of optional starting weapons of {{Slink|Bonnie Blair|link=Bonnie Blair#Kick|txt=Bonnie Blair|dlc=ed}}
+* Ignores Speed and Duration
+|Get {{Slink|Kick|dlc=ed}} to Level 6.
+|{{Slink|Triangle Kick|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Saber Machine Gun.png|32px|center]]
+|[[Saber Machine Gun]] {{DLCBadge|ed}}
+|''Fires in the faced direction. Can glimmer the "Shockwave" tech.''
+|0.5
+|6
+|60
+|
+* One of optional starting weapons of {{Slink|Formina Franklyn|dlc=ed}}
+* Best with Speed and Duration
+|Get the {{Slink|Saber Machine Gun|dlc=ed}} to Level 6.
+|{{Slink|Hecaton Machine Gun|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Super Missile.png|32px|center]]
+|[[Super Missile]] {{DLCBadge|ed}}
+|''Fires exploding projectiles. Can glimmer the "Ballistic Missiles" tech.''
+|10
+|6
+|50
+|
+* Starting weapon of {{Slink|Diva No. 5|link=Diva No. 5|txt=Diva No. 5 "Retro Pod"|dlc=ed}}, {{Slink|Diva No. 5 (Battle Tank)|link=Diva No. 5#Battle Tank|txt=Diva No. 5 "Battle Tank"|dlc=ed}}, {{Slink|Diva No. 5 (Mover)|link=Diva No. 5#Mover|txt=Diva No. 5 "Mover"|dlc=ed}}, {{Slink|Diva No. 5 (Shanks)|link=Diva No. 5#Shanks|txt=Diva No. 5 "Shanks"|dlc=ed}}, and {{Slink|Diva No. 5 (Paradox)|link=Diva No. 5#Paradox|txt=Diva No. 5 "Paradox"|dlc=ed}}
+|Get the {{Slink|Super Missile|dlc=ed}} to Level 6.
+|{{Slink|Hydra Cannon|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Eagle Gun.png|32px|center]]
+|[[Eagle Gun]] {{DLCBadge|ed}}
+|''Fires at nearby enemies. Can glimmer the "Falconfire" tech.''
+|5
+|8
+|50
+|
+* One of optional starting weapons of {{Slink|Formina Franklyn (Eagle Gun)|link=Formina Franklyn#Eagle Gun|txt=Formina Franklyn|dlc=ed}}
+* Starting weapon of {{Slink|Kugutsu (Boh)|link=Kugutsu#Boh|txt=Kugutsu: Boh|dlc=ed}}
+* Ignores Duration
+|Get the{{Slink|Eagle Gun|dlc=ed}} to Level 6.
+|{{Slink|Pendragon|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Khukuri.png|32px|center]]
+|[[Khukuri]] {{DLCBadge|ed}}
+|''Shadow clones strike nearby enemies. Can glimmer the "Moonfall Slash" tech.''
+|6.5
+|8
+|50
+|
+* Starting weapon of {{Slink|Macha Alter Ego|dlc=ed}} and {{Slink|Kugutsu (Komachi)|link=Kugutsu#Komachi|txt=Kugutsu: Komachi|dlc=ed}}
+* Best with Speed and Duration
+|Find the {{Slink|Khukuri|dlc=ed}} in [[Emerald Diorama (stage)|Emerald Diorama]] and fully evolve it.
+|{{Slink|Jetstream|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Twin Dragon.png|32px|center]]
+|[[Twin Dragon]] {{DLCBadge|ed}}
+|''Attacks horizontally. Can glimmer the "Gravedigger" tech.''
+|10
+|8
+|50
+|
+* Starting weapon of {{Slink|Diva No. 5 (Virginia)|link=Diva No. 5#Virginia|txt=Diva No. 5 "Virginia"|dlc=ed}} and {{Slink|Kugutsu|txt=Kugutsu: Musashi|dlc=ed}}
+* Ignores Speed and Duration
+|Get the {{Slink|Twin Dragon|dlc=ed}} to Level 6.
+|{{Slink|Gekkabijin|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|120}}
+|-
+|[[File:Sprite-Bullova.png|32px|center]]
+|[[Bullova]] {{DLCBadge|ed}}
+|''Passes through enemies. Can glimmer the "Hell's Fury" tech.''
+|10
+|8
+|50
+|
+* Starting weapon of {{Slink|Dolores|dlc=ed}}
+* Ignores Speed
+|Find the {{Slink|Bullova|dlc=ed}} in [[Emerald Diorama (stage)|Emerald Diorama]] and fully evolve it.
+|{{Slink|Falconwind|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Sanguine Star.png|32px|center]]
+|[[Sanguine Star]] {{DLCBadge|ed}}
+|''Strikes at the nearest enemies. Can glimmer the "Blood Rage" tech: damage x2, area x2.''
+|8
+|8
+|50
+|
+* One of optional starting weapons of {{Slink|Siugnas (Sanguine Star)|link=Siugnas#Sanguine Star|txt=Siugnas|dlc=ed}}
+* Ignores Speed and Duration
+|Get the {{Slink|Sanguine Star|dlc=ed}} to level 6.
+|{{Slink|Blood Chalice|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|100}}
+|-
+|[[File:Sprite-Glaive.png|32px|center]]
+|[[Glaive]] {{DLCBadge|ed}}
+|''Stabs in the faced direction. Can glimmer the "Divine Lancer" tech.''
+|6
+|6
+|50
+|
+* Starting weapon of {{Slink|Lita Caryx|dlc=ed}}
+* Ignores Duration
+|Find the {{Slink|Glaive|dlc=ed}} in [[Emerald Diorama (stage)|Emerald Diorama]] and fully evolve it.
+|{{Slink|Feather Spear|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|80}}
+|-
+|[[File:Sprite-Spirit Rings.png|32px|center]]
+|[[Spirit Rings]] {{DLCBadge|ed}}
+|''Triggers additional techs when Area, Speed, Duration, and/or Growth bonuses are at or above 155%.''
+|10
+|8
+|50
+|
+* One of optional starting weapons of {{Slink|Ameya Aisling|dlc=ed}}
+|Get the {{Slink|Spirit Rings|dlc=ed}} to Level 6.
+|{{Slink|Rings of Calamity|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|180}}
+|-
+|[[File:Sprite-Emerald Rapture.png|32px|center]]
+|[[Emerald Rapture]] {{DLCBadge|ed}}
+|''Picks random enemies to teleport away, but they might not drop XP gems.''
+|{{NA|style=text-align:left;}}
+|8
+|1
+|
+* Chance of striking affected by all stats
+|Find the {{Slink|Emerald Rapture|dlc=ed}} in [[Emerald Diorama (stage)|Emerald Diorama]] and fully evolve it.
+|{{Slink|Emerald Wave|dlc=ed}}
+|{{Slink|Candybox}}{{Slink|Intuition|dlc=ed}}
+|
+|{{Cost|108}}
+|-
+|[[File:Sprite-Intuition.png|32px|center]]
+|[[Intuition]] {{DLCBadge|ed}}
+|''Allows you to choose from a selection of weapons from Emerald Diorama.''
+|{{NA|style=text-align:left;}}
+|1
+|2
+|
+* Starting weapon of {{Slink|Mr. S|dlc=ed}}
+* One of optional starting weapons of {{Slink|Ameya Aisling|link=Ameya Aisling#Intuition|txt=Ameya Aisling|dlc=ed}}
+|Fully evolve the {{Slink|Sanguine Star|dlc=ed}}.
+|None
+|
+|
+|{{Cost|400}}
+|-
+|[[File:Sprite-Infernolatro.png|32px|center]]
+|[[Infernolatro]] {{DLCBadge|ac}}
+|''Creates a zone of flames in the faced direction. Empowered by enemy kills.''
+|15
+|9
+|80
+|
+*Starting weapon of {{slink|Jimbo|dlc=ac}}
+|Get the {{Slink|Infernolatro|dlc=ac}} to Level 6.
+|{{slink|NaneInferno|dlc=ac}}
+|{{Slink|Candybox}}
+|
+|{{Cost|104}}
+|-
+|[[File:Sprite-Gros Michel.png|32px|center]]
+|[[Gros Michel]] {{DLCBadge|ac}}
+|''Flings curving bananas. 1 in 6 chance to critically hit and explode.''
+|10
+|9
+|80
+|
+*Starting weapon of {{slink|Chicot|dlc=ac}}
+|Get the {{Slink|Gros Michel|dlc=ac}} to Level 6.
+|{{slink|Cavendish|dlc=ac}}
+|{{Slink|Candybox}}
+|
+|{{Cost|104}}
+|-
+|[[File:Sprite-Fibonacci Spritz.png|32px|center]]
+|[[Fibonacci Spritz]] {{DLCBadge|ac}}
+|''Creates a spiral spray of fizzy water. Has a chance to fire another equipped weapon.''
+|15
+|9
+|80
+|
+*Starting weapon of {{slink|Canio|dlc=ac}}
+|Get the {{Slink|Fibonacci Spritz|dlc=ac}} to Level 6.
+|{{slink|Royal Flush|dlc=ac}}
+|{{Slink|Candybox}}
+|
+|{{Cost|104}}
+|-
+|[[File:Sprite-Celestial Booster.png|32px|center]]
+|[[Celestial Booster]] {{DLCBadge|ac}}
+|''Planets orbit around you. Damage increases by amount of coins collected this run.''
+|10
+|9
+|80
+|
+*Starting weapon of {{slink|Perkeo|dlc=ac}}
+|Get the {{Slink|Celestial Booster|dlc=ac}} to Level 6.
+|{{slink|Negative Space|dlc=ac}}
+|{{Slink|Candybox}}
+|
+|{{Cost|104}}
+|}
+
+===Evolutions===
+Traditionally, evolved weapons cannot be upgraded, only have one level, and have a rarity of 1. However, newer expansion content such as the [[Emerald Diorama]] breaks many of the older conventions for weapon evolutions. Notable exceptions of older weapons that broke these conventions are the Bi-Bracelet, Tri-Bracelet, Alucard Swords, Vol Confodere, Melio Confodere, Vol Luminatio, and Vol Umbra. Many newer weapons also have additional secondary evolutions.
+
+{| class="sortable mw-collapsible wikitable sticky-header"
+|+
+! style="width:5%" |Icon
+! style="width:10%" |Weapon
+! style="width:35%" |Description
+! style="width:5%" |Base Damage
+! style="width:30%" |General Information
+!Evolve From
+! style="width:15%" |Requirements
+!Belongs To
+|-
+|[[File:Sprite-Bloody Tear.png|32px|center]]
+|[[Bloody Tear]]
+|''Evolved Whip. Can deal critical damage and absorb HP.''
+|40
+|
+*Starting weapon of {{slink|Minnah Mannarah}}
+*Ignores Duration and Speed
+*Scales with Luck
+|{{slink|Whip}}
+|{{slink|Hollow Heart}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Holy Wand.png|32px|center]]
+|[[Holy Wand]]
+|''Evolved Magic Wand. Fires with no delay.''
+|30
+|
+*Starting weapon of {{slink|Leda}}
+*Ignores Duration
+|{{slink|Magic Wand}}
+|{{slink|Empty Tome}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Thousand Edge.png|32px|center]]
+|[[Thousand Edge]]
+|''Evolved Knife. Fires with no delay.''
+|16.5
+|
+*Starting weapon of {{slink|Boon Marrabbio}}
+*{{slink|Malphas|dlc=oc}} starts with it as hidden weapon
+*Ignores Duration
+|{{slink|Knife}}
+|{{slink|Bracer}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Death Spiral.png|32px|center]]
+|[[Death Spiral]]
+|''Evolved Axe. Passes through enemies.''
+|60
+|
+*Starting weapon of {{slink|Mask of the Red Death}}, {{slink|Death|dlc=oc}}, and {{slink|Megalo Death|dlc=oc}}
+*Possible starting weapon of {{slink|missingN▯}}
+*Ignores Duration
+|{{slink|Axe}}
+|{{slink|Candelabrador}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Heaven Sword.png|32px|center]]
+|[[Heaven Sword]]
+|''Evolved Cross. Can deal critical damage.''
+|77
+|
+*Starting weapon of {{slink|Gains Boros}}
+*Ignores Duration
+*Scales with Luck
+|{{slink|Cross}}
+|{{slink|Clover}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Unholy Vespers.png|32px|center]]
+|[[Unholy Vespers]]
+|''Evolved King Bible. Never ends.''
+|30
+|
+*Scales with all stat bonuses
+|{{slink|King Bible}}
+|{{slink|Spellbinder}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Hellfire.png|32px|center]]
+|[[Hellfire]]
+|''Evolved Fire Wand. Passes through enemies.''
+|100
+|
+*Ignores Duration
+|{{slink|Fire Wand}}
+|{{slink|Spinach}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Soul Eater.png|32px|center]]
+|[[Soul Eater]]
+|''Evolved Garlic. Steals hearts. Power increases when recovering HP.''
+|20
+|
+*Starting weapon of {{slink|Peppino}}
+*Ignores Amount, Duration, and Speed
+|{{slink|Garlic}}
+|{{slink|Pummarola}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-La Borra.png|32px|center]]
+|[[La Borra]]
+|''Evolved Santa Water. Damaging zones follow you and grow when they move.''
+|40
+|
+*Scales with all stat bonuses and Move Speed
+|{{slink|Santa Water}}
+|{{slink|Attractorb}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-NO FUTURE.png|32px|center]]
+|[[NO FUTURE]]
+|''Evolved Runetracer. Explodes when bouncing and in retaliation.''
+|30
+|
+*Starting weapon of {{slink|Gyoruntin}}
+*Scales with all stat bonuses and Armor
+|{{slink|Runetracer}}
+|{{slink|Armor}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Thunder Loop.png|32px|center]]
+|[[Thunder Loop]]
+|''Evolved Lightning Ring. Projectiles strike twice.''
+|65
+|
+*Ignores Duration and Speed
+|{{slink|Lightning Ring}}
+|{{slink|Duplicator}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Gorgeous Moon.png|32px|center]]
+|[[Gorgeous Moon]]
+|''Evolved Pentagram. Generates extra gems and gathers all of them.''
+| {{NA|style=text-align:left;}}
+|
+*Ignores everything but Cooldown
+|{{slink|Pentagram}}
+|{{slink|Crown}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Vicious Hunger.png|32px|center]]
+|[[Vicious Hunger]]
+|''Evolved Gatti Amari. Might turn anything into gold.''
+|30
+|
+*Starting weapon of {{slink|Sammy|dlc=tf}}
+*Scales with all stat bonuses and Luck
+|{{slink|Gatti Amari}}
+|{{slink|Stone Mask}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Mannajja.png|32px|center]]
+|[[Mannajja]]
+|''Evolved Song of Mana. Might slow enemies down.''
+| 40
+|
+*Ignores Speed and Amount
+|{{slink|Song of Mana}}
+|{{slink|Skull O'Maniac}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Valkyrie Turner.png|32px|center]]
+|[[Valkyrie Turner]]
+|''Evolved Shadow Pinion. Bigger, longer, faster, stronger.''
+|35
+|
+*Scales with all stat bonuses and Move Speed
+|{{slink|Shadow Pinion}}
+|{{slink|Wings}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Infinite Corridor.png|32px|center]]
+|[[Infinite Corridor]]
+|''Evolved Clock Lancet. Halves enemies' health.''
+| {{NA|style=text-align:left;}}
+|
+*Starting weapon of {{slink|Chaos|dlc=oc}}
+*Ignores Might, Speed, Amount, and Area
+|{{slink|Clock Lancet}}
+|Max Level {{slink|Silver Ring}} and {{slink|Gold Ring}}
+|
+|-
+|[[File:Sprite-Crimson Shroud.png|32px|center]]
+|[[Crimson Shroud]]
+|''Evolved Laurel. Caps incoming damage at 10. Retaliates when losing charges.''
+| {{NA|style=text-align:left;}}
+|
+*Ignores Speed, Duration, and Amount
+*Scales with Armor and Curse
+|{{slink|Laurel}}
+|Max Level {{slink|Metaglio Left}} and {{slink|Metaglio Right}}
+|
+|-
+|[[File:Sprite-Bi-Bracelet.png|32px|center]]
+|[[Bi-Bracelet]]
+|''Fires three projectiles at a random enemy.''
+|30
+|
+*Scales with all stat bonuses
+*Has a rarity of 20 and a max Level of 6
+|{{slink|Bracelet}}
+|None
+|
+|-
+|[[File:Sprite-Tri-Bracelet.png|32px|center]]
+|[[Tri-Bracelet]]
+|''Fires three projectiles at a random enemy.''
+|30
+|
+*Scales with all stat bonuses
+*Has a rarity of 20 and a max Level of 6
+|{{slink|Bi-Bracelet}}
+|None
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Ashes of Muspell.png|32px|center]]
+|[[Ashes of Muspell]]
+|''Evolved Flames of Misspell. The more enemies are defeated, the stronger it grows.''
+|50
+|
+*Scales with all stat bonuses
+|{{slink|Flames of Misspell}}
+|Max Level {{slink|Torrona's Box}}
+|
+|-
+|[[File:Sprite-Anima of Mortaccio.png|32px|center]]
+|[[Anima of Mortaccio]]
+|''Evolved Bone. Projectiles accelerate when bouncing.''
+|65
+|
+*Scales with all stat bonuses
+|{{slink|Bone}}
+|
+*Requires relic {{slink|Chaos Malachite}} and Level 80+ {{Slink|Mortaccio}} for evolution
+*Acquired automatically when conditions are met
+|{{slink|Gold Finger}}
+|-
+|[[File:Sprite-Yatta Daikarin.png|32px|center]]
+|[[Yatta Daikarin]]
+|''Evolved Cherry Bomb. Generates extra explosions that can deal critical Luck based damage.''
+|20
+|
+*Scales with all stat bonuses and Luck
+|{{slink|Cherry Bomb}}
+|
+*Requires relic {{slink|Chaos Rosalia}} and Level 80+ {{Slink|Yatta Cavallo}} for evolution
+*Acquired automatically when conditions are met
+|{{slink|Gold Finger}}
+|-
+|[[File:Sprite-Carrozza!.png|32px|center]]
+|[[Carrozza!]]
+|''Evolved Carréllo. Duration, Speed, and Area affect damage instead.''
+|150
+|
+*Scales with all stat bonuses
+|{{slink|Carréllo}}
+|
+*Requires relic {{slink|Chaos Lazulia}} and Level 80+ {{Slink|Bianca Ramba}} for evolution
+*Acquired automatically when conditions are met
+|{{slink|Gold Finger}}
+|-
+|[[File:Sprite-Profusione D'Amore.png|32px|center]]
+|[[Profusione D'Amore]]
+|''Evolved Celestial Dusting. Projectiles generate a chain explosion at fixed intervals.''
+|10
+|
+* Scales with all stat bonuses and Move Speed.
+|{{slink|Celestial Dusting}}
+|
+* Requires relic {{slink|Chaos Altemanna}} and Level 80+ {{Slink|O'Sole Meeo}} for evolution
+*Acquired automatically when conditions are met
+|{{slink|Gold Finger}}
+|-
+|[[File:Sprite-Mazo Familiar.png|32px|center]]
+|[[Mazo Familiar]]
+|''Evolved Pako Battiliar. Damage and Amount affected by Max Health.''
+|40
+|
+* Starting weapon of {{slink|Bats Bats Bats}}
+* Scales with [[Max Health]]
+* Ignores Duration
+|{{slink|Pako Battiliar}}
+|Max Level {{slink|Hollow Heart}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Gunastrophe.png|32px|center]]
+|[[Gunastrophe]]
+|''Evolved Ammo Appalate. Fires unorthodox projectiles at enemies in sight.''
+|6.5
+|
+|{{slink|Ammo Appalate}}
+|Max Level {{slink|Bracer}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Carnagon Heart.png|32px|center]]
+|[[Carnagon Heart]]
+|''Evolved Garneton. Cannonballs pierce enemies and explode.''
+|45
+|
+|{{slink|Garneton}}
+|Max Level {{slink|Spinach}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Spirit Disturbance.png|32px|center]]
+|[[Spirit Disturbance]]
+|''Evolved Unearthly Bolt. Always deals critical hits.''
+|10
+|
+|{{slink|Unearthly Bolt}}
+|Max Level {{slink|Tirajisú}}
+|
+|-
+|[[File:Sprite-Celestial Voulge.png|32px|center]]
+|[[Celestial Voulge]]
+|''Evolved Glass Fandango. Might deal critical damage and freeze enemies. Turns [[Orologion|Orologions]] into Starry Heavens.''
+|20
+|
+*Ignores Speed and Duration
+|{{slink|Glass Fandango}}
+|Max Level {{slink|Wings}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Miracle of Multiplication.png|32px|center]]
+|[[Miracle of Multiplication]]
+|''Summons all tuna forms used this run, splitting all level up bonuses evenly. Cannot evolve.''
+|10
+|
+|{{slink|Penshin Fatcha}}
+|Evolve the {{Slink|Penshin Fatcha}} 6+ times.
+|
+|-
+|[[File:Sprite-Seraphic Cry.png|32px|center]]
+|[[Seraphic Cry]]
+|''Evolved Santa Javelin. Critical damage affected by Luck. Turns [[Rosary|Rosaries]] into Weird Souls Purifiers.''
+|70
+|
+|{{slink|Santa Javelin}}
+|Max Level {{slink|Clover}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Embrace of Gaea.png|32px|center]]
+|[[Embrace of Gaea]]
+|''Evolved Gaze of Gaea. Damage is increased while invulnerable. Retaliates.''
+|40
+|
+|{{slink|Gaze of Gaea}}
+|{{slink|Parm Aegis}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Kyra-Stones.png|32px|center]]
+|[[Kyra-Stones]]
+|''Evolved Magi-Stone. Damage increases when Player Level is above 80. Amount increases with visible enemies.''
+|10
+|
+* Starting weapon of {{slink|Secretino Dagsson}}
+|{{slink|Magi-Stone}}
+|{{slink|Karoma's Mana}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Hammer-Dah.png|32px|center]]
+|[[Hammer-Dah]]
+|''Evolved Mart-Hello. Chance of Luck-based effects are greatly increased while invulnerable.''
+|70
+|
+* Ignores: {{Slink|Duration}}
+|{{slink|Mart-Hello}}
+|Max Level {{slink|Parm Aegis}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-One Disserting Angel.png|32px|center]]
+|[[One Disserting Angel]]
+|''Evolved Vergamena. Generates absolutely terrifying damaging zones.''
+|50
+|
+|{{slink|Vergamena}}
+|
+*Requires relic {{slink|Chaos Jet}} and Level 80+ {{Slink|Real Trio}} for evolution
+*Acquired automatically when conditions are met
+|
+|-
+|[[File:Sprite-Photonstorm.png|32px|center]]
+|[[Photonstorm]]
+|''Evolved Phas3r. Multiplies numbers of projectiles by up to 5, depending on Luck.''
+|25
+|
+* Starting weapon of {{slink|Space Dette}}
+* Ignores Speed and Duration
+|{{slink|Phas3r}}
+|Max Level {{slink|Empty Tome}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Wicked Ruler.png|32px|center]]
+|[[Wicked Ruler]]
+|''Evolved Chaos Rune. Exerts control over wild magical forces.''
+|25
+|
+|{{slink|Chaos Rune}}
+|Max Level {{slink|Spellbinder}}
+|
+|-
+|[[File:Sprite-Festive Winds.png|32px|center]]
+|[[Festive Winds]] {{DLCBadge|lm}}
+|''Evolved Silver Wind. Weakens enemies defenses.''
+|30
+|
+*Scales with all stat bonuses and Luck
+|{{slink|Silver Wind|dlc=lm}}
+|Max Level {{slink|Pummarola}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Argent Flow.png|32px|center]]
+|[[Argent Flow]] {{DLCBadge|lm}}
+|''Evolved Festive Winds. Shreds enemies defenses.''
+|60
+|
+|{{slink|Festive Winds|dlc=lm}}
+|Max Level {{slink|Torrona's Box}}
+|
+|-
+|[[File:Sprite-Godai Shuffle.png|32px|center]]
+|[[Godai Shuffle]] {{DLCBadge|lm}}
+|''Evolved Four Seasons. Generates an additional explosion.''
+|10
+|
+*Ignores Speed
+|{{slink|Four Seasons|dlc=lm}}
+|Max Level {{slink|Candelabrador}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Echo Night.png|32px|center]]
+|[[Echo Night]] {{DLCBadge|lm}}
+|''Evolved Summon Night. Also generates damaging zones below the character.''
+|30
+|
+*Ignores Speed
+|{{slink|Summon Night|dlc=lm}}
+|Max Level{{slink|Duplicator}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-J'Odore.png|32px|center]]
+|[[J'Odore]] {{DLCBadge|lm}}
+|''Evolved Mirage Robe. Projectiles move and confuse enemies.''
+|60
+|
+*Scales with all stat bonuses and Luck
+|{{slink|Mirage Robe|dlc=lm}}
+|Max Level {{slink|Attractorb}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Muramasa.png|32px|center]]
+|[[Muramasa]] {{DLCBadge|lm}}
+|''Evolved Night Sword. Enables critical hits and combo finisher. Drains Health.''
+|100
+|
+*Ignores Speed and Duration
+*Scales with Luck, Armor and Greed
+|{{slink|Night Sword|dlc=lm}}
+|Max Level {{slink|Stone Mask}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Boo Roo Boolle.png|32px|center]]
+|[[Boo Roo Boolle]] {{DLCBadge|lm}}
+|''Evolved Mille Bolle Blu. Projectiles can hit the same target more than once.''
+|20
+|
+*Scales with all stat bonuses
+|{{slink|Mille Bolle Blu|dlc=lm}}
+|Max Level {{slink|Spellbinder}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Cardinal Rain.png|32px|center]]
+|[[Cardinal Rain]] {{DLCBadge|bm}}
+|''Evolved Scarlet Needle. Endless rain can hit in any direction.''
+|6
+|
+|{{slink|Scarlet Needle|dlc=bm}}
+|Max Level {{slink|Pummarola}}
+|
+|-
+|[[File:Sprite-Bloodlust.png|32px|center]]
+|[[Bloodlust]] {{DLCBadge|bm}}
+|''Evolved Ashella. Critical damage affected by Amount.''
+|40
+|
+|{{slink|Ashella|dlc=bm}}
+|Max Level{{slink|Duplicator}}
+|
+|-
+|[[File:Sprite-Dust to Dust.png|32px|center]]
+|[[Dust to Dust]] {{DLCBadge|bm}}
+|''Evolved Incineration. Infernal ashes blow back, erasing enemies.''
+|100
+|
+|{{slink|Incineration|dlc=bm}}
+|Max Level {{slink|Candelabrador}}
+|
+|-
+|[[File:Sprite-Forbidden Siren.png|32px|center]]
+|[[Forbidden Siren]] {{DLCBadge|bm}}
+|''Evolved Screams from the Void. Pulls and defangs enemies.''
+|20
+|
+|{{slink|Screams from the Void|dlc=bm}}
+|Max Level {{slink|Attractorb}}
+|
+|-
+|[[File:Sprite-Damnation.png|32px|center]]
+|[[Damnation]] {{DLCBadge|bm}}
+|''Evolved Blacken Firmament. Draws enemies to ruin.''
+|200
+|
+* Starting weapon of {{slink|Baal'Thamut|dlc=bm}}
+|{{slink|Blacken Firmament|dlc=bm}}
+|Max Level {{slink|Torrona's Box}}
+|
+|-
+|[[File:Sprite-Legionnaire.png|32px|center]]
+|[[Legionnaire]] {{DLCBadge|tf}}
+|''Evolved Eskizzibur. Generates additional projectiles that deal retaliatory damage.''
+|40
+|
+*Scales with all stat bonuses, Armor, and Move Speed
+|{{slink|Eskizzibur|dlc=tf}}
+|Max Level {{slink|Armor}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Millionaire.png|32px|center]]
+|[[Millionaire]] {{DLCBadge|tf}}
+|''Evolved Flash Arrow. Fires additional projectiles based on Amount and when picking up gold coins.''
+|40
+|
+*Ignores Duration
+*Scales with Luck
+|{{slink|Flash Arrow|dlc=tf}}
+|Max Level {{slink|Bracer}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Luminaire.png|32px|center]]
+|[[Luminaire]] {{DLCBadge|tf}}
+| ''Evolved Prismatic Missile. Increases the value of gems and coins on the ground.''
+|25
+|
+*Ignores Duration and Speed
+|{{slink|Prismatic Missile|dlc=tf}}
+|Max Level {{slink|Crown}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Ophion.png|32px|center]]
+|[[Ophion]] {{DLCBadge|tf}}
+| ''Evolved Shadow Servant. Has a chance to instantly kill enemies.''
+|50
+|
+*Ignores Speed
+*Scales with Luck
+|{{slink|Shadow Servant|dlc=tf}}
+|Max Level {{slink|Skull O'Maniac}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Emergency Meeting.png|32px|center]]
+|[[Emergency Meeting (weapon)|Emergency Meeting]] {{DLCBadge|em}}
+| ''Evolved Report! Occasionally destroys all of one type of enemy.''
+|45
+|
+*Ignores Duration
+|{{slink|Report!|dlc=em}}
+|Max Level {{slink|Mini Crewmate|dlc=em}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Crossed Wires.png|32px|center]]
+|[[Crossed Wires]] {{DLCBadge|em}}
+|''Evolved Lucky Swipe. Attacks in up to four directions.''
+|40
+|
+*Ignores Duration
+|{{slink|Lucky Swipe|dlc=em}}
+|Max Level {{slink|Mini Engineer|dlc=em}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Paranormal Scan.png|32px|center]]
+|[[Paranormal Scan]] {{DLCBadge|em}}
+|''Evolved Lifesign Scan. Periodically grants a random stat boost for the rest of the run.''
+| {{NA|style=text-align:left;}}
+|
+*Ignores Might, Speed, and Duration
+|{{slink|Lifesign Scan|dlc=em}}
+|Max Level {{slink|Mini Ghost|dlc=em}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Unjust Ejection.png|32px|center]]
+|[[Unjust Ejection]] {{DLCBadge|em}}
+|''Evolved Just Vent. Sucks in enemies.''
+|100
+|
+*Ignores Speed
+|{{slink|Just Vent|dlc=em}}
+|Max Level {{slink|Mini Shapeshifter|dlc=em}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Clear Asteroids.png|32px|center]]
+|[[Clear Asteroids]] {{DLCBadge|em}}
+|''Evolved Clear Debris. Amount creates cluster explosions.''
+|50
+|
+*Ignores Duration
+|{{slink|Clear Debris|dlc=em}}
+|Max Level {{slink|Mini Guardian|dlc=em}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Impostongue.png|32px|center]]
+|[[Impostongue]] {{DLCBadge|em}}
+|''Evolved Sharp Tongue. Deals high damage to the strongest enemy and anything in its path.''
+|45
+|
+*Ignores Duration
+|{{slink|Sharp Tongue|dlc=em}}
+|Max Level {{slink|Mini Impostor|dlc=em}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Rocket Science.png|32px|center]]
+|[[Rocket Science]] {{DLCBadge|em}}
+|''Evolved Science Rocks. Triggers a finisher when the right conditions are met.''
+|20
+|
+*Ignores Speed
+|{{slink|Science Rocks|dlc=em}}
+|Max Level {{slink|Mini Scientist|dlc=em}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Prototype A.png|32px|center]]
+|[[Prototype A]] {{DLCBadge|og}}
+|''Evolved Long Gun. Calls forth 2 drones for support fire.''
+|10
+|
+*Ignores Duration
+|{{slink|Long Gun|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Prototype B.png|32px|center]]
+|[[Prototype B]] {{DLCBadge|og}}
+|''Evolved Short Gun. Calls forth 2 drones for support fire.''
+|60
+|
+*Ignores Duration
+|{{slink|Short Gun|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Bracer}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Prototype C.png|32px|center]]
+|[[Prototype C]] {{DLCBadge|og}}
+|''Evolved Spread Shot. Calls forth 2 drones for support fire.''
+|35
+|
+*Ignores Duration
+|{{slink|Spread Shot|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Empty Tome}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Pronto Beam.png|32px|center]]
+|[[Pronto Beam]] {{DLCBadge|og}}
+|''Evolved C-U-Laser. Lasers split into multiple beams when they hit.''
+|25
+|
+*Ignores Duration
+|{{slink|C-U-Laser|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Tirajisú}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Fire-L3GS.png|32px|center]]
+|[[Fire-L3GS]] {{DLCBadge|og}}
+|''Evolved Firearm. Fires again when destroying a light source or destructible item.''
+|28
+|
+|{{slink|Firearm|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Candelabrador}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Wave Beam.png|32px|center]]
+|[[Wave Beam]] {{DLCBadge|og}}
+|''Evolved Sonic Bloom. Charges up a more powerful auto-aimed blast when standing still.''
+|30
+|
+|{{slink|Sonic Bloom|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Armor}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Multistage Missiles.png|32px|center]]
+|[[Multistage Missiles]] {{DLCBadge|og}}
+|''Evolved Homing Miss. Projectiles split into smaller ones when they hit.''
+|40
+|
+*Ignores Duration
+|{{slink|Homing Miss|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Duplicator}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Atmo-Torpedo.png|32px|center]]
+|[[Atmo-Torpedo]] {{DLCBadge|og}}
+|''Evolved Diver Mines. Creates damaging zones that attract enemies.''
+|40
+|
+|{{slink|Diver Mines|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Attractorb}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-BFC2000-AD.png|32px|center]]
+|[[BFC2000-AD]] {{DLCBadge|og}}
+|''Evolved Blade Crossbow. Calls forth divine intervention with a Luck-based frequency.''
+|24
+|
+|{{slink|Blade Crossbow|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Clover}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Time Warp.png|32px|center]]
+|[[Time Warp]] {{DLCBadge|og}}
+|''Evolved Prism Lass. May freeze, slow down, or DeFang enemies.''
+|10
+|
+|{{slink|Prism Lass|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Wings}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Big Fuzzy Fist.png|32px|center]]
+|[[Big Fuzzy Fist]] {{DLCBadge|og}}
+|''Evolved Metal Claw. Pummels the most powerful enemies in sight.''
+|60
+|
+* Ignores Speed and Duration
+|{{slink|Metal Claw|dlc=og}}
+|{{slink|Weapon Power-Up|dlc=og}} + {{slink|Hollow Heart}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Vampire Killer.png|32px|center]]
+|[[Vampire Killer]] {{DLCBadge|oc}}
+|''Evolved Alchemy Whip. Every 3rd activation fires additional projectiles. Intense sunlight incinerates boss enemies.''
+|80
+|
+|{{slink|Alchemy Whip}} {{DLCBadge|oc}}
+|{{slink|Tirajisú}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Spirit Tornado Tip.png|32px|center]]
+|[[Spirit Tornado Tip]]{{DLCBadge|oc}}
+|''Evolved Wind Whip. Every 7th activation summons a spirit that violently collects XP gems for you.''
+|30
+|
+|{{slink|Wind Whip}} {{DLCBadge|oc}}
+|{{slink|Crown}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Cross Crasher Tip.png|32px|center]]
+|[[Cross Crasher Tip]]{{DLCBadge|oc}}
+|''Evolved Platinum Whip. Every 7th activation also fires special projectiles.''
+|50
+|
+|{{slink|Platinum Whip}} {{DLCBadge|oc}}
+|{{slink|Clover}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Hydrostormer Tip.png|32px|center]]
+|[[Hydrostormer Tip]]{{DLCBadge|oc}}
+|''Evolved Dragon Water Whip. Every 13th activation generates damaging waves based on Projectile Speed and Duration.''
+|40
+|
+|{{slink|Dragon Water Whip}} {{DLCBadge|oc}}
+|{{slink|Attractorb}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Crissaegrim Tip.png|32px|center]]
+|[[Crissaegrim Tip]]{{DLCBadge|oc}}
+|''Evolved Sonic Whip. Every 5th activation also triggers a blast of damaging waves.''
+|25
+|
+|{{slink|Sonic Whip}} {{DLCBadge|oc}}
+|{{slink|Skull O'Maniac}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Mormegil Tip.png|32px|center]]
+|[[Mormegil Tip]] {{DLCBadge|oc}}
+|''Evolved Jet Black Whip. Every 8th activation also triggers damaging zones.''
+|40
+|
+|{{slink|Jet Black Whip}} {{DLCBadge|oc}}
+|{{slink|Stone Mask}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Daybreaker Tip.png|32px|center]]
+|[[Daybreaker Tip]] {{DLCBadge|oc}}
+|''Evolved Vibhuti Whip. Critical hits maximise amount of projectiles.''
+|60
+|
+|{{slink|Vibhuti Whip}} {{DLCBadge|oc}}
+|{{slink|Candelabrador}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Aurablaster Tip.png|32px|center]]
+|[[Aurablaster Tip]] {{DLCBadge|oc}}
+|''Evolved Vanitas Whip. Every 7th activation generates an explosion.''
+|40
+|
+|{{slink|Vanitas Whip}} {{DLCBadge|oc}}
+|{{slink|Hollow Heart}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Yagyu Shuriken.png|32px|center]]
+|[[Yagyu Shuriken]] {{DLCBadge|oc}}
+|''Evolved Shuriken. Fires with no delay.''
+|20
+|
+|{{slink|Shuriken}} {{DLCBadge|oc}}
+|{{slink|Empty Tome}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Bwaka Knife.png|32px|center]]
+|[[Bwaka Knife]] {{DLCBadge|oc}}
+|''Evolved Curved Knife. Projectiles bounce forever until Duration expires.''
+|20
+|
+|{{slink|Curved Knife}} {{DLCBadge|oc}}
+|{{slink|Bracer}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Long Inus.png|32px|center]]
+|[[Long Inus]] {{DLCBadge|oc}}
+|''Evolved Javelin. Projectiles reappear after leaving the screen.''
+|30
+|
+|{{slink|Javelin}} {{DLCBadge|oc}}
+|{{slink|Spellbinder}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Stellar Blade.png|32px|center]]
+|[[Stellar Blade]] {{DLCBadge|oc}}
+|''Evolved Discus. Travels along walls. Deals critical damage if the user is invulnerable.''
+|30
+|
+|{{slink|Discus}} {{DLCBadge|oc}}
+|Max Level {{slink|Parm Aegis}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Wrecking Ball.png|32px|center]]
+|[[Wrecking Ball]]{{DLCBadge|oc}}
+|''Evolved Iron Ball. Fires a very heavy projectile.''
+|100
+|
+|{{slink|Iron Ball}} {{DLCBadge|oc}}
+|{{slink|Armor}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Jewel Gun.png|32px|center]]
+|[[Jewel Gun]] {{DLCBadge|oc}}
+|''Evolved Silver Revolver. Critical hits instantly kill enemies and turn them into Jewels.''
+|100
+|
+|{{slink|Silver Revolver}} {{DLCBadge|oc}}
+|{{slink|Karoma's Mana}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-The RPG.png|32px|center]]
+|[[The RPG]] {{DLCBadge|oc}}
+|''Evolved Hand Grenade. Explosions propagate.''
+|40
+|
+* Starting weapon of {{slink|Hammer|dlc=oc}}
+|{{slink|Hand Grenade}} {{DLCBadge|oc}}
+|Max Level {{slink|Candelabrador}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Meal Ticket.png|32px|center]]
+|[[Meal Ticket]]{{DLCBadge|oc}}
+|''Evolved Wine Glass. Soulful food deals Revival-based damage to unrefined palates.''
+|15
+|
+|{{slink|Wine Glass}} {{DLCBadge|oc}}
+|Max Level {{slink|Tirajisú}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Salamender.png|32px|center]]
+|[[Salamender]] {{DLCBadge|oc}}
+|''Evolved Raging Fire. Also summons a snake of fire.''
+|40
+|
+* Starting weapon of {{slink|Dario Bossi|dlc=oc}}
+|{{slink|Raging Fire}} {{DLCBadge|oc}}
+|Max Level{{slink|Spinach}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Cocytus.png|32px|center]]
+|[[Cocytus]]{{DLCBadge|oc}}
+|''Evolved Ice Fang. Also triggers a freezing wind.''
+|5
+|
+* Starting weapon of {{slink|Loretta Lecarde|dlc=oc}}
+|{{slink|Ice Fang}} {{DLCBadge|oc}}
+|Max Level {{slink|Spellbinder}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Pneuma Tempestas.png|32px|center]]
+|[[Pneuma Tempestas]] {{DLCBadge|oc}}
+|''Evolved Gale Force. Also triggers a spinning tornado.''
+|20
+|
+* Starting weapon of {{slink|Stella Lecarde|dlc=oc}}
+|{{slink|Gale Force}} {{DLCBadge|oc}}
+|Max Level {{slink|Bracer}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Gemma Torpor.png|32px|center]]
+|[[Gemma Torpor]]{{DLCBadge|oc}}
+|''Evolved Rock Riot. Also triggers a rain of crystals that can turn enemies into valuable jewels.''
+|50
+|
+* Starting weapon of {{Slink|Witch Actrise|dlc=oc}}
+|{{slink|Rock Riot}} {{DLCBadge|oc}}
+|Max Level{{slink|Stone Mask}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Tenebris Tonitrus.png|32px|center]]
+|[[Tenebris Tonitrus]]{{DLCBadge|oc}}
+|''Evolved Fulgur. Also triggers ball lightnings.''
+|20
+|
+* Starting weapon of {{slink|Galamoth|dlc=oc}}
+* {{slink|Malphas|dlc=oc}} starts with it as hidden weapon
+|{{slink|Fulgur}} {{DLCBadge|oc}}
+|Max Level{{slink|Duplicator}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Keremet Morbus.png|32px|center]]
+|[[Keremet Morbus]] {{DLCBadge|oc}}
+|''Evolved Keremet Bubbles. Also triggers a slimy swarm that chases enemies down.''
+|20
+|
+* Starting weapon of {{slink|Keremet|dlc=oc}}
+|{{slink|Keremet Bubbles}} {{DLCBadge|oc}}
+|Max Level {{slink|Armor}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Nightmare.png|32px|center]]
+|[[Nightmare]] {{DLCBadge|oc}}
+|''Evolved Hex. Also triggers a negative energy zone that doubles Curse when stepped into.''
+|25
+|
+* Starting weapon of {{slink|Succubus|dlc=oc}}
+|{{slink|Hex}} {{DLCBadge|oc}}
+|Max Level {{slink|Skull O'Maniac}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Sanctuary.png|32px|center]]
+|[[Sanctuary]] {{DLCBadge|oc}}
+|''Evolved Refectio. At fixed intervals, also fully heals characters and purifies all enemies in sight.''
+|10
+|
+|{{slink|Refectio}} {{DLCBadge|oc}}
+|Max Level  {{slink|Clover}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Stamazza.png|32px|center]]
+|[[Stamazza]]{{DLCBadge|oc}}
+|''Evolved Mace. Has a catastrophically high critical damage multiplier.''
+|80
+|
+|{{slink|Mace}} {{DLCBadge|oc}}
+|Max level {{slink|Hollow Heart}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Moon Rod.png|32px|center]]
+|[[Moon Rod]] {{DLCBadge|oc}}
+|''Evolved Star Flail. Projectiles are shot in the faced direction.''
+|20
+|
+|{{slink|Star Flail}} {{DLCBadge|oc}}
+|Max Level{{slink|Pummarola}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Thunderbolt Spear.png|32px|center]]
+|[[Thunderbolt Spear]] {{DLCBadge|oc}}
+|''Evolved Alucard Spear. Every 7th activation triggers a special attack based on Speed.''
+|50
+|
+|{{slink|Alucard Spear}} {{DLCBadge|oc}}
+|{{slink|Wings}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Gungnir-Souris.png|32px|center]]
+|[[Gungnir-Souris]] {{DLCBadge|oc}}
+|''Evolved Trident. Critical hits also fire a damaging beam.''
+|60
+|
+|{{slink|Trident}} {{DLCBadge|oc}}
+|Max Level{{slink|Duplicator}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Dark Iron Shield.png|32px|center]]
+|[[Dark Iron Shield]]{{DLCBadge|oc}}
+|''Evolved Iron Shield. Critical hits retaliate with spinning swords.''
+|20
+|
+|{{slink|Iron Shield}} {{DLCBadge|oc}}
+|{{slink|Parm Aegis}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Sacred Beasts Tower Shield.png|32px|center]]
+|[[Sacred Beasts Tower Shield]]{{DLCBadge|oc}}
+|''Evolved Guardian's Targe. Overhealing also triggers a period of invulnerability.''
+|20
+|
+|{{slink|Guardian's Targe}} {{DLCBadge|oc}}
+|{{slink|Pummarola}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Rune Sword.png|32px|center]]
+|[[Rune Sword]] {{DLCBadge|oc}}
+|''Evolved Tyrfing. Critical damage also affected by Area, Speed, and Duration.''
+|90
+|
+* Starting weapon of {{slink|Joachim Armster|dlc=oc}}
+|{{slink|Tyrfing}} {{DLCBadge|oc}}
+|{{slink|Spinach}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Alucard Swords.png|32px|center]]
+|[[Alucard Swords]] {{DLCBadge|oc}}
+|''Evolved Alucart Sworb. Apparitions of the sword's true bearer seek out enemies.''
+|50
+|
+|{{slink|Alucart Sworb}} {{DLCBadge|oc}}
+|None
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Vol Confodere.png|32px|center]]
+|[[Vol Confodere]]{{DLCBadge|oc}}
+|''Attack nearby enemies. Speed affects Damage.''
+|10
+|
+* Has a max Level of 6
+|{{slink|Confodere}} {{DLCBadge|oc}}
+|None
+|
+|-
+|[[File:Sprite-Melio Confodere.png|32px|center]]
+|[[Melio Confodere]]{{DLCBadge|oc}}
+|''Attack nearby enemies. Speed affects Cooldown and Damage.''
+|14
+|
+* Has a max Level of 6
+|{{slink|Vol Confodere}} {{DLCBadge|oc}}
+|None
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Anima of Dracula.png|32px|center]]
+|[[Nitesco]]{{DLCBadge|oc}}
+|''Evolved Globus. Fires a piercing energy beam in the faced direction.''
+|20
+|
+* Starting weapon of {{slink|Walter Bernhard|dlc=oc}}
+|{{slink|Globus}} {{DLCBadge|oc}}
+|Max Level {{slink|Empty Tome}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Acerbatus.png|32px|center]]
+|[[Acerbatus]]{{DLCBadge|oc}}
+|''Evolved Optical Shot. Damage is affected by the amount of defeated enemies.''
+|50
+|
+|{{slink|Optical Shot}} {{DLCBadge|oc}}
+|Max Level {{slink|Karoma's Mana}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Rapidus Fio.png|32px|center]]
+|[[Rapidus Fio]]{{DLCBadge|oc}}
+|''Evolved Sonic Dash. Also triggers a single shield charge.''
+|10
+|
+* Starting weapon of {{slink|Master Librarian|dlc=oc}}.
+|{{slink|Sonic Dash}} {{DLCBadge|oc}}
+|Max Level {{slink|Wings}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Vol Luminatio.png|32px|center]]
+|[[Vol Luminatio]]{{DLCBadge|oc}}
+|''Evolved Luminatio. Damage, Speed, Area, and Duration affected by Growth.''
+|12
+|
+* Has a max Level of 3
+|{{slink|Luminatio}} {{DLCBadge|oc}}
+|Max Level {{slink|Crown}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Vol Umbra.png|32px|center]]
+|[[Vol Umbra]]{{DLCBadge|oc}}
+|''Evolved Umbra. Damage, Speed, Area, and Duration affected by Magnet.''
+|12
+|
+* Starting weapon of {{slink|Graham Jones|dlc=oc}}.
+
+* Has a max Level of 3
+|{{slink|Umbra}} {{DLCBadge|oc}}
+|Max Level {{slink|Attractorb}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Claimh Solais.png|32px|center]]
+|[[Claimh Solais]]{{DLCBadge|oc}}
+|''Evolved Pocket Knife. Globally increases Might, Armor and Crit Damage for each enemy in sight.''
+|77
+|
+|{{slink|Pocket Knife}} {{DLCBadge|oc}}
+|Max Level {{slink|Torrona's Box}}
+|
+|-
+|[[File:Sprite-Dress Sword.png|32px|center]]
+|[[Dress Sword]] {{DLCBadge|ed}}
+|''Evolved Fleuret. Can glimmer the "Shocking Rush" tech.''
+|12
+|
+* Has a max Level of 6
+|{{slink|Fleuret|dlc=ed}}
+|Crystalline Carve tech★
+|
+|-
+|[[File:Sprite-Espada Ropera.png|32px|center]]
+|[[Espada Ropera]] {{DLCBadge|ed}}
+|''Evolved Dress Sword. Allows to glimmer the "Mega Thrust" tech.''
+|18
+|
+|{{slink|Dress Sword|dlc=ed}}
+|Shocking Rush tech★★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Lordstar.png|32px|center]]
+|[[Lordstar]] {{DLCBadge|ed}}
+|''Evolved Town Sword. Can glimmer the "Airwave" tech: damage x5.''
+|12.5
+|
+* Has a max Level of 6
+|{{slink|Town Sword|dlc=ed}}
+|Swallow Slice tech★
+|
+|-
+|[[File:Sprite-Dayblade.png|32px|center]]
+|[[Dayblade]] {{DLCBadge|ed}}
+|''Evolved Lordstar. Can glimmer the "Life Sprinkler" tech.''
+|20
+|
+|{{slink|Lordstar|dlc=ed}}
+|Airwave tech★★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Pursuant Blades.png|32px|center]]
+|[[Pursuant Blades]] {{DLCBadge|ed}}
+|''Evolved Splashers. Can glimmer the "Dual Torrent" tech.''
+|40
+|
+* Has a max Level of 8
+|{{slink|Splashers|dlc=ed}}
+|{{slink|Spellbinder}} + Dual Whirlwind tech★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Zweihander.png|32px|center]]
+|[[Zweihander]] {{DLCBadge|ed}}
+|''Evolved Flamberge. Can glimmer the "Absetzen" tech.''
+|30
+|
+* Has a max Level of 6
+|{{slink|Flamberge|dlc=ed}}
+|Bull Crush tech★
+|
+|-
+|[[File:Sprite-Galatyn.png|32px|center]]
+|[[Galatyn]] {{DLCBadge|ed}}
+|''Evolved Zweihander. Can glimmer the "Vandalize" tech.''
+|60
+|
+|{{slink|Zweihander|dlc=ed}}
+|Absetzen tech★★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Pressure Point.png|32px|center]]
+|[[Pressure Point]] {{DLCBadge|ed}}
+|''Evolved Punch. Can glimmer the "Shenlong Firefist" tech.''
+|6.5
+|
+* Has a max Level of 6
+|{{slink|Punch|dlc=ed}}
+|Raksha tech★
+|
+|-
+|[[File:Sprite-Gilded Hand.png|32px|center]]
+|[[Gilded Hand]] {{DLCBadge|ed}}
+|''Evolved Pressure Point. Can glimmer the "Guanyin" tech.''
+|16.5
+|
+|{{slink|Pressure Point|dlc=ed}}
+|Shenlong Firefist tech★★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Triangle Kick.png|32px|center]]
+|[[Triangle Kick]] {{DLCBadge|ed}}
+|''Evolved Kick. Glimmers "Triple Dragon": damage affected by overheal total.''
+|30
+|
+* Has a max Level of 8
+|{{slink|Kick|dlc=ed}}
+|{{slink|Pummarola}} + Thunder Kick tech★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Hecaton Machine Gun.png|32px|center]]
+|[[Hecaton Machine Gun]] {{DLCBadge|ed}}
+|''Evolved Saber Machine Gun. Can glimmer the "Bombarding Fire" tech.''
+|1
+|
+* Has a max Level of 6
+|{{slink|Saber Machine Gun|dlc=ed}}
+|Requires Shockwave tech★
+|
+|-
+|[[File:Sprite-Divergence.png|32px|center]]
+|[[Divergence]] {{DLCBadge|ed}}
+|''Evolved Hecaton Machine Gun. Can Glimmer the "Sunlight Shower" tech.''
+|2
+|
+|{{slink|Hecaton Machine Gun|dlc=ed}}
+|Bombarding Fire tech★★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Hydra Cannon.png|32px|center]]
+|[[Hydra Cannon]] {{DLCBadge|ed}}
+|''Evolved Super Missile. Can glimmer the "Artificial Hailstorm" tech.''
+|20
+|
+* Has a max Level of 6
+|{{slink|Super Missile|dlc=ed}}
+|Ballistic Missiles tech★
+|
+|-
+|[[File:Sprite-Hyperion Bazooka.png|32px|center]]
+|[[Hyperion Bazooka]] {{DLCBadge|ed}}
+|''Evolved Hydra Cannon. Can glimmer the "Cosmic Rave" tech.''
+|30
+|
+|{{slink|Hydra Cannon|dlc=ed}}
+|Artificial Hailstorm tech★★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Pendragon.png|32px|center]]
+|[[Pendragon]] {{DLCBadge|ed}}
+|''Evolved Eagle Gun. Can glimmer the "Bounding Shot" tech.''
+|10
+|
+* Has a max Level of 8
+|{{slink|Eagle Gun|dlc=ed}}
+|{{slink|Spinach}} + Falconfire tech★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Jetstream.png|32px|center]]
+|[[Jetstream]] {{DLCBadge|ed}}
+|''Evolved Khukuri. Critical hits may give temporary invulnerability. Can glimmer the "Kaleidoscope" tech.''
+|16.5
+|
+* Has a max Level of 8
+|{{slink|Khukuri|dlc=ed}}
+|{{slink|Parm Aegis}} + Moonfall Slash tech★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Gekkabijin.png|32px|center]]
+|[[Gekkabijin]] {{DLCBadge|ed}}
+|''Evolved Twin Dragon. Can glimmer the "Scattered Petals" tech.''
+|25
+|
+* Has a max Level of 8
+|{{slink|Twin Dragon|dlc=ed}}
+|{{slink|Karoma's Mana}} + Gravedigger tech★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Falconwind.png|32px|center]]
+|[[Falconwind]] {{DLCBadge|ed}}
+|''Evolved Bullova. Can glimmer the "Reverse Delta" tech.''
+|30
+|
+* Has a max Level of 8
+|{{slink|Bullova|dlc=ed}}
+|Max Level {{slink|Skull O'Maniac}} + Hell's Fury tech★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Blood Chalice.png|32px|center]]
+|[[Blood Chalice]] {{DLCBadge|ed}}
+|''Evolved Sanguine Star. Can glimmer the "Scarlet Harbinger" tech: damage affected by Greed, might steal hearts.''
+|16
+|
+* Starting weapon of {{slink|Malevolent Door Spirit|dlc=ed}}
+* Has a max Level of 8
+|{{slink|Sanguine Star|dlc=ed}}
+|{{slink|Stone Mask}} + Blood Rage tech★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Feather Spear.png|32px|center]]
+|[[Feather Spear]] {{DLCBadge|ed}}
+|''Evolved Glaive. Can glimmer the "Stardust" tech.''
+|12
+|
+* Has a max Level of 6
+|{{slink|Glaive|dlc=ed}}
+|Divine Lancer tech★
+|
+|-
+|[[File:Sprite-Lohengrin.png|32px|center]]
+|[[Lohengrin]] {{DLCBadge|ed}}
+|''Evolved Feather Spear. Can glimmer the "Triumvirate" tech: damage x3.''
+|24
+|
+|{{slink|Feather Spear|dlc=ed}}
+|Stardust tech★★
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Rings of Calamity.png|32px|center]]
+|[[Rings of Calamity]] {{DLCBadge|ed}}
+|''Evolved Spirit Rings. Also triggers the "Chaos Disaster" tech.''
+|20
+|
+|{{slink|Spirit Rings|dlc=ed}}
+|Requires Max: any 5 passives
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Emerald Wave.png|32px|center]]
+|[[Emerald Wave]] {{DLCBadge|ed}}
+|''Evolved Emerald Rapture. Teleports any enemy on its path and they always drop their best XP gems.''
+|{{NA|style=text-align:left;}}
+|
+|{{slink|Emerald Rapture|dlc=ed}}
+|{{slink|Crown}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-NaneInferno.png|32px|center]]
+|[[NaneInferno]] {{DLCBadge|ac}}
+|''Evolved Infernolatro. Adds a second zone. Zone effects multiply when combined.''
+|30
+|
+|{{slink|Infernolatro}} {{DLCBadge|ac}}
+|Max Level {{slink|Outer Saboteur}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Cavendish.png|32px|center]]
+|[[Cavendish]] {{DLCBadge|ac}}
+|''Evolved Gros Michel. Always crits. Always explodes. Other weapons crit more often.''
+|25
+|
+|{{slink|Gros Michel}} {{DLCBadge|ac}}
+|Max Level {{slink|Outer Saboteur}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Royal Flush.png|32px|center]]
+|[[Royal Flush]] {{DLCBadge|ac}}
+|''Evolved Fibonacci Spritz. Has a 55% chance to fire 1, 2, 3 or 5 other weapons.''
+|40
+|
+|{{slink|Fibonacci Spritz}} {{DLCBadge|ac}}
+|Max Level {{slink|Outer Saboteur}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Negative Space.png|32px|center]]
+|[[Negative Space]] {{DLCBadge|ac}}
+|''Evolved Celestial Booster. Reveals secret planets. Planets occasionally turn negative.''
+|20
+|
+|{{slink|Celestial Booster}} {{DLCBadge|ac}}
+|Max Level {{slink|Outer Saboteur}}
+|{{slink|Super Candybox II Turbo}}
+|}
+
+===Unions===
+Union weapons are a unique type of evolution. They merge two weapons into one and free up a weapon slot. They may or may not need a passive item to be united.
+{| class="sortable mw-collapsible wikitable sticky-header"
+|+
+! style="width:5%" |Icon
+! style="width:10%" |Weapon
+! style="width:35%" | Description
+! style="width:5%" |Base Damage
+! style="width:30%" | General Information
+! style="width:15%" |Requirements
+! Belongs To
+|-
+|[[File:Sprite-Vandalier.png|32px|center]]
+|[[Vandalier]]
+|''Union of Ebony Wings and Peachone.''
+| 28
+|
+*Starting weapon of {{slink|Smith IV}}
+*Acquisition will free a weapon slot
+*Has two areas that orbit in both directions
+*Has a max Level of 8
+*Scales with all stat bonuses and Move Speed
+|
+*Max Level {{slink|Peachone}} and {{slink|Ebony Wings}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Phieraggi.png|32px|center]]
+|[[Phieraggi]]
+|''Union of Phiera Der Tuphello and Eight The Sparrow. Scales with Revivals.''
+|15
+|
+*Ignores Duration
+*Acquisition will free a weapon slot
+*Scales with [[Revival]]
+|
+*Max Level {{slink|Phiera Der Tuphello}} and {{slink|Eight The Sparrow}}
+*Requires {{slink|Tirajisú}} for evolution
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Fuwalafuwaloo.png|32px|center]]
+|[[Fuwalafuwaloo]]
+|''Union of Vento Sacro and Bloody Tear. Critical hits might generate explosions''
+|20
+|
+* Starting weapon of {{slink|Rose De Infernas}}
+* Scales with all stat bonuses, MoveSpeed, and Luck
+|
+*Max Level {{slink|Vento Sacro}} and {{slink|Bloody Tear}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-LunarFlight.png|32px|center]]
+|[[LunarFlight]] {{DLCBadge|lm}}
+|''Union of LunarMight, LunarSight, and LunarBight. Become one with the lunar glyphs.''
+|40
+|
+|
+*Max Level {{slink|LunarMight|dlc=lm}}, {{slink|LunarSight|dlc=lm}}, and {{slink|LunarBight|dlc=lm}}
+|
+|-
+|[[File:Sprite-Road to Heaven.png|32px|center]]
+|[[Road to Heaven]] {{DLCBadge|bm}}
+|''Union of 108 Bocce and 108 Responsive Prayers. Activate 108 times to glimpse enlightenment.''
+|10
+|
+|
+*Max Level {{slink|108 Bocce|dlc=lm}} and {{slink|108 Responsive Prayers|dlc=bm}}
+|
+|-
+|[[File:Sprite-FireStall.png|32px|center]]
+|[[FireStall]] {{DLCBadge|bm}}
+|''Union of FireFall, FireBall, and Firewall. Grows stronger after every singularity.''
+|10
+|
+* Starting weapon of {{slink|Megalo Sargon|dlc=bm}}
+|
+*Max Level {{slink|FireFall|dlc=bm}}, {{slink|FireBall|dlc=bm}}, and {{slink|FireWall|dlc=bm}}
+|
+|-
+|[[File:Sprite-Shimmering Sands.png|32px|center]]
+|[[Shimmering Sands]] {{DLCBadge|bm}}
+|''Union of Kyra-Stones and Descent Into Misery. Quicksand drags enemies down to hell.''
+|80
+|
+|
+*Max Level {{slink|Kyra-Stones}} and {{slink|Descent Into Misery|dlc=bm}}
+|
+|-
+|[[File:Sprite-SpellStrom.png|32px|center]]
+|[[SpellStrom]] {{DLCBadge|tf}}
+|''Union of SpellString, SpellStream, and SpellStrike. Grows stronger after every singularity.''
+|15
+|
+*Scales with all stat bonuses
+|
+*Max Level {{slink|SpellString|dlc=tf}}, {{slink|SpellStream|dlc=tf}}, and {{slink|SpellStrike|dlc=tf}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Trinum Custodem.png|32px|center]]
+|[[Trinum Custodem]] {{DLCBadge|oc}}
+|''Union of Dextro Custos, Sinestro Custos, and Centralis Custos.''
+|60
+|
+*Starting weapon of {{slink|Blue Crescent Moon Cornell|small|1|dlc=oc}}
+*Ignores Speed and Duration
+|
+*Max Level  {{slink|Dextro Custos|dlc=oc}}, {{slink|Sinestro Custos|dlc=oc}}, and {{slink|Centralis Custos|dlc=oc}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Power of Sire.png|32px|center]]
+|[[Power of Sire]] {{DLCBadge|oc}}
+|''Union of Dominus Anger, Dominus Hatred and Dominus Agony. Deals critical damage to anything in sight. Drains health.''
+|60
+|
+|
+*Max Level {{slink|Dominus Anger|dlc=oc}}, {{slink|Dominus Hatred|dlc=oc}}, and {{slink|Dominus Agony|dlc=oc}}
+|{{slink|Super Candybox II Turbo}}
+|-
+|[[File:Sprite-Million Cut.png|32px|center]]
+|[[Million Cut]]{{DLCBadge|oc}}
+|''Union of Valmanway and Thousand Edge. Slashes endlessly. Grows bigger with continuous movement.''
+|33
+|
+|
+*Max Level {{slink|Valmanway|dlc=oc}} and {{slink|Thousand Edge}}
+|
+|-
+|[[File:Sprite-Ninth Circle.png|32px|center]]
+|[[Ninth Circle]]{{DLCBadge|oc}}
+|''Union of Icebrand and Unholy Vespers. Hell truly has frozen over.''
+|45
+|
+|
+*Max Level {{slink|Icebrand|dlc=oc}} and {{slink|Unholy Vespers}}
+|
+|-
+|[[File:Sprite-Dies Irae.png|32px|center]]
+|[[Dies Irae]]{{DLCBadge|oc}}
+|''Union of Arrow of Goth and Mannajja. Alamaric Snipers rain down arrows, even more so on critical hit.''
+|20
+|
+|
+*Max Level {{slink|Arrow of Goth|dlc=oc}} and {{slink|Mannajja}}
+|
+|-
+|[[File:Sprite-Kardía Phlegeton.png|32px|center]]
+|[[Kardía Phlegeton]]{{DLCBadge|oc}}
+|''Union of Aura Blast and Hellfire. Calls forth a massive volcanic eruption.''
+|40
+|
+|
+*Max Level {{slink|Aura Blast|dlc=oc}} and {{slink|Hellfire}}
+|
+|-
+|[[File:Sprite-Lapiste Tepisto.png|32px|center]]
+|[[Lapiste Tepisto]]{{DLCBadge|oc}}
+|''Union of Kaiser Knuckle and Tri-Bracelet. Launches a barrage of stony fists.''
+|60
+|
+|
+*Max Level {{slink|Kaiser Knuckle|dlc=oc}} and {{slink|Tri-Bracelet}}
+|
+|-
+|[[File:Sprite-Darkness Illusion.png|32px|center]]
+|[[Darkness Illusion]]{{DLCBadge|oc}}
+|''Union of Svarog Statue and Valkyrie Turner. Crimson clones dance with you in the flames.''
+|35
+|
+|
+*Max Level {{slink|Svarog Statue|dlc=oc}} and {{slink|Valkyrie Turner}}
+|
+|-
+|[[File:Sprite-Carnage Heart.png|32px|center]]
+|[[Carnage Heart]]{{DLCBadge|oc}}
+|''Union of Troll Bomb and NO FUTURE. This one does in fact bounce.''
+|30
+|
+|
+*Max Level {{slink|Troll Bomb|dlc=oc}} and {{slink|NO FUTURE}}
+|
+|-
+|[[File:Sprite-Hydro Pump Climax.png|32px|center]]
+|[[Hydro Pump Climax]]{{DLCBadge|oc}}
+|''Union of Hydro Storm and La Borra. It never rains but it pours.''
+|20
+|
+|
+*Max Level {{slink|Hydro Storm|dlc=oc}} and {{slink|La Borra}}
+|
+|-
+|[[File:Sprite-Arch Angle.png|32px|center]]
+|[[Arch Angle]]{{DLCBadge|oc}}
+|''Union of Grand Cross and Heaven Sword. Central beam pulses when crosses pass through it.''
+|77
+|
+|
+*Max Level {{slink|Grand Cross|dlc=oc}} and {{slink|Heaven Sword}}
+|
+|-
+|[[File:Sprite-Spirit of Light.png|32px|center]]
+|[[Spirit of Light]]{{DLCBadge|oc}}
+|''Union of Summon Spirit and Holy Wand. Fires homing spirits from a portal of light.''
+|60
+|
+|
+*Max Level {{slink|Summon Spirit|dlc=oc}} and {{slink|Holy Wand}}
+|
+|-
+|[[File:Sprite-Power of Lire.png|32px|center]]
+|[[Power of Lire]]{{DLCBadge|oc}}
+|''Union of Soul Steal and Vicious Hunger. Devours enemies with insatiable greed.''
+|10
+|
+|
+*Max Level {{slink|Soul Steal|dlc=oc}} and {{slink|Vicious Hunger}}
+|
+|-
+|[[File:Sprite-Legacy of Death- Soul River.png|32px|center]]
+|[[Legacy of Death: Soul River]]{{DLCBadge|oc}}
+|''Union of Dark Rift and Death Spiral. Death becomes you.''
+|80
+|
+|
+*Max Level {{slink|Dark Rift|dlc=oc}} and {{slink|Death Spiral}}
+|
+|-
+|[[File:Sprite-Vjaya Sisters.png|32px|center]]
+|[[Vjaya Sisters]]{{DLCBadge|oc}}
+|''Union of Sword Brothers and Thunder Loop. Lightning triggers sword explosions with brief Invulnerability.''
+|100
+|
+|
+*Max Level {{slink|Sword Brothers|dlc=oc}} and {{slink|Thunder Loop}}
+|
+|-
+|[[File:Sprite-Venus Crescent.png|32px|center]]
+|[[Venus Crescent]]{{DLCBadge|oc}}
+|''Union of Summon Spirit Tornado and Gorgeous Moon. Love, Beauty and Light.''
+| {{NA|style=text-align:left;}}
+|
+|
+*Max Level {{slink|Summon Spirit Tornado|dlc=oc}} and {{slink|Gorgeous Moon}}
+|
+|-
+|[[File:Sprite-Dark Frogamorphosis.png|32px|center]]
+|[[Dark Frogamorphosis]]{{DLCBadge|oc}}
+|''Union of Anura and Soul Eater. May actually eat enemies.''
+|30
+|
+|
+*Max Level {{slink|Anura|dlc=oc}} and {{slink|Soul Eater}}
+|
+|-
+|[[File:Sprite-Clock Tower.png|32px|center]]
+|[[Clock Tower]]{{DLCBadge|oc}}
+|''Union of Endo Gears, Peri Pendulum, Myo Lift, and Epi Heads.''
+|10
+|
+|
+*Fully level {{slink|Endo Gears|dlc=oc}}, {{slink|Peri Pendulum|dlc=oc}}, {{slink|Myo Lift|dlc=oc}} and {{slink|Epi Head|dlc=oc}}
+|
+|}
+
+===Gifts===
+[[Gifts]] are extra weapons or [[passive item]]s which can only be obtained via [[Treasure Chest]] when player meets certain conditions. Most gifts do not replace the base weapon or [[passive item]].
+{| class="sortable mw-collapsible wikitable sticky-header"
+|+
+! style="width:5%" |Icon
+! style="width:10%" |Weapon
+! style="width:35%" |Description
+! style="width:5%" |Base Damage
+! style="width:20%" |General Information
+! style="width:15%" |Requirements
+|-
+|[[File:Sprite-Super Candybox II Turbo.png|32px|center]]
+|[[Super Candybox II Turbo]]
+|''Gift of [[Candybox]]. Allows to choose among a selection of advanced weapons.''
+| {{NA|style=text-align:left;}}
+|
+*Has a rarity of 0.1
+*Rarity affected by Luck
+* Cannot choose certain weapons like [[Infinite Corridor]], [[Crimson Shroud]] and [[Ashes of Muspell]]
+|
+*Requires having at least 1 {{slink|Candybox}}
+|-
+|[[File:Sprite-Sole Solution.png|32px|center]]
+|[[Sole Solution]]
+|''Gift of [[Victory Sword]]. The more enemies are defeated, the stronger it grows.''
+|10
+|
+*Ignores everything but Might
+|
+*Requires both {{slink|Victory Sword}} and {{slink|Torrona's Box}} at max Level to obtain this gift
+|-
+|[[File:Sprite-Alucard Shield.png|32px|center]]
+|[[Alucard Shield]]{{DLCBadge|oc}}
+|''Gift of [[Alucard Swords|Alucard Sword]]. Absorbs and triggers all other equipped evolutions. Hovering shield damages enemies.''
+|255
+|
+* Functions as a weapon and take a weapon slot
+|
+* Requires any 6 evolutions and 6 passive items at max Level
+|-
+|[[File:Sprite-Universitas.png|32px|center]]
+|[[Universitas]]{{DLCBadge|oc}}
+|''Gift of Vol Luminatio and Vol Umbra. Meteors rain down on enemies at fixed intervals.''
+|50
+|
+|
+* Requires {{slink|Vol Luminatio|dlc=oc}} and {{slink|Vol Umbra|dlc=oc}} at max Level
+|}
+
+===Counterpart Weapons===
+Counterpart weapons cannot appear when leveling up. They are used as the counterpart of an existing weapon when selecting the [[Gemini (I)]] [[Arcana]].
+{| class="sortable mw-collapsible wikitable sticky-header"
+|+
+! style="width:5%" |Icon
+! style="width:10%" |Weapon
+! style="width:35%" |Description
+! style="width:5%" |Base Damage
+! style="width:5%" |Max Level
+! style="width:20%" |General Information
+|-
+|[[File:Sprite-Cygnus.png|32px|center]]
+|[[Gemini (I)|Cygnus]]
+|''Bombards in a circling zone.''
+| 10
+| 8
+|
+* Scales with all stat bonuses
+*Area orbits clockwise and slightly further around the player
+|-
+|[[File:Sprite-Zhar Ptytsia.png|32px|center]]
+|[[Gemini (I)|Zhar Ptytsia]]
+|''Bombards in a circling zone.''
+|10
+| 8
+|
+*Scales with all stat bonuses
+*Area orbits counterclockwise around the player
+|-
+|[[File:Sprite-Red Muscle.png|32px|center]]
+|[[Gemini (I)|Red Muscle]]
+|''Fires quickly in four fixed directions.''
+| 5
+| 8
+|
+* Ignores Duration
+* Shooting angles align slightly closer to vertical
+|-
+|[[File:Sprite-Twice Upon a Time.png|32px|center]]
+|[[Gemini (I)|Twice Upon a Time]]
+|''Fires quickly in four fixed directions.''
+|5
+|8
+|
+*Ignores Duration
+*Shooting angles align slightly closer to vertical
+|-
+|[[File:Sprite-Flock Destroyer.png|32px|center]]
+|[[Gemini (I)|Flock Destroyer]]
+|''Summons capricious projectiles. Might interact with pickups.''
+|10
+|8
+|
+*Scales with all stat bonuses and Luck
+*Best with: Luck, Floor Chicken
+*Cats have unique interaction with [[Pickup]]s
+|-
+|[[File:Sprite-Horse Cartridge.png|32px|center]]
+|[[Gemini (I)|Horse Cartridge]]
+|''Aims at an enemy opposite of the faced direction. Stockpiles projectiles when enemies are out of range.''
+|5
+|8
+|
+|-
+|[[File:Sprite-Levelin'Eh.png|32px|center]]
+|[[Gemini (I)|Levelin'Eh]]
+|''Duration affects Amount. Can deal critical damage.''
+|20
+|8
+|
+* Attacks in the same location as Santa Javelin, reflected across the vertical axis
+
+* Ignores Speed
+|-
+|[[File:Sprite-Silver Sliver.png|32px|center]]
+|[[Gemini (I)|Silver Sliver]] {{DLCBadge|tf}}
+|''Counterpart to Shadow Servant and Ophion from Arcana I - Gemini''
+|10
+| 8
+|
+*Scales with all stat bonuses and Luck
+|-
+|[[File:Sprite-Party Pooper.png|32px|center]]
+|[[Gemini (I)|Party Pooper]] {{DLCBadge|tf}}
+|''Counterpart to Party Popper from Arcana I - Gemini''
+|5
+|8
+|
+*Attacks behind the player
+*Scales with all stat bonuses
+|-
+|[[File:Sprite-Silver Tongue.png|32px|center]]
+|[[Gemini (I)|Silver Tongue]] {{DLCBadge|em}}
+|''Strikes enemies behind you. Damage multiplied by Recovery.''
+|10
+|8
+|
+* Attacks behind the player
+
+* Ignores Duration
+|-
+|[[File:Sprite-Prism Damsel.png|32px|center]]
+|[[Gemini (I)|Prism Damsel]] {{DLCBadge|og}}
+|''Has a small chance to freeze enemies.''
+|8
+|8
+|
+* Fires at opposite angles to Prism Lass
+
+* Best with Area
+|-
+|[[File:Sprite-Globus.png|32px|center]]
+|[[Gemini (I)|Speculo Globus]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|5
+|8
+|
+* Fires behind the player
+|-
+|[[File:Sprite-Raging Fire.png|32px|center]]
+|[[Gemini (I)|Speculo Raging Fire]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|10
+|8
+|
+* Attacks are the vertical reflection of Raging Fire
+|-
+|[[File:Sprite-Ice Fang.png|32px|center]]
+|[[Gemini (I)|Speculo Ice Fang]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|10
+|8
+|
+* Attacks behind the player
+|-
+|[[File:Sprite-Rock Riot.png|32px|center]]
+|[[Gemini (I)|Speculo Rock Riot]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|10
+|8
+|
+* Attacks are the vertical reflection of Rock Riot
+|-
+|[[File:Sprite-Gale Force.png|32px|center]]
+|[[Gemini (I)|Speculo Gale Force]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|3
+|8
+|
+* Attacks are the 180º rotation of Gale Force
+|-
+|[[File:Sprite-Fulgur.png|32px|center]]
+|[[Gemini (I)|Speculo Fulgur]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|10
+|8
+|
+* Attacks behind the player
+|-
+|[[File:Sprite-Keremet Bubbles.png|32px|center]]
+|[[Gemini (I)|Speculo Keremet Bubbles]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|10
+|8
+|
+* Attacks are the vertical reflection of Keremet Bubbles
+|-
+|[[File:Sprite-Hex.png|32px|center]]
+|[[Gemini (I)|Speculo Hex]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|10
+|8
+|
+* Attacks are the vertical reflection of Hex
+|-
+|[[File:Sprite-Refectio.png|32px|center]]
+|[[Gemini (I)|Speculo Refectio]] {{DLCBadge|oc}}
+|''Obtained only through Arcana I - Gemini''
+|5
+|8
+|
+* Attacks are the 180º rotation of Refectio
+|-
+|[[File:Sprite-Anura.png|32px|center]]
+|[[Gemini (I)|Speculo Anura]] {{DLCBadge|oc}}
+|''Summons frogs that damage enemies as they jump.''
+|10
+|8
+|
+* Attacks are below the player
+|}
+
+===Special Weapons===
+Special weapons cannot appear when leveling up. They are used as the structure of an attack that is temporary or an effect. When they are used as an effect, they behave slightly differently compared to when they are modified to be actual weapons.
+{| class="sortable mw-collapsible wikitable sticky-header" style="width:100%"
+|+
+! style="width:5%" |Icon
+! style="width:10%" |Weapon
+! style="width:5%" | Base Damage
+! style="width:80%" |General Information
+|-
+|[[File:Sprite-Nduja Fritta Tanto.png|32px|center]]
+|[[Nduja Fritta Tanto]]
+|30
+|
+*Pickup weapon
+*Scales with all stat bonuses
+*Duration affects both the [[Nduja Fritta Tanto]] and each individual flame
+*Area increases the growth rate of each flame
+*Affected by [[Gemini (I)]] [[Arcana]], which cause an extra fire breath backwards.
+|-
+|[[File:Sprite-Sorbetto.png|32px|center]]
+|[[Sorbetto]]
+|10
+|
+*Pickup weapon
+*Scales with all stat bonuses and Luck (?)
+*Duration affects both the [[Sorbetto]] and each individual flame
+*Area increases the growth rate of each flame
+*Affected by [[Gemini (I)]] [[Arcana]], which cause an extra fire breath backwards.
+|-
+|[[File:Sprite-Dairy Cart.png|32px|center]]
+|[[Dairy Cart]]
+|100
+|
+*Environment weapon in [[Dairy Plant]]
+*Ignores Duration
+*Ignores Speed, Duration, Cooldown, and Amount as an effect
+*Does not bounce off the screen like Carréllo
+*Triggers when dealt enough damage.
+*Can kill [[Stalker]], making it drops a [[Treasure Chest]] as an effect
+|-
+|[[File:Sprite-Dairy Cart.png|32px|center]]
+|[[Take Us Away]]
+|200
+|
+*Environment weapon in [[Laborratory]]
+*Scales with all stat bonuses.
+*Gains bonus flat damage based on Area, Speed, and Duration.
+|-
+|[[File:Sprite-Sarabande of Healing-weapon.png|32px|center]]
+|[[Sarabande of Healing (VI)|Sarabande of Healing]]
+|{{NA|style=text-align:left;}}
+|
+*[[Arcanas|Arcana]] weapon
+*Ignores Might, Duration, and Speed
+*Ignores everything but Area as an effect
+*Deals damage equal to the amount healed as Arcana effect
+|-
+|[[File:Sprite-Stained Glass.png|32px|center]]
+|[[Stained Glass]]
+|130
+|
+*Environment weapon in [[Cappella Magna]]
+*Ignores Duration and Speed
+*Ignores Speed, Duration, Cooldown, and Amount as an effect
+*Triggers when dealt enough damage
+*Effect used by Game Killer (0),
+|-
+|[[File:Sprite-Experience Gem.png|32px|center]]
+|[[Game Killer (0)|Game Killer]]
+|10
+|
+*Arcana weapon
+*Ignores Duration
+*Ignores Duration, Cooldown, and Amount as an effect
+*Shoot out a placeholder piano that aims straight at the closest enemy similar to Magic Wand
+*Deals damage equal to the experience gem value, multiplied by [[Growth]]
+|-
+|[[File:Sprite-Heart of Fire-weapon.png|32px|center]]
+|[[Heart of Fire (XIX)|Heart of Fire]]
+|10
+|
+*Arcana weapon
+*Ignores Duration and Speed
+*Ignores Speed, Duration, Cooldown, and Amount as an effect
+*Used by Gatti Amari when a cat consumes an [[Nduja Fritta Tanto]]
+*Retaliatory explosion scales with Armor as Arcana effect
+* Deals damage equal to its base damage or half the highest weapons Base Damage as Arcana effect, triggered by hitting [[Enemy|enemies]], taking damage, and destroying [[Light source]]s.
+|-
+|[[File:Sprite-Out of Bounds-weapon.png|32px|center]]
+|[[Out of Bounds (XII)|Out of Bounds]]
+|10
+|
+*Arcana weapon
+*Ignores Duration and Speed
+*Ignores Duration, Speed, Cooldown, and Amount as an effect
+*Triggered by freezing enemies as Arcana effect,
+|-
+|[[File:Sprite-Divine Bloodline-weapon.png|32px|center]]
+|[[Divine Bloodline (IX)|Divine Bloodline]]
+|{{NA|style=text-align:left;}}
+|
+*Arcana weapon
+*Ignores Might, Area, Duration, and Speed
+*Ignores everything but Armor and deals contact damage as Arcana effect
+|-
+|[[File:Sprite-Blood Astronomia-weapon.png|32px|center]]
+|[[Blood Astronomia (XXI)|Blood Astronomia]]
+|5
+|
+*Arcana weapon
+*Ignores Area, Duration, and Speed
+*Scales with Magnet
+*Ignores Area, Duration, and Speed as Arcana effect
+|-
+|[[File:Sprite-Blood Astronomia-weapon.png|32px|center]]
+|[[Wandering the Jet Black (XXI)|Wandering the Jet Black]]
+|10
+|
+*Arcana weapon
+*Scales with Magnet and Recovery
+|-
+|[[File:Sprite-Insatiable.png|32px|center]]
+|[[Insatiable]]
+|10
+|
+*Exclusive to {{slink|Je-Ne-Viv}} and {{Slink|Victorian Horror (XVIII)}}
+*Ignores Duration, and Speed (and Area when not given by the Darkana)
+*Scales with Magnet and [[Greed]]
+|-
+|[[File:Sprite-Acquazzone.png|32px|center]]
+|[[Acquazzone]] {{DLCBadge|oc}}
+|10
+|
+* Exclusive to {{slink|Ferryman}} and {{slink|Atlantis Shrine Wizard|link=Atlantis Shrine Wizard|txt=Atlantis Shrine Wizard|dlc=oc}}
+* Ignores Area, Duration, Amount, and Speed
+|-
+|[[File:Sprite-Shaft Orb.png|center|width=32x32]]
+|[[Shaft Orb]] {{DLCBadge|oc}}
+|
+|
+|-
+|[[File:Sprite-Burning Alcarde.png|center|width=32x32]]
+|[[Burning Alcarde]] {{DLCBadge|oc}}
+|
+|
+|-
+|[[File:Sprite-Death Hand.png|center|width=32x32]]
+|[[Death Hand]] {{DLCBadge|oc}}
+|
+|
+|-
+|[[File:Sprite-Hand of Vlad.png|center|width=32x32]]
+|[[Hand of Vlad]] {{DLCBadge|oc}}
+|
+|
+|-
+|[[File:Sprite-Anima of Dracula.png|center|width=32x32]]
+|[[Ruler Sword Body]] {{DLCBadge|oc}}
+|
+|
+|-
+|[[File:Sprite-Cavendish.png|center|width=32x32]]
+|[[Bananastrophe]] {{DLCBadge|ac}}
+|
+|
+|-
+|[[File:Sprite-Sossoldi.png|center|width=32x32]]
+|[[Sossoldi]] {{DLCBadge|ac}}
+|
+|
+|}
+
+==Update history==
+{{UH|
+* {{UL|update=v1.6.0 patch notes|date=17 August 2023}}
+** Fixed hidden weapons not being checked when activating some arcanas.
+** Weapon Selection: Header size adjustment.
+
+* {{UL|update=1.4.200 - Bugfixes & tweaks|date=1 June 2023}}
+** Fix for level up evo indicators not showing on passives for DLC weapons
+** Fix for issue where pick-up weapons could not be leveled up
+
+* {{UL|update=Patch 0.9.0|date=21 July 2022}}
+** Added a cap to Duration for Limit Broken weapons
+** Fixed some projectiles standing still when there are no enemies
+
+* {{UL|update=Patch 0.5.0|date=12 April 2022}}
+** Removed special BGM from weapons (it stays on special characters only)
+
+* {{UL|update=Patch 0.3.2|date=25 March 2022}}
+** Added info for discovered evolutions on Level Up panels
+
+* {{UL|update=Patch 0.3.1|date=12 March 2022}}
+** changes to cooldown don't reset weapon firing timers anymore
+
+* {{UL|update=Patch 0.2.12 - small update|date=13 February 2022}}
+** Minor tweaks to weapons rarity
+
+* {{UL|update=Patch 0.2.8 - Cloud Saves, Volume Sliders, Stats Display|date=16 January 2022}}
+** after unlocking a handful of weapons, current stats and weapon levels will be displayed when leveling up and on the pause screen
+
+* {{UL|update=Patch 0.2.6b: fullscreen, skip animations, DPS stats|date=7 January 2022}}
+** tentative fix to slow downs with certain weapon combos
+** adjusted tips for a few weapons if there's any stat they ignore
+
+* {{UL|update=There exist tales that don't exist.|date=27 October 2021}}
+** Added to game.
+}}
+
+==Trivia==
+*Before Ode to Castlevania DLC, [[Bi-Bracelet]] and [[Tri-Bracelet]] were the only evolutions that have a rarity of more than 1.
+**[[Fuwalafuwaloo]] used to have a rarity of 50, same as [[Vento Sacro]]; it changed to 1 in a later patch.
+
+==External links==
+*[https://mozzarellathicc.github.io/vs-build-planner Build Planner]
+
+{{WeaponNav}}
+[[Category:Weapons| ]]

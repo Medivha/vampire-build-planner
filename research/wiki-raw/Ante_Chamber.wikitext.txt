@@ -1,0 +1,55 @@
+﻿{{italic title}}
+{{Otheruses|the DLC}}
+{{Infobox Expansion
+|name = Ante Chamber
+|image = VS Ante.png
+|release = 28 October 2025 
+|update = Vampire Survivors: Ante Chamber out now, for free!
+|platform = [https://store.steampowered.com/app/3929770/Vampire_Survivors_Ante_Chamber/ Steam], [https://www.xbox.com/en-GB/games/store/vampire-survivors-ante-chamber/9N0JTRDBXTBH/0010 Xbox], [https://store.playstation.com/en-gb/product/EB0324-PPSA21703_00-0489930440913520 PlayStation], Nintendo Switch, [https://store.epicgames.com/en-US/p/vampire-survivors-vampire-survivors-ante-chamber-c7b7e2 Epic Game Store], iOS and Android 
+|price = Free 
+|theme = ''[[w:Balatro|Balatro]]''
+}}
+{{Quote|They've demolished demons, battled bats, been to outer space, and failed to find any vampires, but now the Survivors face their greatest challenge yet: a bunch of Jokers. Will you fold under the pressure, or go all-in to be a Balatro-boosted bullet hell?|Official description}}
+'''''Ante Chamber''''' is the seventh expansion, and second free expansion, for {{VS}}, released on 28 October 2025. It is themed around ''[[w:Balatro|Balatro]]'', a 2024 poker-based roguelike game developed by [https://balatrowiki.org/w/LocalThunk LocalThunk].
+
+==Features==
+Join Jimbo and a cast of wild cards with combo potential that'll probably break the scoreboard. Get in on the action for a Full House of silly synergies, clownish combos, and bewildering Boss Blinds.
+
+The house is full. The deck is rigged. And Luck is just another statistic. But fortune favours the bold, and if you can survive this clown car of poker puns, you can be the bullet hell even when the chips are down. 
+
+'''4 New [[Characters#Ante Chamber|Characters]]''' ''(send in the clowns)''
+
+* {{slink|Jimbo}}: Your favourite forklift-certified clown finally has full-body representation in Vampire Survivors. Level-up bonuses from Survarot cards are boosted by x4.
+* {{slink|Canio}}: The tragic clown in oversized finery. Has a special technique to trigger additional Survarot drafts, but won't stop frowning about it. 
+* {{slink|Chicot}}: Wears the cap and bells, but makes bosses look like the real clowns by cutting their health in half and switching off their hazards.
+* {{slink|Perkeo}}: Short in stature but never short on Passives, this fool has a practically unlimited pool to power him up.  
+
+'''4 New [[Weapons]] & [[Evolution|Evolutions]]'''
+
+* {{slink|Infernolatro}}: Summon a burning score counter to burn your foolish foes to ashes.  Each enemy you roast fans the flames, expanding the inferno until the whole table's alight. 
+* {{slink|Gros Michel}}: Release a barrage of banana projectiles, each with a 1-in-6 chance to explode for deliciously critical damage.
+* {{slink|Fibonacci Spritz}}: Fires mathematically beautiful spiralling streams of fizzy destruction that can trigger your other weapons.
+* {{slink|Celestial Booster}}: Planets and a rocket orbit you constantly, dealing extra damage based on your current riches.
+
+'''The Ante Chamber'''
+
+Enter the [[Ante Chamber (stage)|Ante Chamber]], an extradimensional analogue of Balatro's user interface. Battle buffoonish foes on a facsimile of Jimbo's home turf accompanied by a new ally, the {{Slink|Outer Saboteur}}, a silly little sidekick that steals your coins to throw them at enemies.
+
+'''1 New Hypnotically Looping [[Music#Ante Chamber|Track]]'''
+*"[[Ante Chamber - Balatro Main Theme]]"
+
+==Trailer==
+{{#ev:youtube|gB0begpTOdQ|500}}
+
+==Trivia==
+*This is the first DLC wherein the collaborating IP also features ''Vampire Survivors'' in some form.
+**Before the release of this DLC, three [https://balatrowiki.org/w/Friends_of_Jimbo#Vampire_Survivors custom face cards] featuring three characters from ''Vampire Survivors'' were introduced. The face cards depict {{slink|Poe Ratcho}}, {{slink|Queen Sigma}}, and [[Bisconte Draculó]].
+*It is the second DLC to be released for free, with the preceding DLC, ''[[Emerald Diorama]]'', being the first.
+*In the cover art of the DLC, [[w:Ben Starr (actor)|Ben Starr]]'s portrayal of {{slink|Jimbo}} is holding the [https://balatrowiki.org/w/Vampire Vampire joker] from ''[https://balatrowiki.org/w/Balatro Balatro]'', which references [[Bisconte Draculó]]. He is also holding 17 cards from the [https://balatrowiki.org/w/Red_Deck Red Deck].
+*This is the first DLC to add only one new music track, instead of the typical multi-track album. This is in reference to ''Balatro'' itself only having one music track which loops.
+*The code name for Ante Chamber was "Lemon", from the Italian word "Limonare", which means "To make out".{{CiteNews|url=https://steamcommunity.com/games/1794680/announcements/detail/616557815194976923|title=2025 wrap up|newsdate=14 January 2026}}
+
+==References==
+{{Reflist}}
+
+{{ExpansionNav}}

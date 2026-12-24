@@ -1,0 +1,12 @@
+{
+  "_comment": "Manual corrections on top of the parsed wiki recipes, keyed by result id. Each entry replaces the listed fields.",
+  "miracleofmultiplication": {
+    "weapons": ["penshinfatcha"],
+    "passives": [],
+    "maxLevelPassives": [],
+    "conditions": [
+      "After 6+ evolutions of Penshin Fatcha's tuna forms (Tonno Subito → Tonnado → Tonn'omoto → Tonn'oddeeo → Tonne → Unsurpassed)"
+    ],
+    "note": "The wiki row lists all seven tuna forms as ingredients because the row compresses the selector chain. In a run you only hold Penshin Fatcha; it evolves into each form in turn and offers Miracle of Multiplication after 6+ evolutions."
+  }
+}

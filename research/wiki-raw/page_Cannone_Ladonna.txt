@@ -1,0 +1,83 @@
+﻿{{Infobox Character
+|name = Cannone Ladonna
+|dlc = 
+|image = [[File:Select-Cannone Ladonna.png]]
+|description = Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.
+|theme = 
+
+|release = 15 December 2026
+|update = FINAL UPDATE
+|alias = Cannone
+|id = CANNONE
+|skin id = DEFAULT
+|weapon = Garneton
+|unlock = Evolve the Garneton.
+|cost = 5000
+|secret = No
+|flight = No
+|shout = [[File:Announcer-Cannone Ladonna.ogg]]
+|details = 
+
+|maxhealth = 140
+|recovery = -
+|armor = -
+|movespeed = +10%
+|might = +10%
+|speed = -
+|duration = +10%
+|area = -
+|cooldown = -
+|amount = -
+|revival = -
+|magnet = -
+|luck = -
+|growth = -
+|greed = -
+|curse = +10%
+|reroll = -
+|skip = -
+|banish = -
+}}
+'''Cannone Ladonna''' is one of the playable [[character]]s in {{VS}}. Her starting weapon is {{slink|Garneton}}.
+
+==Unlocking==
+Cannone Ladonna can be unlocked by evolving the {{slink|Garneton}}.
+<!--Alternatively, Cannone Ladonna can be unlocked in {{slink|Forbidden Scrolls of Morbane}} by casting the [[Spells|spell]] "{{unknown}}".-->
+
+Once unlocked, Cannone can be purchased for {{cost|5000}}, which scales with other characters purchased.
+==Passive bonuses==
+Cannone Ladonna starts with +40 {{Slink|Max Health}}, +10% {{Slink|Move Speed}}, +10% {{Slink|Might}}, +10% {{Slink|Duration}}, and +10% {{Slink|Curse}}. She also starts with {{Slink|Amimic Apollo}}.
+
+Every 3 [[level up|levels]], Cannone will gain +1% {{Slink|Fever}}.
+
+While [[invulnerable]], Cannone will gradually accumulate explosions. The number of explosions accumulated is shown by a ring of stars orbitting Cannone. At the start of every minute (X:00), Cannone will release all of her stored explosions, with the damage, size, and number of explosions increasing based on how many explosions have been accumulated.
+
+==Darkana==
+After obtaining the {{slink|Darkasso}}, an initially hidden [[Achievements|achievement]] is revealed to the player.
+
+<blockquote>''VII - Colorful Wall: Deal a total of 1000000 damage with Cannone Ladonna's timed explosions.''</blockquote>
+
+Completing this achievement will unlock the [[Arcanas#Darkanas|Darkana]]: {{slink|Colorful Wall (VII)}}.
+
+==Gallery==
+<gallery>
+Sprite-Cannone Ladonna.png|Cannone Ladonna's sprite
+Animated-Cannone Ladonna.gif|Movement animation
+Unlock-Cannone Ladonna.png|[[Unlock]]s menu icon
+</gallery>
+
+==Update history==
+{{UH|
+* {{UL|update=FINAL UPDATE|date=15 December 2026}}
+** Added to game.
+
+* {{UL|type=beta|update=Public-beta changelog and status [Steam] v1.17.111|date=16 November 2026}}
+** Released in beta version.
+}}
+
+==Trivia==
+*Cannone is the fifth character introduced in the game that shares the [[Ladonna]] surname.
+*Character name is a quote of a song from italian singer Francesco De Gregori, named "La Donna Cannone".
+*"Cannone" in her name is a play on words of "cannon", particularly alluding to her cannon weapon, the {{slink|Garneton}}.
+{{stub}}
+{{CharacterNav}}

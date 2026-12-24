@@ -1,0 +1,45 @@
+﻿{{Infobox Arcana
+|type = Darkana
+|name = Jaws of a Golden Sky (XIV)
+|arcana name = Jaws of a Golden Sky
+|image = [[File:Sprite-Jaws of a Golden Sky (XIV).png]]
+|release = 15 December 2026
+|update = FINAL UPDATE
+|id = D14_JAWS_GOLDEN_SKY
+|icon = [[File:Icon-Jaws of a Golden Sky.png]]
+|description = Defeating enemies with listed weapons, or touching them while invincible, has a Luck-based chance to turn them into gold coins. Fever also affects Might.
+|affects = {{Sprite|Pentagram|xsmall}}{{Sprite|Gorgeous Moon|xsmall}}{{Sprite|Peachone|xsmall}}{{Sprite|Ebony Wings|xsmall}}{{Sprite|Vandalier|xsmall}}{{Sprite|Phieraggi|xsmall}}{{Sprite|Gatti Amari|xsmall}}{{Sprite|Vicious Hunger|xsmall}}{{Sprite|Greatest Jubilee|xsmall}}{{Sprite|Magi-Stone|xsmall}}{{Sprite|Kyra-Stones|xsmall}}{{Sprite|Shimmering Sands|xsmall}}{{Sprite|Mart-Hello|xsmall}}{{Sprite|Hammer-Dah|xsmall}}{{Sprite|Flash Arrow|xsmall}}{{Sprite|Millionaire|xsmall}}{{Sprite|Prismatic Missile|xsmall}}{{Sprite|Luminaire|xsmall}}{{Sprite|Party Popper|xsmall}}{{Sprite|Vibhuti Whip|xsmall}}{{Sprite|Daybreaker Tip|xsmall}}{{Sprite|Luminatio|xsmall}}{{Sprite|Vol Luminatio|xsmall}}{{Sprite|Spirit of Light|xsmall}}{{Sprite|Power of Lire|xsmall}}{{Sprite|Venus Crescent|xsmall}}{{Sprite|Gilded Hand|xsmall}}{{Sprite|Glaive|xsmall}}{{Sprite|Feather Spear|xsmall}}{{Sprite|Lohengrin|xsmall}}{{Sprite|Spirit Rings|xsmall}}{{Sprite|Rings of Calamity|xsmall}}{{Sprite|Clover|xsmall}}{{Sprite|Gold Coin|xsmall}}[[File:Icon-Twilight Requiem.png|24x24px|link=Twilight Requiem (II)]]
+|unlock = Remain invulnerable for 30 seconds with [[Amberborne]].
+|notes = 
+}}
+{{quote|Defeating enemies with listed weapons, or touching them while invincible, has a Luck-based chance to turn them into gold coins. Fever also affects Might.}}
+'''Jaws of a Golden Sky (XIV)''' is one of the [[Darkana]]s in {{VS}}. It is unlocked by being invulnerable for 30 seconds while playing as {{slink|Amberborne}} after obtaining the {{slink|Darkasso}}.
+
+==Overview==
+While Jaws of a Golden Sky (XIV) is active, it has three main effects:
+*Enemies have a chance, affected by {{Slink|Luck}}, to be converted into gold coins when defeated by a listed weapon.
+*An enemy makes contact with the player while they are [[invulnerable]].
+*The player's {{Slink|Might}} stat is multiplied by their {{Slink|Fever}} stat.
+
+The amount of gold granted from the first two effects is based on the [[Enemies#Base stats|Base XP value]] of the enemy defeated. The highest gold [[pickup]] that can be obtained this way are {{Slink|Gold Pile|txt=Gold Piles}}.
+
+==Tips==
+* One way to unlock Jaws of a Golden Sky (XIV) as Amberborne is to trigger a {{slink|Gilded Clover|link=Gilded Clover|txt=Gold Fever}} with a max level {{slink|Amimic Apollo}}.
+** Other ways of unlocking Jaws of a Golden Sky (XIV) quickly include utilizing {{Slink|Fire damage}} in [[The Coop]], farming {{Slink|Sammy|link=Sammy the Caterpillar|txt=Sammies}} on [[Lake Foscari]], or utilizing {{Slink|Jetstream|dlc=ed}} or {{Slink|Sword Brothers}} with enough {{Slink|Cooldown}} to become permanently invulnerable.
+* When paired with {{Slink|Disco of Gold (XV)}}, the player can become essentially immortal thanks to any enemy that damages the player turning into [[gold]], which then heals them thanks to Disco of Gold (XV).
+
+==Update history==
+{{UH|
+* {{UL|update=FINAL UPDATE|date=15 December 2026}}
+** Added to game.
+
+* {{UL|type=beta|update=Public-beta changelog and status [Steam] v1.17.108|date=16 October 2026}}
+** Released in beta version.
+}}
+
+==Trivia==
+*The name of this Darkana is a reference to the song "{{CastlevaniaWiki|Jaws_of_a_Scorched_Earth|Jaws of a Scorched Earth}}", which is the theme song for the {{CastlevaniaWiki|Tymeo_Mountains|Tymeo Mountains}} in ''{{CastlevaniaWiki|Castlevania:_Order_of_Ecclesia|Castlevania: Order of Ecclesia}}''.
+* Jaws of a Golden Sky (XIV) can be unlocked in the {{slink|Forbidden Scrolls of Morbane}} by casting the [[Spells|spell]] "aznarepmetal", the reverse of "latemperanza", which means "temperance" in Italian.
+** This makes Jaws of a Golden Sky (XIV) a representation of the [[w:Temperance (tarot card)|Temperance]] Major Arcana card in reverse position.
+
+{{ArcanaNav}}

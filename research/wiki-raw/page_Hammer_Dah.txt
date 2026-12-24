@@ -1,0 +1,120 @@
+﻿{{Infobox Weapon
+|name = Hammer-Dah
+|sprite = Sprite-Hammer-Dah.png
+|icon = Icon-Hammer-Dah.png
+|type = Evolution
+|id = EX_HAMMER2
+|caption = Evolved Mart-Hello. Chance of Luck-based effects are greatly increased while invulnerable.
+|shout = [[File:Announcer-Hammer-Dah.ogg]]
+|requires1 = Mart-Hello
+|requires2 = Parm Aegis
+|max-level = 1
+|rarity = 1
+|damage = 70 (+10)
+|area = 100%
+|speed = 100%
+|cooldown = 3.5 seconds (-0.5 seconds)
+|interval = 0.05 seconds 
+|amount = 6 (+2)
+|pool = 70
+|chance = 5%
+|critMul = 1
+}}
+'''Hammer-Dah''' is a [[weapon]] in {{VS}}. It is the evolution of {{slink|Mart-Hello}}.
+
+==Effects==
+Hammer-Dah fires a red-and-gold hammer at the nearest enemy, retaining the same bouncing behavior as {{Slink|Mart-Hello}}. Hammer-Dah also retains the same "LUCKY!", "CRITICAL!", and Bouncy {{Slink|Luck}}-effects as its pre-evolution, but triggers them at a higher base rate. While [[Invulnerable]], Hammer-Dah will trigger these effects at a significantly higher rate. 
+
+Compared to Mart-Hello, Hammer-Dah has increased [[Base Damage]], [[Amount]], and a faster [[Weapons#Stats|Cooldown]]
+
+===Arcanas===
+* {{Slink|Iron Blue Will (VII)}} - Grants Hammer-Dah 3 extra bounces and the ability to pierce enemies and terrain.
+* {{Slink|Waltz of Pearls (XI)}} - Grants Hammer-Dah 3 extra bounces.
+* {{Slink|Colorful Wall (VII)}} - Hammer-Dah's projectiles gain 1 extra bounce and a {{slink|Luck}}-based chance to duplicate when damaging enemies.
+* {{Slink|Jaws of a Golden Sky (XIV)}} - Defeating enemies with Hammer-Dah has a {{Slink|Luck}}-based chance to turn them into [[Gold]] [[pickups]]. 
+
+==Levels==
+===Limit Break===
+With [[Limit Break]], Hammer-Dah can be further leveled up.
+{| class="wikitable"
+!Description!!Rarity!!Max Total
+|-
+|[[Might]] +0.5%<ref>[[Base Damage]] up by +0.5</ref>||10||-
+|-
+|[[Area]] +2.5%||10||1000%
+|-
+|[[Speed]] +5%||10||300%
+|-
+|[[Amount]] +1||1||20
+|}
+<references/>
+
+==Combos==
+{{Combos/start}}
+
+===Stats and passive items===
+{{Combos/stats
+|might = 1
+|health = 2
+|note-health = With [[Divine Bloodline (IX)]], damage is affected by the difference between [[Max Health]] and current Health
+|cooldown = 1
+|area = 1
+|speed = 1
+|amount = 1
+|luck = 1
+|note-luck = With [[Sapphire Mist (I)]], extra activation chance is affected by [[Luck]]. With [[Colorful Wall (VII)]], duplication chance and chance to turn enemies Bouncy are both affected by Luck
+|box = 1 
+|note-box = Affected by [[Might]], [[Speed]], and [[Area]]
+|invuln = 1
+|silver = 1
+|note-silver = Affected by [[Area]]
+|left = 2
+|note-left = With [[Divine Bloodline (IX)]], damage is affected by the difference between [[Max Health]] and current Health
+|badge = 1
+|note-badge = Affected by [[Amount]]
+}}
+
+===Arcanas===
+{{Combos/arcana
+|awake = 1
+|note-awake = Indirectly affected by bonuses to [[Might]], [[Speed]], and [[Area]]. With [[Divine Bloodline (IX)]], damage is indirectly affected by the difference between [[Max Health]] and current Health
+|chaos = 1
+|note-chaos = Indirectly affected by bonuses to [[Speed]]
+|ironblue = 1
+|divine = 1
+|note-divine = Indirectly affected by bonuses to flat damage
+|beginning = 1
+|note-beginning = Indirectly affected by bonuses to [[Amount]]
+|pearls = 1
+|wicked = 1
+|note-wicked = Indirectly affected by bonuses to [[Luck]]. With [[Sapphire Mist (I)]], extra activation chance is indirectly affected by bonuses to Luck. With [[Colorful Wall (VII)]], duplication chance and chance to turn enemies Bouncy are both indirectly affected by bonuses to Luck
+|slash = 1
+|illusions = 1
+|note-illusions = Indirectly affected by bonuses to [[Area]]
+|sanctuary = 1
+|note-sanctuary = Indirectly affected by bonuses to [[Might]] and [[Cooldown]]
+}}
+
+{{Combos/darkana
+|sapphire = 1
+|note-sapphire = Indirectly affected by bonuses to weapon activation amount
+|anathema = 1
+|note-anathema = Indirectly affected by bonuses to [[stats]]
+|wall = 1
+|sky = 1 
+|heir = 1 
+|note-heir = Indirectly affected by bonuses to [[Might]] provided by [[Scorched Soul]]s
+}}
+{{Combos/end}}
+
+==Update history==
+{{UH|
+* {{UL|update=FINAL UPDATE|date=15 December 2026}}
+** Added to game.
+
+* {{UL|type=beta|update=Public-beta changelog and status [Steam] v1.17.108|date=16 October 2026}}
+** Released in beta version.
+}}
+
+{{stub}}
+{{WeaponNav}}

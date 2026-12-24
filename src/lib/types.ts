@@ -1,0 +1,156 @@
+/* Core data model shared by the dataset builder output, the engine and the UI. */
+
+export type DlcId =
+  | 'base'
+  | 'moonspell'
+  | 'foscari'
+  | 'emergency'
+  | 'operationguns'
+  | 'castlevania'
+  | 'emerald'
+  | 'antechamber'
+  | 'bloodmoon'
+
+export interface Dlc {
+  id: DlcId
+  name: string
+  short: string
+  released: string
+  /** CSS colour used for the DLC accent (dots, ribbons, badges). */
+  color: string
+}
+
+/**
+ * `weapon`  – a base weapon that can occupy one of the six weapon slots.
+ * `evolution` / `union` / `gift` / `morph` – a recipe result. Never picked directly:
+ *             clicking one in the picker adds its recipe ingredients instead.
+ * `passive` – a passive item that can occupy one of the six passive slots (some also
+ *             spawn on the stage for free; the stage data decides that, not the item).
+ * `arcana`  – Arcana / Darkana card.
+ * `character`, `stage` – as named.
+ * `counterpart` – alternate-form weapons (Gemini mirrors, Candybox forms, …). Not pickable.
+ */
+export type ItemKind =
+  | 'weapon'
+  | 'evolution'
+  | 'union'
+  | 'gift'
+  | 'morph'
+  | 'passive'
+  | 'arcana'
+  | 'character'
+  | 'stage'
+  | 'counterpart'
+
+export type RecipeKind = 'evolution' | 'union' | 'gift' | 'morph'
+
+export interface Item {
+  id: string
+  name: string
+  kind: ItemKind
+  dlc: DlcId
+  description: string
+  /** File name inside public/sprites, e.g. "whip.png". Null when no sprite is known. */
+  icon: string | null
+  rarity?: number
+  /** Short usage hint carried over from the old dataset ("Best with: cooldown, duration."). */
+  tips?: string
+  /** Secret / special content. */
+  special?: boolean
+  /** Hidden stage item (rings & metaglios): only spawns on stages, never drafted from level-ups. */
+  hidden?: boolean
+  /** Passive that does not come from the ordinary level-up pool (minis, Weapon Power-Up, …). */
+  extra?: boolean
+  /** Passive that never occupies one of the six passive slots (gift passives such as Amimic). */
+  noSlot?: boolean
+  /** Arcanas: Roman numeral used in the game ("I" … "XXI", "0"). */
+  arcanaNumber?: string
+  isDarkana?: boolean
+  /** Arcanas: item ids this arcana empowers. */
+  boosts?: string[]
+  /** Characters: items the character starts with inside normal slots (weapons, passives). */
+  starts?: string[]
+  /** Characters: items owned for free without occupying a slot (hidden weapons, starting arcana…). */
+  freeItems?: string[]
+  /** Characters: a single-use wildcard starter (Big Trouser's Candybox) that becomes any base weapon. */
+  wildcardStarter?: string
+  /** Stages: items lying on the map / hidden relics – free pickups that do not use slots. */
+  pickups?: string[]
+  /** Counterparts: what this item is an alternate form of (display only). */
+  counterpartOf?: string
+}
+
+export interface Recipe {
+  /** Same as resultId. */
+  id: string
+  resultId: string
+  kind: RecipeKind
+  /** Ingredient weapon ids. For gifts the trigger weapon is not consumed. */
+  weapons: string[]
+  /** Required passive ids (may include stage relics such as ring1). */
+  passives: string[]
+  /** Subset of `passives` that the game requires at max level. */
+  maxLevelPassives: string[]
+  /** Morphs only: the character this transformation belongs to. */
+  characterId?: string
+  /** Extra conditions that are not a plain item (level, stage, …), shown as text. */
+  conditions?: string[]
+  dlc: DlcId
+  /** Gifts do not remove the trigger weapon; every other kind consumes its weapons. */
+  consumes: boolean
+}
+
+export interface StrategyWeapon {
+  id: string
+  /** e.g. "evolved from Whip + Hollow Heart" */
+  note?: string
+}
+
+export interface StrategySource {
+  title: string
+  url: string
+}
+
+export interface Strategy {
+  id: string
+  title: string
+  tagline: string
+  category: string
+  difficulty: 'beginner' | 'intermediate' | 'advanced'
+  requiresDlc: DlcId[]
+  characterId?: string
+  stageId?: string
+  weapons: StrategyWeapon[]
+  passives: StrategyWeapon[]
+  arcanas: string[]
+  whyItWorks: string
+  howToPlay: string[]
+  sources: StrategySource[]
+  sourceNotes?: string
+}
+
+export interface Dataset {
+  meta: {
+    patch: string
+    patchName: string
+    gameVersion: string
+    generatedAt: string
+    sources: string[]
+  }
+  dlcs: Dlc[]
+  items: Item[]
+  recipes: Recipe[]
+}
+
+/** The user's build. Everything else is derived from this. */
+export interface BuildState {
+  characterId?: string
+  /** Base weapons placed in weapon slots, in the order they were picked. */
+  weapons: string[]
+  /** Passives picked for the six passive slots. */
+  passives: string[]
+  arcanas: string[]
+  stageId?: string
+}
+
+export const EMPTY_BUILD: BuildState = { weapons: [], passives: [], arcanas: [] }

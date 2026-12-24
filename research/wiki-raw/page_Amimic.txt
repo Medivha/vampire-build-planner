@@ -1,0 +1,47 @@
+﻿{{Infobox Passive item
+|name = Amimic
+|sprite = Sprite-Amimic.png
+|icon = Icon-Amimic.png
+|description = [Gift] Friendly treasure chest mimic provides moral support.
+|release = 15 December 2026
+|update = FINAL UPDATE
+|id = EX_AMIMIC1
+|stat = -
+|rarity = 20
+|max-level = 3
+|per-level = -
+|stacking = -
+|max-effect = -
+|stage-item = [[Biggus Discus]]
+}}
+'''Amimic''' is a [[passive item]] in {{VS}}. It is unlocked by collecting it in [[Biggus Discus]] as a drop from {{Slink|Chest'Ello|link = Chest'Ello (boss)|txt=Chest'Ello}}.
+
+Alternatively, Amimic can be unlocked in the {{slink|Forbidden Scrolls of Morbane}} by casting the [[Spells|spell]] "treasurefound".
+
+==Levels==
+Amimic has 3 levels. At max level, Amimic prevents loss of gold coins from weapons, such as the {{slink|Outer Saboteur}}, as well as unlocking the other Amimics in the [[level up]] menu, being {{Slink|Amimic Apollo}}, {{Slink|Amimic Hephaestus}}, {{Slink|Amimic Omega}}, and {{Slink|Amimic Valkyrie}}.
+
+{| class="wikitable"
+!Level
+!Description
+|-
+|Level 1
+|[Gift] Friendly treasure chest mimic provides moral support.
+|-
+|Level 2
+|Prevents loss of gold coins from weapon effects and events.
+|-
+|Level 3
+|Allows exotic Amimics to show up as level up options.
+|}
+
+==Update history==
+{{UH|
+* {{UL|update=FINAL UPDATE|date=15 December 2026}}
+** Added to game.
+
+* {{UL|type=beta|update=Public-beta changelog and status [Steam] v1.17.108|date=16 October 2026}}
+** Released in beta version.
+}}
+
+{{PassiveItemNav}}

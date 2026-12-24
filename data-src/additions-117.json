@@ -1,0 +1,192 @@
+{
+  "_comment": "Curated additions from patch 1.17 'Biggus Discus' (15 Dec 2026). Derived from research/content-117.json (wiki pages fetched 2026-12-24). Ids chosen to match the planner's id scheme; descriptions condensed from the in-game copy.",
+  "patch": "1.17",
+  "patchName": "Biggus Discus",
+  "items": [
+    {
+      "id": "amberborne",
+      "name": "Amberborne",
+      "kind": "character",
+      "dlc": "base",
+      "description": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
+      "starts": ["marthello"],
+      "price": 500,
+      "rarity": 100
+    },
+    {
+      "id": "cannoneladonna",
+      "name": "Cannone Ladonna",
+      "kind": "character",
+      "dlc": "base",
+      "description": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
+      "starts": ["garneton"],
+      "freeItems": ["amimicapollo"],
+      "price": 5000
+    },
+    {
+      "id": "realtrio",
+      "name": "Real Trio",
+      "kind": "character",
+      "dlc": "base",
+      "description": "Three heroes in one: Sir Tristevere's charge, Chest'Ello's gold-fueled Might and Cicova's focus. With the Chaos Jet relic, reaching level 80 morphs them into Sefi Rotto and evolves Vergamena.",
+      "starts": ["vergamena"],
+      "price": 5000,
+      "special": true
+    },
+    {
+      "id": "baronhusker",
+      "name": "Baron Husker",
+      "kind": "character",
+      "dlc": "base",
+      "description": "Corn might drop from light sources and defeated enemies. Eating it grants a random pickup and stat bonus and grows Baron Husker. Has hidden Ebony Wings and Pako Battiliar.",
+      "starts": [],
+      "freeItems": ["bird2", "pako"],
+      "price": 500,
+      "special": true
+    },
+
+    {
+      "id": "marthello",
+      "name": "Mart-Hello",
+      "kind": "weapon",
+      "dlc": "base",
+      "description": "Has a Luck-based chance to fire many projectiles and turn enemies bouncy. Can deal Luck-based critical damage. Fires a multi-colored hammer in an arc towards the nearest enemy.",
+      "rarity": 100,
+      "tips": "Best with: luck."
+    },
+    {
+      "id": "hammerdah",
+      "name": "Hammer-Dah",
+      "kind": "evolution",
+      "dlc": "base",
+      "description": "Evolved Mart-Hello. Fires a red-and-gold hammer that keeps Mart-Hello's bouncing behavior; its Luck-based effects trigger far more often while invulnerable.",
+      "rarity": 1
+    },
+    {
+      "id": "garneton",
+      "name": "Garneton",
+      "kind": "weapon",
+      "dlc": "base",
+      "description": "Fires a volley of bouncy cannonballs. Summons a cannon that fires arcing cannonballs which bounce off enemies and explode when their duration ends.",
+      "rarity": 60,
+      "tips": "Best with: duration, amount."
+    },
+    {
+      "id": "carnagonheart",
+      "name": "Carnagon Heart",
+      "kind": "evolution",
+      "dlc": "base",
+      "description": "Evolved Garneton. Its cannonballs pierce enemies and explode every time they deal damage instead of only when their duration ends.",
+      "rarity": 1
+    },
+    {
+      "id": "vergamena",
+      "name": "Vergamena",
+      "kind": "weapon",
+      "dlc": "base",
+      "description": "Fires venomous projectiles depending on the highest character base stat between Might, Speed and Duration: a Might boulder, Speed bouncing orbs, or a Duration tendril orb.",
+      "rarity": 20,
+      "tips": "Best with: might, speed, duration."
+    },
+    {
+      "id": "onedissertingangel",
+      "name": "One Disserting Angel",
+      "kind": "morph",
+      "dlc": "base",
+      "description": "Evolved Vergamena. Fuses all three of Vergamena's attacks into one, generating terrifying damaging zones around the battlefield.",
+      "rarity": 1,
+      "tips": "Requires Real Trio at level 80 and the Chaos Jet relic."
+    },
+
+    {
+      "id": "amimic",
+      "name": "Amimic",
+      "kind": "passive",
+      "dlc": "base",
+      "description": "Friendly treasure chest mimic provides moral support. Prevents loss of gold coins from weapon effects and unlocks the exotic Amimics in level-ups.",
+      "rarity": 20,
+      "extra": true,
+      "noSlot": true
+    },
+    {
+      "id": "amimicapollo",
+      "name": "Amimic Apollo",
+      "kind": "passive",
+      "dlc": "base",
+      "description": "Its charm entices enemies, friends, and treasures. Treasure Chests follow you when you walk away, and you are invulnerable during Gold Fever.",
+      "rarity": 20,
+      "extra": true,
+      "noSlot": true
+    },
+    {
+      "id": "amimichephaestus",
+      "name": "Amimic Hephaestus",
+      "kind": "passive",
+      "dlc": "base",
+      "description": "Its passion melts enemies down. Doubles Nduja Fritta's damage and duration; defeated enemies may drop gold coins, always when defeated by fire.",
+      "rarity": 20,
+      "extra": true,
+      "noSlot": true
+    },
+    {
+      "id": "amimicomega",
+      "name": "Amimic Omega",
+      "kind": "passive",
+      "dlc": "base",
+      "description": "Its vigilance grants a selection of temporary shields, each with its own defensive effect.",
+      "rarity": 20,
+      "extra": true,
+      "noSlot": true
+    },
+    {
+      "id": "amimicvalkyrie",
+      "name": "Amimic Valkyrie",
+      "kind": "passive",
+      "dlc": "base",
+      "description": "Its large mouth carries an extra passive weapon slot for you — up to 3 extra slots as you collect more gold.",
+      "rarity": 20,
+      "extra": true,
+      "noSlot": true
+    },
+
+    {
+      "id": "darkana7",
+      "name": "VII - Colorful Wall",
+      "kind": "arcana",
+      "dlc": "base",
+      "arcanaNumber": "VII",
+      "isDarkana": true,
+      "description": "Bouncy projectiles gain an extra bounce or Duration. Projectiles might duplicate after bouncing. Hitting enemies with bouncing projectiles might make them bouncy.",
+      "affectsNames": ["Runetracer", "NO FUTURE", "Bone", "Anima of Mortaccio", "Cherry Bomb", "Yatta Daikarin", "Carréllo", "Celestial Dusting", "Profusione D'Amore", "La Robba", "Vergamena", "One Disserting Angel", "Garneton", "Carnagon Heart", "Tonn'omoto", "Mart-Hello", "Hammer-Dah", "Mille Bolle Blu", "Boo Roo Boolle", "FireBall", "Party Popper", "Party Pooper", "Clear Debris", "Clear Asteroids", "Hats", "Kick", "Triangle Kick", "Eagle Gun", "Pendragon", "Jetstream", "Spirit Rings", "Rings of Calamity", "Emerald Rapture", "Emerald Wave", "Curved Knife", "Bwaka Knife", "Stellar Blade", "Globus", "Speculo Globus", "Carnage Heart", "Gros Michel", "Cavendish", "Clover"]
+    },
+    {
+      "id": "darkana14",
+      "name": "XIV - Jaws of a Golden Sky",
+      "kind": "arcana",
+      "dlc": "base",
+      "arcanaNumber": "XIV",
+      "isDarkana": true,
+      "description": "Defeating enemies with listed weapons, or touching them while invincible, has a Luck-based chance to turn them into gold coins. Fever also affects Might.",
+      "affectsNames": ["Pentagram", "Gorgeous Moon", "Peachone", "Ebony Wings", "Vandalier", "Phieraggi", "Gatti Amari", "Vicious Hunger", "Greatest Jubilee", "Magi-Stone", "Kyra-Stones", "Shimmering Sands", "Mart-Hello", "Hammer-Dah", "Flash Arrow", "Millionaire", "Prismatic Missile", "Luminaire", "Party Popper", "Vibhuti Whip", "Daybreaker Tip", "Luminatio", "Vol Luminatio", "Spirit of Light", "Power of Lire", "Venus Crescent", "Gilded Hand", "Glaive", "Feather Spear", "Lohengrin", "Spirit Rings", "Rings of Calamity", "Clover"]
+    },
+    {
+      "id": "darkana15",
+      "name": "XV - Everything to Lose",
+      "kind": "arcana",
+      "dlc": "base",
+      "arcanaNumber": "XV",
+      "isDarkana": true,
+      "description": "Halts gold gain. Gold coins turn into exploding projectiles that can deal gold-count-based critical damage. Killing enemies increases the gold multiplier at the end of the run.",
+      "affectsNames": []
+    },
+
+    {
+      "id": "biggusdiscus",
+      "name": "Biggus Discus",
+      "kind": "stage",
+      "dlc": "base",
+      "description": "Medusas dancing all night, fluffy killer rabbits, rich and exciting attractions. Undeads of all kind are having the time of their not-life. What are you waiting for? Come to the Biggus Discus!",
+      "pickups": ["luck", "armor", "might", "wings", "marthello", "parmaegis", "karomasmana", "greed", "amimic", "ring1", "sign1", "ring2", "sign2"]
+    }
+  ]
+}
