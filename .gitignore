@@ -5,3 +5,4 @@ research/scratch-strategies
 .DS_Store
 
 *.tsbuildinfo
+research/scratch-*/

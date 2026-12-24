@@ -6,7 +6,15 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   base: './',
   plugins: [react()],
-  server: { port: 5173, host: '127.0.0.1' },
+  server: {
+    port: 5173,
+    host: '127.0.0.1',
+    watch: {
+      // Research notes, generated data sources and test scripts are not part of the app bundle;
+      // watching them makes the dev server reload while data is being edited.
+      ignored: ['**/research/**', '**/scripts/**', '**/data-src/**', '**/tests/**', '**/dist/**'],
+    },
+  },
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],

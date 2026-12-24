@@ -60,7 +60,7 @@ describe('slots and starting kits', () => {
     expect(evaluate(index, build).weaponSlots.map((s) => s.baseId)).toEqual(['magicwand'])
   })
 
-  it('gives Perkeo 100 passive slots, Avatar a fixed Arcana and 4 picks, Sigma 5 picks', () => {
+  it('gives Perkeo 100 passive slots, Avatar a built-in Arcana plus 3 picks, Sigma 5 picks', () => {
     const perkeo = evalOf({ characterId: 'perkeo' })
     expect(perkeo.maxPassiveSlots).toBe(100)
     expect(perkeo.fixedWeaponIds).toEqual(['celestialbooster'])
@@ -69,11 +69,12 @@ describe('slots and starting kits', () => {
     let ev = evaluate(index, avatar)
     expect(ev.fixedWeaponIds).toEqual(['flame'])
     expect(ev.fixedArcanaIds).toEqual(['arcana19'])
-    expect(ev.maxArcanas).toBe(4)
-    expect(ev.usedArcanas).toBe(1)
+    // A built-in Arcana keeps working but never uses one of the picks
+    expect(ev.maxArcanas).toBe(3)
+    expect(ev.usedArcanas).toBe(0)
     expect(ev.freeArcanas).toBe(3)
     expect(ev.arcanaSlots[0]).toMatchObject({ id: 'arcana19', fixed: true })
-    // 3 more picks fit, the 4th is refused
+    // 3 picks fit, the 4th is refused
     avatar = click(avatar, 'arcana1').build
     avatar = click(avatar, 'arcana2').build
     avatar = click(avatar, 'arcana3').build
@@ -95,18 +96,28 @@ describe('slots and starting kits', () => {
     expect(ev.available.has('candybox')).toBe(false)
   })
 
-  it('treats hidden character weapons as free extras (no slot used)', () => {
+  it('treats hidden character weapons as free extras that never use slots or feed recipes', () => {
     const cosmo = evalOf({ characterId: 'cosmo' })
     expect(cosmo.fixedWeaponIds).toEqual([])
     expect(cosmo.weaponSlots).toHaveLength(0)
     expect(cosmo.freeWeaponSlots).toBe(6)
-    expect(cosmo.available.get('bird1')?.source).toBe('character')
-    expect(cosmo.readyIds.has('bird_')).toBe(true) // Peachone + Ebony Wings = Vandalier for free
+    expect(cosmo.freeExtraIds).toEqual(['bird1', 'bird2'])
+    // Hidden copies are innate weapons — the wiki says they cannot be united into Vandalier
+    expect(cosmo.available.has('bird1')).toBe(false)
+    expect(cosmo.readyIds.has('bird_')).toBe(false)
+    expect(cosmo.nextSteps).toHaveLength(0)
 
     const husker = evalOf({ characterId: 'baronhusker' })
     expect(husker.fixedWeaponIds).toEqual([])
     expect(husker.weaponSlots).toHaveLength(0)
-    expect(husker.readyIds.has('bird_')).toBe(false) // only Ebony Wings: Peachone is still missing
+    expect(husker.freeExtraIds).toEqual(expect.arrayContaining(['bird2', 'pako']))
+    expect(husker.readyIds.has('bird_')).toBe(false)
+
+    // Ode to Castlevania characters: built-in Arcana (fixed) and hidden weapons (free extras)
+    const alucard = evalOf({ characterId: 'alucard' })
+    expect(alucard.freeExtraIds).toEqual(expect.arrayContaining(['soulsteal', 'dominusanger', 'summonspirit', 'swordbrothers']))
+    expect(alucard.available.has('soulsteal')).toBe(false)
+    expect(alucard.fixedWeaponIds).toEqual(['alucartsorb'])
   })
 })
 
@@ -252,6 +263,8 @@ describe('evolutions, unions, gifts and chains', () => {
     expect(ev.weaponSlots).toHaveLength(1)
     expect(ev.weaponSlots[0]).toMatchObject({ baseId: 'alucartsorb', resultId: 'alucardwords', chain: ['alucartsorb', 'alucardwords'] })
     expect(ev.usedWeaponSlots).toBe(1)
+    // The shield's slot / absorb rule is explained instead of being silently simulated
+    expect(ev.insights.some((i) => /Alucard Shield \(gift\) is ready/.test(i.text))).toBe(true)
   })
 
   it('models Chaos morphs as character + chaos passive, blocked without the right character', () => {
@@ -408,6 +421,231 @@ describe('arcanas', () => {
     const refused = click(build, 'arcana4')
     expect(refused.build).toBe(build)
     expect(refused.notice?.tone).toBe('warn')
+  })
+})
+
+describe('slot and pick limits (co-op, characters, modes)', () => {
+  const partLabels = (limit: { parts: Array<{ label: string; value: number }> }) => limit.parts.map((part) => `${part.label} ${part.value}`)
+
+  it('co-op / Party Mode reduces weapon and passive slots per player (2/3/4 players → 4/3/2)', () => {
+    const two = evalOf({ players: 2 })
+    expect(two.maxWeaponSlots).toBe(4)
+    expect(two.maxPassiveSlots).toBe(4)
+    expect(two.maxArcanas).toBe(3) // Arcana picks are shared, not reduced
+    expect(partLabels(two.limits.weapons)).toEqual(['Co-op · 2 players 4'])
+    expect(partLabels(two.limits.passives)).toEqual(['Co-op · 2 players 4'])
+    expect(two.insights.some((i) => /2-player game each player has 4 weapon slots/.test(i.text))).toBe(true)
+
+    expect(evalOf({ players: 3 }).maxWeaponSlots).toBe(3)
+    expect(evalOf({ players: 3 }).maxPassiveSlots).toBe(3)
+    expect(evalOf({ players: 4 }).maxWeaponSlots).toBe(2)
+    expect(evalOf({ players: 4 }).maxPassiveSlots).toBe(2)
+    expect(evalOf({ players: 1 }).maxWeaponSlots).toBe(6)
+
+    // Perkeo ignores the passive reduction but still loses weapon slots
+    const perkeo = evalOf({ characterId: 'perkeo', players: 4 })
+    expect(perkeo.maxPassiveSlots).toBe(100)
+    expect(perkeo.maxWeaponSlots).toBe(2)
+  })
+
+  it('a 5th weapon is refused in 2-player co-op', () => {
+    let build = make({ players: 2 })
+    for (const id of ['whip', 'knife', 'axe', 'garlic']) build = click(build, id).build
+    expect(build.weapons).toHaveLength(4)
+    const refused = click(build, 'cross')
+    expect(refused.build).toBe(build)
+    expect(refused.notice?.text).toMatch(/All 4 weapon slots are in use/)
+  })
+
+  it('Engineer Gino gets 3 extra passive slots (9 total, usable in play)', () => {
+    const ev = evalOf({ characterId: 'engineer' })
+    expect(ev.maxPassiveSlots).toBe(9)
+    expect(partLabels(ev.limits.passives)).toEqual(['Base passive slots 6', 'Engineer Gino 3'])
+    let build = make({ characterId: 'engineer' })
+    for (const id of ['might', 'armor', 'health', 'recovery', 'cooldown', 'area', 'speed', 'duration', 'amount']) build = click(build, id).build
+    expect(evaluate(index, build).freePassiveSlots).toBe(0)
+    expect(click(build, 'wings').build).toBe(build)
+  })
+
+  it('Congregation turns Revivals into passive slots (Tiragisú +2, Awake +3, Academy Badge +2, Pearl magatama +2)', () => {
+    expect(evalOf({ characterId: 'congregation' }).maxPassiveSlots).toBe(6)
+    const tiragisu = evalOf({ characterId: 'congregation', passives: ['revival'] })
+    expect(tiragisu.maxPassiveSlots).toBe(8)
+    const withAwake = evalOf({ characterId: 'congregation', passives: ['revival'], arcanas: ['arcana4'] })
+    expect(withAwake.maxPassiveSlots).toBe(11)
+    const all = evalOf({ characterId: 'congregation', passives: ['revival', 'badge', 'pearlmagatama'], arcanas: ['arcana4'] })
+    expect(all.maxPassiveSlots).toBe(15)
+    expect(all.limits.passives.parts.find((p) => p.label === 'Congregation')?.detail).toMatch(/Tiragisú \+2.*Awake \+3.*Academy Badge \+2.*Pearl magatama \+2/)
+    // No Congregation without the character
+    expect(evalOf({ passives: ['revival'], arcanas: ['arcana4'] }).maxPassiveSlots).toBe(6)
+  })
+
+  it('Inverse Mode adds one Arcana pick for everyone, and only then', () => {
+    expect(evalOf({ inverse: true }).maxArcanas).toBe(4)
+    expect(evalOf({ inverse: true }).limits.arcanas.parts.some((p) => p.label === 'Inverse Mode' && p.value === 1)).toBe(true)
+    let build = make({ inverse: true })
+    for (const id of ['arcana1', 'arcana2', 'arcana3', 'arcana4']) build = click(build, id).build
+    expect(build.arcanas).toHaveLength(4)
+    expect(click(build, 'arcana5').build).toBe(build)
+
+    // Queen Sigma + Inverse Mode = 6 picks
+    expect(evalOf({ characterId: 'sigma', inverse: true }).maxArcanas).toBe(6)
+  })
+
+  it('Nathan Graves: 5 picks plus his built-in IV - Awake', () => {
+    const ev = evalOf({ characterId: 'nathan5' })
+    expect(ev.maxArcanas).toBe(5)
+    expect(ev.fixedArcanaIds).toEqual(['arcana4'])
+    expect(ev.usedArcanas).toBe(0)
+    expect(ev.arcanaSlots[0]).toEqual({ id: 'arcana4', fixed: true })
+    expect(partLabels(ev.limits.arcanas)).toEqual(['Base Arcana picks 3', 'Nathan Graves 2'])
+    // Built-in Awake is active for boosts as well (it empowers e.g. Spinach's Might)
+    expect(evalOf({ characterId: 'nathan5', passives: ['might'] }).arcanaBoosts.find((b) => b.arcanaId === 'arcana4')?.boostedIds).toContain('might')
+    expect(evalOf({ characterId: 'nathan5', inverse: true }).maxArcanas).toBe(6)
+  })
+
+  it('Chaos: 21 built-in Arcanas, only the starting pick, and their boosts are live', () => {
+    const ev = evalOf({ characterId: 'chaos5' })
+    expect(ev.maxArcanas).toBe(1)
+    expect(ev.fixedArcanaIds).toHaveLength(21)
+    expect(ev.fixedArcanaIds).not.toContain('arcana0')
+    expect(ev.freeArcanas).toBe(1)
+    expect(ev.arcanaSlots).toHaveLength(21)
+    // Chaos starts with Infinite Corridor, which some built-in Arcanas empower
+    expect(ev.fixedWeaponIds).toEqual(['lancet_'])
+    expect(ev.arcanaBoosts.find((b) => b.arcanaId === 'arcana12')?.boostedIds).toContain('lancet_')
+
+    let build = make({ characterId: 'chaos5' })
+    build = click(build, 'arcana0').build
+    expect(build.arcanas).toEqual(['arcana0'])
+    expect(click(build, 'arcana1').build).toBe(build)
+  })
+
+  it('Eudaimonia Machine disables Arcana picks; switching there trims picked Arcanas', () => {
+    const ev = evalOf({ stageId: 'eudaimoniamachine' })
+    expect(ev.maxArcanas).toBe(0)
+    expect(ev.freeArcanas).toBe(0)
+    expect(ev.limits.arcanas.parts[0].label).toBe('Eudaimonia Machine')
+    const refused = click(make({ stageId: 'eudaimoniamachine' }), 'arcana1')
+    expect(refused.notice?.text).toMatch(/disabled/)
+
+    // Switching from Mad Forest (with an Arcana picked) to Eudaimonia Machine drops the pick
+    let build = make({ stageId: 'forest' })
+    build = click(build, 'arcana1').build
+    const switched = run(build, { type: 'setStage', id: 'eudaimoniamachine' })
+    expect(switched.build.arcanas).toEqual([])
+    expect(switched.notice?.text).toMatch(/no longer fits/)
+  })
+
+  it('Room 1665 only notes the missing starting pick', () => {
+    const ev = evalOf({ stageId: 'room1665' })
+    expect(ev.maxArcanas).toBe(3)
+    expect(ev.insights.some((i) => /Room 1665: no starting Arcana pick/.test(i.text))).toBe(true)
+  })
+
+  it('accepts characters whose starting weapon is already evolved or a union (Leda, Megalo Sargon, Chaos)', () => {
+    const leda = evalOf({ characterId: 'leda' })
+    expect(leda.fixedWeaponIds).toEqual(['magicwand_'])
+    expect(leda.weaponSlots).toHaveLength(1)
+    expect(leda.weaponSlots[0]).toMatchObject({ baseId: 'magicwand_', fixed: true, resultId: null })
+    expect(leda.available.get('magicwand_')?.source).toBe('character')
+    expect(leda.usedWeaponSlots).toBe(1)
+
+    const megasargon = evalOf({ characterId: 'megalosargon' })
+    expect(megasargon.fixedWeaponIds).toEqual(['firestall'])
+    expect(megasargon.weaponSlots[0]).toMatchObject({ baseId: 'firestall', fixed: true })
+    expect(megasargon.usedWeaponSlots).toBe(1)
+  })
+
+  it('Sargon drafts FireFall, FireBall and FireWall → Fire Stall union merges them and frees 2 slots', () => {
+    const ev = evalOf({ characterId: 'sargon' })
+    expect(ev.fixedWeaponIds).toEqual(['firefall', 'fireball', 'firewall'])
+    expect(ev.readyIds.has('firestall')).toBe(true)
+    expect(ev.weaponSlots).toHaveLength(1)
+    expect(ev.weaponSlots[0]).toMatchObject({ baseId: 'firefall', fixed: true, resultId: 'firestall', mergedFrom: ['fireball', 'firewall'] })
+    expect(ev.usedWeaponSlots).toBe(1)
+    expect(ev.freedWeaponSlots).toBe(2)
+    expect(ev.freeWeaponSlots).toBe(5)
+  })
+
+  it('Santa Ladonna’s hidden evolutions replace the drafted trio and free 3 slots', () => {
+    // Santa starts with Santa Javelin (fixed slot) — the trio is drafted on top of it
+    const ev = evalOf({ characterId: 'santa', weapons: ['water', 'bible', 'cross'] })
+    expect(ev.hiddenForms).toEqual(['water_', 'bible_', 'cross_'])
+    expect(ev.weaponSlots).toHaveLength(1)
+    expect(ev.weaponSlots[0]).toMatchObject({ baseId: 'javelin', fixed: true })
+    expect(ev.usedWeaponSlots).toBe(1)
+    expect(ev.freedWeaponSlots).toBe(3)
+    expect(ev.freeWeaponSlots).toBe(5)
+    // Hidden forms cannot be united or used for recipes; they are shown in the notes
+    expect(ev.available.has('water_')).toBe(false)
+    expect(ev.insights.some((i) => /hidden evolutions/.test(i.text))).toBe(true)
+
+    // Not applied when one of them has already evolved through the normal recipe
+    const evolved = evalOf({ characterId: 'santa', weapons: ['water', 'bible', 'cross'], passives: ['magnet'] })
+    expect(evolved.hiddenForms).toEqual([])
+    expect(evolved.weaponSlots).toHaveLength(4)
+    expect(evolved.weaponSlots[1]).toMatchObject({ baseId: 'water', resultId: 'water_' })
+    expect(evolved.freedWeaponSlots).toBe(0)
+
+    // Not applied for other characters
+    expect(evalOf({ weapons: ['water', 'bible', 'cross'] }).hiddenForms).toEqual([])
+  })
+
+  it('treats Weapon Power-Up, Mini Crewmates and gift passives as not using a passive slot', () => {
+    for (const id of ['pearlmagatama', 'velvetdodecahedron', 'outersaboteur', 'powerup', 'minicrewmate', 'miniimpostor']) {
+      expect(index.byId.get(id)?.noSlot, id).toBe(true)
+    }
+    let build = make()
+    for (const id of ['might', 'armor', 'health', 'recovery', 'cooldown', 'area']) build = click(build, id).build
+    const ev0 = evaluate(index, build)
+    expect(ev0.freePassiveSlots).toBe(0)
+    // still fits at a full passive bar
+    for (const id of ['minicrewmate', 'powerup', 'pearlmagatama']) build = click(build, id).build
+    const ev = evaluate(index, build)
+    expect(build.passives).toEqual(expect.arrayContaining(['minicrewmate', 'powerup', 'pearlmagatama']))
+    expect(ev.usedPassiveSlots).toBe(6)
+    expect(ev.freeExtraIds).toEqual(expect.arrayContaining(['minicrewmate', 'powerup', 'pearlmagatama']))
+    expect(ev.freePassiveIds).toEqual(expect.arrayContaining(['minicrewmate', 'powerup', 'pearlmagatama']))
+    expect(click(build, 'wings').build).toBe(build) // a normal 7th passive is still refused
+  })
+
+  it('notes chance-based extra sources without turning them into slots', () => {
+    // Hail from the Future / Call of a Mad Moon notes
+    const hail = evalOf({ weapons: ['whip'], arcanas: ['darkana10'] })
+    expect(hail.insights.some((i) => /Hail from the Future drops up to 7 Candyboxes/.test(i.text))).toBe(true)
+    expect(hail.maxPassiveSlots).toBe(6)
+    // Santa notes
+    const santa = evalOf({ characterId: 'santa' })
+    expect(santa.insights.some((i) => /Santa Ladonna can find extra Arcanas/.test(i.text))).toBe(true)
+    // Nameless Fool note
+    const fool = evalOf({ characterId: 'namelessfool' })
+    expect(fool.insights.some((i) => /Nameless Fool can gain up to 3 random Darkanas/.test(i.text))).toBe(true)
+  })
+
+  it('setRunMode clamps picks that no longer fit and explains the set-up', () => {
+    let build = make({ characterId: 'antonio' })
+    for (const id of ['knife', 'axe', 'garlic', 'cross', 'water']) build = click(build, id).build
+    expect(evaluate(index, build).usedWeaponSlots).toBe(6)
+    const coop = run(build, { type: 'setRunMode', players: 2 })
+    // 4 slots in 2-player co-op: Whip + 3 picked survive, 2 picks are dropped
+    expect(coop.build.players).toBe(2)
+    expect(coop.build.weapons).toEqual(['knife', 'axe', 'garlic'])
+    expect(evaluate(index, coop.build).usedWeaponSlots).toBe(4)
+    expect(coop.notice?.tone).toBe('warn')
+    expect(coop.notice?.text).toMatch(/2-player co-op/)
+    expect(coop.notice?.text).toMatch(/Dropped 2 pick/)
+    // back to solo
+    const solo = run(coop.build, { type: 'setRunMode', players: 1 })
+    expect(solo.build.players).toBeUndefined()
+    expect(evaluate(index, solo.build).maxWeaponSlots).toBe(6)
+    // inverse toggle keeps picks and stays through a reset
+    const inverse = run(solo.build, { type: 'setRunMode', inverse: true })
+    expect(inverse.build.inverse).toBe(true)
+    expect(evaluate(index, inverse.build).maxArcanas).toBe(4)
+    const reset = run(inverse.build, { type: 'reset' })
+    expect(reset.build.weapons).toEqual([])
+    expect(reset.build.inverse).toBe(true)
   })
 })
 

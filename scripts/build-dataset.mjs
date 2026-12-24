@@ -25,6 +25,7 @@ const wiki = readJson('research/wiki-recipes.json')
 const additions = readJson('data-src/additions-117.json')
 const aliases = readJson('data-src/name-aliases.json')
 const overrides = readJson('data-src/recipe-overrides.json')
+const mechanics = readJson('data-src/mechanics.json')
 const sprites = readJson('src/data/sprites.json')
 const gifs = readJson('src/data/gifs.json')
 
@@ -387,6 +388,33 @@ for (const s of fork.stages) {
     pickups,
   })
 }
+/* ------------------------------------- mechanics overrides (slot rules etc.) */
+
+for (const id of mechanics.noSlotPassives ?? []) {
+  const passive = byId.get(id)
+  if (!passive || passive.kind !== 'passive') fail(`mechanics.noSlotPassives: ${id} is not a passive item`)
+  else passive.noSlot = true
+}
+for (const [characterId, starts] of Object.entries(mechanics.startOverrides ?? {})) {
+  const character = byId.get(characterId)
+  if (!character || character.kind !== 'character') fail(`mechanics.startOverrides: unknown character ${characterId}`)
+  else character.starts = starts.filter((id) => byId.has(id))
+}
+for (const [characterId, add] of Object.entries(mechanics.freeItemsAdd ?? {})) {
+  const character = byId.get(characterId)
+  if (!character || character.kind !== 'character') fail(`mechanics.freeItemsAdd: unknown character ${characterId}`)
+  else {
+    const before = character.freeItems ?? []
+    character.freeItems = [...new Set([...before, ...add.filter((id) => byId.has(id))])]
+    if (character.freeItems.length === 0) delete character.freeItems
+  }
+}
+for (const id of Object.keys(mechanics.arcanePicks ?? {})) {
+  if (id.startsWith('_')) continue
+  const character = byId.get(id)
+  if (!character || character.kind !== 'character') fail(`mechanics.arcanePicks: unknown character ${id}`)
+}
+
 /* -------------------------------------------------------- recipes */
 
 function resolveOne(name, kind, where) {
@@ -604,6 +632,8 @@ const dataset = {
     ],
   },
   dlcs: DLCS,
+  /** Character-specific Arcana pick limits (attacks/overrides keyed by character id). */
+  arcanePicks: Object.fromEntries(Object.entries(mechanics.arcanePicks ?? {}).filter(([key]) => !key.startsWith('_'))),
   items,
   recipes: recipes.map((r) => {
     const out = { ...r }

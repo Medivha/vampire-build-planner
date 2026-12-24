@@ -181,12 +181,56 @@ await step('completing Thousand Edge from Next steps adds Bracer and evolves Kni
   assert.ok((await passiveNames(page)).includes('Bracer'))
 })
 
-await step('clicking the Fuwalafuwaloo evolution tile adds Vento Sacro and merges into one union slot', async () => {
+await step('normal weapon tiles show which passive their evolution needs', async () => {
+  const need = (name) =>
+    page.evaluate((wanted) => {
+      const tile = [...document.querySelectorAll('.tile')].find((el) => el.querySelector('.tile-name')?.textContent.trim() === wanted)
+      return tile?.querySelector('.tile-need')?.textContent.trim() ?? null
+    }, name)
+  assert.equal(await need('Peachone'), '+ Ebony Wings')
+  assert.equal(await need('Pako Battiliar'), '+ Hollow Heart (max)')
+  assert.equal(await need('Bracelet'), '→ Bi-Bracelet')
+  // Whip is picked and its passive (Hollow Heart) is owned → caption turns green and stays visible
+  assert.equal(await need('Whip'), '+ Hollow Heart')
+  const whipClass = await page.evaluate(() => {
+    const tile = [...document.querySelectorAll('.tile')].find((el) => el.querySelector('.tile-name')?.textContent.trim() === 'Whip')
+    return tile?.querySelector('.tile-need')?.className ?? ''
+  })
+  assert.match(whipClass, /tile-need-green/)
+})
+
+await step('"Fits my build" groups tiles by reason, explains every tile and recounts the tabs', async () => {
   await clickText(page, '.filter-toggle', 'Fits my build')
-  const fits = await text(page, '.tile-name')
-  assert.ok(fits.includes('Fuwalafuwaloo'), `fits tiles: ${fits.join(', ')}`)
-  assert.ok(fits.includes('Vento Sacro'))
-  await clickTile(page, 'Fuwalafuwaloo')
+  assert.equal(await count(page, '.fit-guide'), 1, 'fits guide bar should be visible')
+  const groups = await text(page, '.fit-title h4')
+  assert.ok(groups.includes('Finishes a recipe'), `groups: ${groups.join(', ')}`)
+  // results are never duplicated: no "In reach" / "Ready" result tiles in the fits view
+  assert.ok(!groups.includes('In reach') && !groups.includes('Ready'), `groups: ${groups.join(', ')}`)
+  const tiles = await text(page, '.tile-name')
+  assert.ok(tiles.includes('Vento Sacro'), `fits tiles: ${tiles.join(', ')}`)
+  assert.ok(!tiles.includes('Fuwalafuwaloo'), 'the Fuwalafuwaloo result tile must not repeat the Vento Sacro pick')
+  assert.ok(!tiles.includes('Bloody Tear') && !tiles.includes('Hellfire'), 'completed recipes are not repeated in the picker')
+  const captions = await text(page, '.tile-why')
+  assert.ok(captions.includes('→ Fuwalafuwaloo'), `captions: ${captions.join(' | ')}`)
+  // tab badges now count fitting items instead of the whole catalogue
+  const counts = await text(page, '.picker-tab .picker-tab-count')
+  assert.equal(counts.length, 5)
+  const passiveFits = Number(counts[1])
+  assert.ok(passiveFits >= 1 && passiveFits < 20, `passive fit count: ${passiveFits}`)
+  // hovering a fitting tile shows the reason in its card
+  const tile = await page.$('.tile.has-why')
+  await tile.hover()
+  await sleep(450)
+  const tip = (await text(page, '.tooltip'))[0]
+  assert.match(tip, /Why it fits your build/)
+  await page.mouse.move(5, 5)
+  await sleep(200)
+})
+
+await page.screenshot({ path: path.join(outDir, 'e2e-00-fits.png') })
+
+await step('picking the one missing weapon (Vento Sacro) merges into the Fuwalafuwaloo union slot', async () => {
+  await clickTile(page, 'Vento Sacro')
   const ready = await readyNames(page)
   assert.ok(ready.includes('Fuwalafuwaloo'), `ready: ${ready.join(', ')}`)
   // Bloody Tear's (fixed) slot now hosts the union; Vento Sacro has no slot of its own
@@ -344,9 +388,9 @@ await step('turning DLC off hides its items, turning all on restores them', asyn
 console.log('\nFlow 4 — community strategies')
 await step('strategy screen lists the cards and every card is verified', async () => {
   await clickText(page, '.topnav-btn', 'Strategies')
-  assert.equal(await count(page, '.strategy-card'), 14)
+  assert.equal(await count(page, '.strategy-card'), 26)
   const checks = await text(page, '.strategy-check')
-  assert.equal(checks.length, 14)
+  assert.equal(checks.length, 26)
   assert.ok(checks.every((c) => /items verified/.test(c)), `unverified: ${checks.filter((c) => !/verified/.test(c)).join(' | ')}`)
 })
 
@@ -372,8 +416,8 @@ await step('loading a union-heavy strategy fills the planner with all its final 
 await step('loading a base-game beginner strategy works end to end', async () => {
   await clickText(page, '.topnav-btn', 'Strategies')
   await clickText(page, '.chip-filter', 'Evolution rush')
-  assert.equal(await count(page, '.strategy-card'), 1)
-  await clickText(page, '.strategy-card .btn-gold', 'Load build')
+  assert.ok((await count(page, '.strategy-card')) >= 1)
+  await clickInCard(page, '.strategy-card', 'Full-House Evolution Kit', '.btn-gold')
   await sleep(300)
   const ready = await readyNames(page)
   assert.equal(ready.length, 6, `ready: ${ready.join(', ')}`)
@@ -393,7 +437,7 @@ await step('the “Only my DLC” filter respects the DLC toggles', async () => 
   await sleep(200)
   await clickText(page, '.filter-toggle', 'Only my DLC')
   const cards = await count(page, '.strategy-card')
-  assert.ok(cards >= 3 && cards < 14, `only-DLC strategies: ${cards}`)
+  assert.ok(cards >= 3 && cards < 26, `only-DLC strategies: ${cards}`)
   await clickText(page, '.filter-toggle', 'Only my DLC')
   await clickText(page, '.dlc-btn', 'DLC')
   await sleep(200)
@@ -450,6 +494,84 @@ await step('Biggus Discus stage adds its shop pickups and hidden relics as free 
 })
 
 await page.close()
+
+/* ------------------------------------------------------------------ flow 6: run set-up & limits */
+console.log('\nFlow 6 — run set-up (co-op, Inverse Mode) and limit breakdowns')
+const limitsPage = await newPage('#c=antonio&w=knife,axe,garlic,cross,water&p=health,might&a=arcana1')
+await step('co-op party size reduces weapon and passive slots and explains it on hover', async () => {
+  assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 6)
+  await clickText(limitsPage, '.run-btn', 'Run:')
+  await clickText(limitsPage, '.seg-btn', '3 players')
+  await limitsPage.keyboard.press('Escape')
+  await sleep(200)
+  assert.match((await text(limitsPage, '.run-btn'))[0], /Run: 3 players/)
+  assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 3, '3-player co-op shows 3 weapon boxes')
+  assert.equal(await count(limitsPage, '.passive-grid .pslot'), 3, '3-player co-op shows 3 passive boxes')
+  // Whip + Knife + Axe survive, Garlic/Cross/Santa Water are dropped
+  const slots = await slotNames(limitsPage)
+  assert.ok(slots.length <= 3, `slots after co-op clamp: ${slots.join(', ')}`)
+  // the counter explains the reduced limit
+  const countHandle = await limitsPage.evaluateHandle(() => [...document.querySelectorAll('.bp-count')][1])
+  await countHandle.asElement().hover()
+  await sleep(450)
+  const tip = (await text(limitsPage, '.tooltip'))[0]
+  assert.match(tip, /Co-op · 3 players/)
+  assert.match(tip, /3 passive slots instead of 6/)
+  await limitsPage.mouse.move(5, 5)
+  await sleep(200)
+})
+
+await step('Inverse Mode adds an Arcana pick and shows as a green run state', async () => {
+  await clickText(limitsPage, '.run-btn', 'Run:')
+  await clickText(limitsPage, '.run-toggle', 'Inverse Mode')
+  assert.match((await text(limitsPage, '.run-btn'))[0], /3 players · Inverse/)
+  await limitsPage.keyboard.press('Escape')
+  await sleep(200)
+  assert.equal(await count(limitsPage, '.arcana-grid .aslot:not(.is-builtin)'), 4, '3 base picks + 1 Inverse pick = 4 Arcana boxes')
+  await clickText(limitsPage, '.run-btn', 'Run:')
+  await clickText(limitsPage, '.seg-btn', 'Solo')
+  await clickText(limitsPage, '.run-toggle', 'Inverse Mode')
+  await limitsPage.keyboard.press('Escape')
+  await sleep(200)
+  assert.equal(await count(limitsPage, '.weapon-grid .wslot'), 6)
+  assert.equal(await count(limitsPage, '.arcana-grid .aslot:not(.is-builtin)'), 3)
+})
+
+await step('Engineer Gino shows a 9-slot passive bar with a +3 badge and an explanation', async () => {
+  await clickText(limitsPage, '.bp-foot .btn-ghost', 'Clear build')
+  await clickText(limitsPage, '.picker-tab', 'Characters')
+  await typeInto(limitsPage, '.picker-tools input', 'Engineer Gino')
+  await clickTile(limitsPage, 'Engineer Gino')
+  assert.equal(await count(limitsPage, '.passive-grid .pslot'), 9, 'Engineer Gino gets 9 passive boxes')
+  const counts = await text(limitsPage, '.bp-count')
+  assert.match(counts[1], /0\/9/)
+  assert.match(counts[1], /\+3/)
+  const countHandle = await limitsPage.evaluateHandle(() => [...document.querySelectorAll('.bp-count')][1])
+  await countHandle.asElement().hover()
+  await sleep(450)
+  const tip = (await text(limitsPage, '.tooltip'))[0]
+  assert.match(tip, /Engineer Gino/)
+  assert.match(tip, /levels 2, 12 and 22/)
+  assert.match(tip, /Base passive slots/)
+  await limitsPage.mouse.move(5, 5)
+})
+
+await step('Chaos collapses 21 built-in Arcanas into one tile and only leaves 1 pick', async () => {
+  await clickText(limitsPage, '.bp-foot .btn-ghost', 'Clear build')
+  await typeInto(limitsPage, '.picker-tools input', 'Chaos')
+  await clickTile(limitsPage, 'Chaos')
+  await clickText(limitsPage, '.picker-tab', 'Weapons')
+  assert.equal(await count(limitsPage, '.aslot.is-builtin'), 1, 'built-in Arcanas are summarised in one tile')
+  assert.match((await text(limitsPage, '.aslot.is-builtin .aslot-name'))[0], /21 built-in/)
+  const counts = await text(limitsPage, '.bp-count')
+  assert.match(counts[2], /0\/1/)
+  assert.match(counts[2], /\+21 built-in/)
+  assert.deepEqual(await slotNames(limitsPage), ['Infinite Corridor'])
+  // built-in Arcanas still count for boosts
+  assert.ok((await text(limitsPage, '.syn-arcana .syn-title')).includes('XII - Out of Bounds'), 'built-in Arcana boost rows are shown')
+})
+
+await limitsPage.close()
 
 /* ------------------------------------------------------------------ wrap up */
 console.log(`\n${checks} checks passed, ${failures} failed`)

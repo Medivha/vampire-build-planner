@@ -32,7 +32,9 @@ function assess(index: DatasetIndex, strategy: Strategy): StrategyEntry {
   let satisfied = 0
   for (const weapon of strategy.weapons) {
     total++
-    if (evaluation.available.has(weapon.id)) satisfied++
+    /* A listed weapon counts when it is owned normally, or is one of Santa's hidden evolutions. */
+    /* A listed weapon counts when it is owned normally, or is one of Santa's hidden evolutions. */
+    if (evaluation.available.has(weapon.id) || evaluation.hiddenForms.includes(weapon.id)) satisfied++
     else missing.push(index.byId.get(weapon.id)?.name ?? weapon.id)
   }
   for (const passive of strategy.passives) {

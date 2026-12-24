@@ -1,26 +1,28 @@
 /* The rules engine: pure functions that turn a BuildState into everything the UI shows.
  *
  * Core ideas
- *  - The build only stores what the player picked: character, base weapons, passives, arcanas, stage.
- *  - Everything the player gets for free is derived: starting items, hidden weapons, stage
- *    pickups + hidden stage relics, and the results of completed recipes.
+ *  - The build only stores what the player picked: character, base weapons, passives, arcanas,
+ *    stage, and two run options (party size, Inverse Mode).
+ *  - Everything the player gets for free is derived: starting items, stage pickups + hidden
+ *    stage relics, built-in Arcanas, and the results of completed recipes.
+ *  - Hidden weapons / gift passives (character freeItems) are shown as "free extras" but never
+ *    feed recipes: hidden copies cannot be evolved or united into the real thing.
  *  - A recipe is "ready" when all its ingredient weapons and passives are available and its
  *    optional character requirement matches. Results feed back into the pool, so chains such
  *    as Whip -> Bloody Tear -> Fuwalafuwaloo resolve without special cases.
  *  - Ready unions merge their ingredient weapons into the first ingredient's slot and free the rest.
+ *  - Slot / pick limits come from limits.ts (co-op, Perkeo, Engineer Gino, Congregation,
+ *    Amimic Valkyrie, Queen Sigma, Nathan Graves, Chaos, Inverse Mode, Moonlight Bolero,
+ *    Eudaimonia Machine …).
+ *  - Alucard Shield (gift) takes one weapon slot; Santa Ladonna's hidden evolutions free three.
  */
 import type { BuildState, Item, Recipe } from './types'
 import type { DatasetIndex } from './dataset'
+import { computeLimitsWith, type Limits } from './limits'
 
-export const WEAPON_SLOTS = 6
-export const PASSIVE_SLOTS = 6
-export const ARCANA_SLOTS = 3
-
-/** Characters that change the slot budget. */
-const CHARACTER_ARCANA_SLOTS: Record<string, number> = { sigma: 5, avatar: 4 }
-const CHARACTER_PASSIVE_SLOTS: Record<string, number> = { perkeo: 100 }
-/** darkana6 = VI - Moonlight Bolero: every dark chest can raise the Arcana limit, so the planner stops capping. */
-const UNLIMITED_ARCANA_DARKANA = 'darkana6'
+export const WEAPON_KINDS = new Set<Item['kind']>(['weapon', 'evolution', 'union', 'gift', 'morph'])
+const SANTA_TRIO = ['water', 'bible', 'cross'] as const
+const SANTA_HIDDEN_FORMS = ['water_', 'bible_', 'cross_'] as const
 
 export type AvailabilitySource = 'slot' | 'character' | 'stage' | 'derived'
 
@@ -66,6 +68,8 @@ export interface WeaponSlotView {
   fixed: boolean
   /** Base weapon ids merged into this slot's recipe (union ingredients, excluding the base). */
   mergedFrom: string[]
+  /** True for a gift that occupies a weapon slot (Alucard Shield). */
+  gift?: boolean
 }
 
 export interface PassiveSlotView {
@@ -112,6 +116,12 @@ export interface Evaluation {
   fixedArcanaIds: string[]
   /** Picked passives that don't use a slot (gift passives such as Amimic). */
   freePassiveIds: string[]
+  /** Everything shown in "free extras": hidden weapons, built-in gift passives, picked no-slot passives. */
+  freeExtraIds: string[]
+  /** Weapons gained without a slot by a special rule (Santa Ladonna's hidden evolutions). */
+  hiddenForms: string[]
+  /** Where each limit comes from (co-op, characters, items, modes…). */
+  limits: Limits
   maxWeaponSlots: number
   maxPassiveSlots: number
   maxArcanas: number
@@ -119,10 +129,13 @@ export interface Evaluation {
   freeWeaponSlots: number
   usedPassiveSlots: number
   freePassiveSlots: number
+  /** Arcana picks used (built-in Arcanas never count). */
   usedArcanas: number
   freeArcanas: number
   /** Weapons merged away by ready unions: base weapon id → union result id. */
   mergedWeapons: Map<string, { into: string; anchorBaseId: string }>
+  /** Slots freed by unions and hidden evolutions. */
+  freedWeaponSlots: number
   stagePickups: Item[]
   arcanaBoosts: ArcanaBoostView[]
   insights: Insight[]
@@ -156,22 +169,39 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
 
   const starts = character?.starts ?? []
   const freeItems = character?.freeItems ?? []
+  const kindOf = (id: string) => byId.get(id)?.kind
 
-  const fixedWeaponIds = uniqueValid(index, starts, 'weapon')
-  const fixedPassiveIds = uniqueValid(index, starts, 'passive')
-  const fixedArcanaIds = [...new Set([...starts, ...freeItems].filter((id) => byId.get(id)?.kind === 'arcana'))]
+  /* ---------- character starting kit (fixed map: build -> derived) ---------- */
+
+  const fixedWeaponIds: string[] = []
+  const fixedPassiveIds: string[] = []
+  for (const id of starts) {
+    const kind = kindOf(id)
+    if (kind && WEAPON_KINDS.has(kind)) {
+      /* Leda starts with Holy Wand, Megalo Sargon with Fire Stall: evolved/union starters are valid fixed slots. */
+      if (!fixedWeaponIds.includes(id)) fixedWeaponIds.push(id)
+    } else if (kind === 'passive' && !fixedPassiveIds.includes(id)) {
+      fixedPassiveIds.push(id)
+    }
+  }
+  /* Built-in Arcanas (Avatar XIX, the Ode to Castlevania cast, Chaos, Nathan Graves…) never use a pick. */
+  const fixedArcanaIds = [...new Set([...starts, ...freeItems].filter((id) => kindOf(id) === 'arcana'))]
+  /* Hidden weapons & gift passives from freeItems: shown as free extras, never fed into recipes. */
+  const characterFreeExtras = freeItems.filter((id) => {
+    const kind = kindOf(id)
+    return kind === 'weapon' || kind === 'passive'
+  })
 
   const pickedWeapons = uniqueValid(index, build.weapons, 'weapon').filter((id) => !fixedWeaponIds.includes(id))
   const pickedPassives = uniqueValid(index, build.passives, 'passive').filter((id) => !fixedPassiveIds.includes(id))
-  /* Gift passives (Amimic family) never occupy a slot. */
+  /* Passives that never use one of the limited slots: gift passives, Mini Crewmates, Weapon Power-Up. */
   const slottedPassives = pickedPassives.filter((id) => !byId.get(id)?.noSlot)
   const pickedFreePassives = pickedPassives.filter((id) => Boolean(byId.get(id)?.noSlot))
-  /* Character-granted gift passives (Cannone Ladonna's Amimic Apollo) are free extras too. */
-  const characterFreePassives = freeItems.filter((id) => byId.get(id)?.kind === 'passive')
-  const freePassiveIds = [...new Set([...characterFreePassives, ...pickedFreePassives])]
   const pickedArcanas = uniqueValid(index, build.arcanas, 'arcana').filter((id) => !fixedArcanaIds.includes(id))
+  const freePassiveIds = [...pickedFreePassives]
+  const freeExtraIds = [...new Set([...characterFreeExtras, ...pickedFreePassives])]
 
-  /* ---------- what the build can use ---------- */
+  /* ---------- what the build owns before recipe results ---------- */
 
   const available = new Map<string, Availability>()
   const addAvailable = (ids: string[], source: AvailabilitySource) => {
@@ -180,9 +210,23 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
   addAvailable(pickedWeapons, 'slot')
   addAvailable(slottedPassives, 'slot')
   addAvailable(pickedFreePassives, 'slot')
-  addAvailable(starts, 'character')
-  addAvailable(freeItems, 'character')
+  addAvailable([...fixedWeaponIds, ...fixedPassiveIds], 'character')
   addAvailable(stage?.pickups ?? [], 'stage')
+
+  /* ---------- slot & pick limits (see limits.ts) ---------- */
+
+  const activeArcanaIds = new Set([...fixedArcanaIds, ...pickedArcanas])
+
+  const limits = computeLimitsWith({
+    characterId: build.characterId,
+    stageId: build.stageId,
+    players: build.players,
+    inverse: build.inverse,
+    owns: (id) => available.has(id) || activeArcanaIds.has(id),
+  })
+  const maxWeaponSlots = limits.weapons.total
+  const maxPassiveSlots = limits.passives.total
+  const maxArcanas = limits.arcanas.total
 
   const stagePickups = (stage?.pickups ?? []).map((id) => byId.get(id)).filter((it): it is Item => Boolean(it))
 
@@ -246,7 +290,7 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
     }
   }
 
-  const weaponSlots: WeaponSlotView[] = allBases
+  let baseSlots: WeaponSlotView[] = allBases
     .filter((base) => !mergedWeapons.has(base))
     .map((base) => {
       const chain = chains.get(base) ?? [base]
@@ -261,15 +305,34 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
       return { baseId: base, chain, resultId, fixed: fixedWeaponIds.includes(base), mergedFrom }
     })
 
+  /* Santa Ladonna's hidden evolutions: Santa Water + King Bible + Cross all drafted and none
+     evolved yet → at level 8+ they vanish and become hidden La Borra / Unholy Vespers / Heaven
+     Sword, freeing 3 weapon slots. Hidden forms can't be united, so they never feed recipes. */
+  let hiddenForms: string[] = []
+  let santaFreed = 0
+  if (character?.id === 'santa') {
+    const trioTaken = SANTA_TRIO.every((id) => baseSlots.some((slot) => slot.baseId === id) && (chains.get(id)?.length ?? 0) === 1)
+    if (trioTaken) {
+      baseSlots = baseSlots.filter((slot) => !(SANTA_TRIO as readonly string[]).includes(slot.baseId))
+      hiddenForms = [...SANTA_HIDDEN_FORMS]
+      santaFreed = SANTA_TRIO.length
+    }
+  }
+
+  /* Alucard Shield is the one gift that occupies a weapon slot — and it absorbs every other
+     evolved weapon as a hidden weapon, freeing their slots. Because that absorption changes
+     the whole load-out, the planner does not add a slot for it; it explains the rule instead
+     (see the insight below) so builds are not silently rearranged. */
+  const shieldReady = readyIds.has('alucardshield')
+  const weaponSlots: WeaponSlotView[] = [...baseSlots]
+
   const usedWeaponSlots = weaponSlots.length
-  const freeWeaponSlots = Math.max(0, WEAPON_SLOTS - usedWeaponSlots)
+  const freeWeaponSlots = Math.max(0, maxWeaponSlots - usedWeaponSlots)
+  const freedWeaponSlots = mergedWeapons.size + santaFreed
 
   /* ---------- passives ---------- */
 
   const passiveSlotIds = [...fixedPassiveIds, ...slottedPassives]
-  let maxPassiveSlots = CHARACTER_PASSIVE_SLOTS[character?.id ?? ''] ?? PASSIVE_SLOTS
-  /* Amimic Valkyrie carries up to three extra passive slots once enough gold has been collected. */
-  if (available.has('amimicvalkyrie')) maxPassiveSlots += 3
   const usedPassiveSlots = passiveSlotIds.length
   const freePassiveSlots = Math.max(0, maxPassiveSlots - usedPassiveSlots)
   const passiveSlots: PassiveSlotView[] = passiveSlotIds.map((id) => ({
@@ -279,17 +342,17 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
 
   /* ---------- arcanas ---------- */
 
-  const arcanaIds = [...fixedArcanaIds, ...pickedArcanas]
-  let maxArcanas = CHARACTER_ARCANA_SLOTS[character?.id ?? ''] ?? ARCANA_SLOTS
-  if (arcanaIds.includes(UNLIMITED_ARCANA_DARKANA)) maxArcanas = 99
-  const usedArcanas = arcanaIds.length
+  const arcanaSlots: ArcanaSlotView[] = [
+    ...fixedArcanaIds.map((id) => ({ id, fixed: true })),
+    ...pickedArcanas.map((id) => ({ id, fixed: false })),
+  ]
+  const usedArcanas = pickedArcanas.length
   const freeArcanas = Math.max(0, maxArcanas - usedArcanas)
-  const arcanaSlots: ArcanaSlotView[] = arcanaIds.map((id) => ({ id, fixed: fixedArcanaIds.includes(id) }))
 
-  const arcanaBoosts: ArcanaBoostView[] = arcanaIds
-    .map((arcanaId) => ({
-      arcanaId,
-      boostedIds: (byId.get(arcanaId)?.boosts ?? []).filter((id) => available.has(id)),
+  const arcanaBoosts: ArcanaBoostView[] = arcanaSlots
+    .map((slot) => ({
+      arcanaId: slot.id,
+      boostedIds: (byId.get(slot.id)?.boosts ?? []).filter((id) => available.has(id)),
     }))
     .filter((entry) => entry.boostedIds.length > 0)
 
@@ -298,13 +361,12 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
   const statusByResult = new Map<string, RecipeStatus>()
   const nextSteps: RecipeStatus[] = []
   const passiveLinks: RecipeStatus[] = []
-  const maxLevelSet = (recipe: Recipe) => new Set(recipe.maxLevelPassives)
 
   const recipeOrder = new Map<string, number>()
   recipes.forEach((r, i) => recipeOrder.set(r.resultId, i))
 
   for (const recipe of recipes) {
-    const maxSet = maxLevelSet(recipe)
+    const maxSet = new Set(recipe.maxLevelPassives)
     const ingredients: IngredientView[] = [
       ...recipe.weapons.map<IngredientView>((itemId) => ({
         itemId,
@@ -351,6 +413,8 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
 
     if (status !== 'partial') continue
     if (needsCharacter) continue // shown via the recipe's own tooltip; nothing to suggest until the character matches
+    /* Santa Ladonna's trio is replaced by hidden evolutions at level 8+ — do not chase their normal recipes. */
+    if (santaFreed > 0 && (SANTA_HIDDEN_FORMS as readonly string[]).includes(recipe.resultId)) continue
 
     const hasPresentWeapon = recipe.weapons.some((id) => available.has(id))
     if (hasPresentWeapon) {
@@ -385,6 +449,15 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
 
   const insights: Insight[] = []
 
+  /* Active limit modifiers: explain where the extra (or reduced) slots / picks come from. */
+  for (const breakdown of [limits.weapons, limits.passives, limits.arcanas]) {
+    for (const part of breakdown.parts) {
+      if (part.kind === 'base') continue
+      insights.push({ tone: 'info', text: part.detail, itemIds: part.itemId ? [part.itemId] : undefined })
+    }
+  }
+  for (const note of limits.notes) insights.push({ tone: 'info', text: note })
+
   for (const recipe of readyUnions) {
     const merged = mergedByResult.get(recipe.resultId) ?? []
     if (merged.length > 0) {
@@ -397,12 +470,28 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
     }
   }
 
+  if (santaFreed > 0) {
+    insights.push({
+      tone: 'good',
+      text: `Santa Ladonna's hidden evolutions: at level 8+ Santa Water, King Bible and Cross become hidden La Borra, Unholy Vespers and Heaven Sword — they leave your weapon slots and free ${santaFreed} slots (hidden forms cannot be united).`,
+      itemIds: hiddenForms,
+    })
+  }
+
+  if (shieldReady) {
+    insights.push({
+      tone: 'info',
+      text: 'Alucard Shield (gift) is ready: in game it uses one weapon slot and absorbs your other evolved weapons as hidden weapons, freeing their slots. That absorption is not simulated here.',
+      itemIds: ['alucardshield'],
+    })
+  }
+
   for (const view of ready) {
-    if (view.recipe.kind === 'gift') {
+    if (view.recipe.kind === 'gift' && view.recipe.resultId !== 'alucardshield') {
       const result = byId.get(view.recipe.resultId)
       insights.push({
         tone: 'good',
-        text: `${result?.name ?? view.recipe.resultId} is a gift: it is added without consuming ${itemName(index, view.recipe.weapons[0] ?? '')}.`,
+        text: `${result?.name ?? view.recipe.resultId} is a gift: it is added without consuming ${itemName(index, view.recipe.weapons[0] ?? '')} and takes no weapon slot.`,
         itemIds: [view.recipe.resultId, ...view.recipe.weapons],
       })
     }
@@ -434,7 +523,7 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
   if (freeWeaponSlots === 0) {
     insights.push({
       tone: 'info',
-      text: 'All 6 weapon slots are in use.',
+      text: `All ${maxWeaponSlots} weapon slots are in use.`,
     })
   }
 
@@ -455,7 +544,10 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
     fixedPassiveIds,
     fixedArcanaIds,
     freePassiveIds,
-    maxWeaponSlots: WEAPON_SLOTS,
+    freeExtraIds,
+    hiddenForms,
+    limits,
+    maxWeaponSlots,
     maxPassiveSlots,
     maxArcanas,
     usedWeaponSlots,
@@ -465,6 +557,7 @@ export function evaluate(index: DatasetIndex, build: BuildState): Evaluation {
     usedArcanas,
     freeArcanas,
     mergedWeapons,
+    freedWeaponSlots,
     stagePickups,
     arcanaBoosts,
     insights,
@@ -506,6 +599,7 @@ function planCompletion(
       return
     }
     if (item.kind === 'weapon') {
+      /* Passives without a slot (Mini Crewmates, Weapon Power-Up, gift passives) never need free slots. */
       addWeapons.push(itemId)
       return
     }
@@ -530,19 +624,18 @@ function planCompletion(
   for (const id of missingWeapons) addMissing(id)
   for (const id of missingPassives) addMissing(id)
 
+  const slottedAdds = addPassives.filter((id) => !byId.get(id)?.noSlot)
   if (!reason && addWeapons.length > freeWeaponSlots) {
     reason = `Needs ${addWeapons.length} free weapon slot${addWeapons.length > 1 ? 's' : ''} — ${freeWeaponSlots} left`
   }
-  if (!reason && addPassives.length > freePassiveSlots) {
-    reason = `Needs ${addPassives.length} free passive slot${addPassives.length > 1 ? 's' : ''} — ${freePassiveSlots} left`
+  if (!reason && slottedAdds.length > freePassiveSlots) {
+    reason = `Needs ${slottedAdds.length} free passive slot${slottedAdds.length > 1 ? 's' : ''} — ${freePassiveSlots} left`
   }
 
   return { possible: !reason, addWeapons, addPassives, reason }
 }
 
 /* ---------- small helpers used by the UI ---------- */
-
-export type RecipeRelation = 'ready' | 'partial' | 'idle'
 
 export function recipeGlyph(kind: Recipe['kind']): string {
   switch (kind) {

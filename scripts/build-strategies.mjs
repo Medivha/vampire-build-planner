@@ -10,7 +10,14 @@ import { fileURLToPath } from 'node:url'
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8'))
 const dataset = readJson('src/data/dataset.json')
-const source = readJson('research/strategies.json')
+/* The original 14 strategies plus the follow-up batch (12 more) when present. */
+const sourceFiles = ['research/strategies.json', 'research/strategies-extra.json'].filter((rel) => fs.existsSync(path.join(root, rel)))
+const batches = sourceFiles.map((rel) => readJson(rel))
+const source = {
+  researchedAt: batches[0]?.researchedAt,
+  gamePatch: batches[0]?.gamePatch,
+  strategies: batches.flatMap((batch) => batch.strategies ?? []),
+}
 const aliases = readJson('data-src/name-aliases.json')
 
 const norm = (s) =>

@@ -139,6 +139,10 @@ export function SynergyPanel() {
   const nextVisible = showAllNext ? evaluation.nextSteps : evaluation.nextSteps.slice(0, 6)
   const linksVisible = showAllLinks ? evaluation.passiveLinks : evaluation.passiveLinks.slice(0, 4)
   const hasAnything = evaluation.ready.length + evaluation.nextSteps.length + evaluation.passiveLinks.length + evaluation.arcanaSlots.length + evaluation.insights.length > 0
+  /* Picked Arcanas always get a row (so an unboosted pick is visible); built-in ones only when they boost something. */
+  const boostedArcanaIds = new Set(evaluation.arcanaBoosts.map((entry) => entry.arcanaId))
+  const arcanaRows = evaluation.arcanaSlots.filter((slot) => !slot.fixed || boostedArcanaIds.has(slot.id))
+  const silentBuiltIn = evaluation.arcanaSlots.filter((slot) => slot.fixed && !boostedArcanaIds.has(slot.id)).length
 
   return (
     <aside className="panel synergy-panel" aria-label="Synergy">
@@ -218,11 +222,12 @@ export function SynergyPanel() {
               </Section>
             ) : null}
 
-            {evaluation.arcanaSlots.length > 0 ? (
-              <Section title="Arcana boosts" count={evaluation.arcanaSlots.length} icon="cards" tone="violet">
-                {evaluation.arcanaSlots.map((slot) => (
+            {arcanaRows.length > 0 ? (
+              <Section title="Arcana boosts" count={evaluation.arcanaBoosts.length} icon="cards" tone="violet">
+                {arcanaRows.map((slot) => (
                   <ArcanaBoostRow key={slot.id} arcanaId={slot.id} />
                 ))}
+                {silentBuiltIn > 0 ? <p className="syn-section-note">{silentBuiltIn} built-in Arcana{silentBuiltIn > 1 ? 's' : ''} empower nothing in this build yet.</p> : null}
               </Section>
             ) : null}
 

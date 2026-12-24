@@ -12,6 +12,8 @@ export function encodeBuild(build: BuildState): string {
   if (build.passives.length) params.set('p', build.passives.join(','))
   if (build.arcanas.length) params.set('a', build.arcanas.join(','))
   if (build.stageId) params.set('s', build.stageId)
+  if (build.players && build.players > 1) params.set('pl', String(build.players))
+  if (build.inverse) params.set('inv', '1')
   return params.toString()
 }
 
@@ -45,6 +47,10 @@ export function sanitizeBuild(index: DatasetIndex, raw: unknown): BuildState {
     if (kindOf(id) !== 'arcana' || out.arcanas.includes(id)) continue
     out.arcanas.push(id)
   }
+  /* Run options: party size (co-op) and Inverse Mode. */
+  const players = Number(data.players)
+  if (players === 2 || players === 3 || players === 4) out.players = players
+  if (data.inverse === true || data.inverse === '1' || data.inverse === 'true') out.inverse = true
   return out
 }
 
@@ -52,13 +58,15 @@ export function decodeBuild(index: DatasetIndex, hash: string): BuildState | nul
   const text = hash.replace(/^#/, '')
   if (!text) return null
   const params = new URLSearchParams(text)
-  if (!['c', 'w', 'p', 'a', 's'].some((key) => params.has(key))) return null
+  if (!['c', 'w', 'p', 'a', 's', 'pl', 'inv'].some((key) => params.has(key))) return null
   return sanitizeBuild(index, {
     characterId: params.get('c') ?? undefined,
     stageId: params.get('s') ?? undefined,
     weapons: params.get('w') ?? '',
     passives: params.get('p') ?? '',
     arcanas: params.get('a') ?? '',
+    players: params.get('pl') ?? undefined,
+    inverse: params.get('inv') ?? undefined,
   })
 }
 
@@ -68,7 +76,7 @@ export function buildShareUrl(build: BuildState): string {
 }
 
 export function buildHasContent(build: BuildState): boolean {
-  return Boolean(build.characterId || build.stageId || build.weapons.length || build.passives.length || build.arcanas.length)
+  return Boolean(build.characterId || build.stageId || build.weapons.length || build.passives.length || build.arcanas.length || (build.players && build.players > 1) || build.inverse)
 }
 
 /** Every DLC a build draws from (ignores the free base game). */

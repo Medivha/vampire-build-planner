@@ -1,12 +1,18 @@
-/* Left column: the build itself — character, weapon slots, passive slots, arcanas, stage. */
+/* Left column: the build itself — character, weapon slots, passive slots, arcanas, stage.
+ * Counts are hoverable: every limit explains where its number comes from (co-op, character,
+ * items, modes) via <LimitCard>. */
+import type { ReactNode } from 'react'
 import { useApp } from '../../state/AppState'
 import { HoverCard } from '../../components/HoverCard'
 import { Sprite } from '../../components/Sprite'
 import { ItemCard, ItemChip } from '../../components/ItemCard'
 import { DlcChip } from '../../components/ItemBits'
 import { Icon } from '../../components/icons'
-import { itemName, type ArcanaSlotView, type Evaluation, type PassiveSlotView, type WeaponSlotView } from '../../lib/engine'
+import { LimitCard } from '../../components/LimitCard'
+import { RuleTip } from '../../components/RuleTip'
+import { WEAPON_KINDS, itemName, type ArcanaSlotView, type Evaluation, type PassiveSlotView, type WeaponSlotView } from '../../lib/engine'
 import type { DatasetIndex } from '../../lib/dataset'
+import type { LimitBreakdown } from '../../lib/limits'
 import type { Item } from '../../lib/types'
 
 function SlotHint({ slot, evaluation, index }: { slot: WeaponSlotView; evaluation: Evaluation; index: DatasetIndex }) {
@@ -14,11 +20,15 @@ function SlotHint({ slot, evaluation, index }: { slot: WeaponSlotView; evaluatio
   const candidates = evaluation.nextSteps.filter((s) => s.recipe.weapons.includes(current))
   if (candidates.length === 0) return <span className="wslot-sub">&nbsp;</span>
   const best = candidates[0]
-  const missing = best.ingredients.filter((i) => !i.present).map((i) => itemName(index, i.itemId))
+  const missing = best.ingredients.filter((i) => !i.present)
   const target = itemName(index, best.recipe.resultId)
+  const first = missing[0]
+  if (!first) return <span className="wslot-sub">&nbsp;</span>
+  const firstLabel = `${itemName(index, first.itemId)}${first.maxLevel ? ' (max)' : ''}`
   return (
-    <span className="wslot-sub wslot-hint" title={`${target}: needs ${missing.join(', ')}`}>
-      → {target}: +{missing.join(', ')}
+    <span className="wslot-sub wslot-hint" title={`Evolves into ${target} — still needs ${missing.map((i) => itemName(index, i.itemId)).join(' + ')}`}>
+      + {firstLabel}
+      {missing.length > 1 ? ` +${missing.length - 1}` : ''}
     </span>
   )
 }
@@ -31,7 +41,12 @@ function SlotCard({ slot }: { slot: WeaponSlotView }) {
   return (
     <div className="slot-card">
       <ItemCard item={shown} />
-      {slot.resultId ? <p className="slot-card-note">Drafted as: {sources.join(' + ')}{slot.chain.length > 2 ? ` (via ${slot.chain.slice(1, -1).map((id) => itemName(index, id)).join(' → ')})` : ''}</p> : null}
+      {slot.resultId ? (
+        <p className="slot-card-note">
+          Drafted as: {sources.join(' + ')}
+          {slot.chain.length > 2 ? ` (via ${slot.chain.slice(1, -1).map((id) => itemName(index, id)).join(' → ')})` : ''}
+        </p>
+      ) : null}
       {slot.fixed ? <p className="slot-card-note">Locked in by {evaluation.character?.name ?? 'the character'}.</p> : null}
       <p className="slot-card-note slot-card-hint">Click the × on the slot to remove it from the build.</p>
     </div>
@@ -145,7 +160,7 @@ function ArcanaSlot({ slot }: { slot?: ArcanaSlotView }) {
           </span>
         ) : null}
         {slot.fixed ? (
-          <span className="aslot-lock" title="Built into the character">
+          <span className="aslot-lock" title="Built into the character — never uses a pick">
             <Icon name="lock" size={9} />
           </span>
         ) : (
@@ -158,20 +173,87 @@ function ArcanaSlot({ slot }: { slot?: ArcanaSlotView }) {
   )
 }
 
+/** Chaos & co. start with many Arcanas active: collapse them into one summary tile. */
+function BuiltInArcanas({ ids }: { ids: string[] }) {
+  const { index } = useApp()
+  const items = ids.map((id) => index.byId.get(id)).filter((item): item is Item => Boolean(item))
+  const first = items[0]
+  if (!first) return null
+  return (
+    <HoverCard
+      className="aslot-anchor"
+      render={() => (
+        <div className="limit-card builtin-card">
+          <div className="limit-head">
+            <span className="limit-title">Built-in Arcanas</span>
+            <span className="limit-total">{ids.length}</span>
+          </div>
+          <p className="builtin-note">Always active for this character — they never use one of your Arcana picks, and their boosts count.</p>
+          <div className="chip-row">
+            {items.map((item) => (
+              <ItemChip key={item.id} id={item.id} state="info" size={16} />
+            ))}
+          </div>
+        </div>
+      )}
+    >
+      <div className="aslot is-fixed is-builtin">
+        <span className="aslot-art">
+          <Sprite item={first} size={34} mode="natural" />
+        </span>
+        <span className="aslot-name">{ids.length} built-in</span>
+        <span className="aslot-boost" title={`${ids.length} built-in Arcanas`}>
+          ×{ids.length}
+        </span>
+        <span className="aslot-lock" title="Built into the character — never uses a pick">
+          <Icon name="lock" size={9} />
+        </span>
+      </div>
+    </HoverCard>
+  )
+}
+
+/** Used / max counter that opens a LimitCard explaining every part of the limit. */
+function LimitCount({ title, unit, used, max, breakdown, unlimited, children }: { title: string; unit: string; used: number; max: number; breakdown: LimitBreakdown; unlimited?: boolean; children?: ReactNode }) {
+  const mod = unlimited ? Infinity : breakdown.total - breakdown.base
+  return (
+    <HoverCard className="bp-count-anchor" delay={80} render={() => <LimitCard title={title} breakdown={breakdown} unit={unit} />}>
+      <button type="button" className="bp-count" aria-label={`${title}: ${used} of ${unlimited ? 'unlimited' : max}. Hover for details.`}>
+        <b>{used}</b>/{unlimited ? '∞' : max}
+        {children}
+        {mod !== 0 ? <em className={`bp-mod ${mod > 0 || unlimited ? 'is-up' : 'is-down'}`}>{unlimited ? 'no cap' : `${mod > 0 ? '+' : ''}${mod}`}</em> : null}
+      </button>
+    </HoverCard>
+  )
+}
+
 export function BuildPanel() {
   const { index, evaluation, act, setPickerTab, pickerTab } = useApp()
-  const { character, stage } = evaluation
+  const { character, stage, limits } = evaluation
 
   const weaponSlots: Array<WeaponSlotView | undefined> = [...evaluation.weaponSlots]
-  while (weaponSlots.length < evaluation.maxWeaponSlots) weaponSlots.push(undefined)
+  const weaponBoxes = Math.max(evaluation.maxWeaponSlots, weaponSlots.length)
+  while (weaponSlots.length < weaponBoxes) weaponSlots.push(undefined)
   const passiveSlots: Array<PassiveSlotView | undefined> = [...evaluation.passiveSlots]
-  const passiveBoxes = Math.max(evaluation.maxPassiveSlots, passiveSlots.length)
+  /* Perkeo has 100 slots: show at most 10 boxes and summarise the rest. */
+  const passiveBoxes = Math.min(Math.max(evaluation.maxPassiveSlots, passiveSlots.length), Math.max(10, passiveSlots.length))
   while (passiveSlots.length < passiveBoxes) passiveSlots.push(undefined)
-  const arcanaSlots: Array<ArcanaSlotView | undefined> = [...evaluation.arcanaSlots]
-  const arcanaBoxes = Math.max(evaluation.maxArcanas, arcanaSlots.length)
-  while (arcanaSlots.length < arcanaBoxes) arcanaSlots.push(undefined)
+  const passiveBoxesHidden = Math.max(0, evaluation.maxPassiveSlots - passiveBoxes)
 
-  const freed = evaluation.mergedWeapons.size
+  /* ---- arcanas: built-in Arcanas (free) + pick boxes (limited) ---- */
+  const fixedArcanas = evaluation.arcanaSlots.filter((slot) => slot.fixed)
+  const pickedArcanas = evaluation.arcanaSlots.filter((slot) => !slot.fixed)
+  const unlimitedArcanas = Boolean(limits.arcanas.unlimited)
+  const shownPicks = pickedArcanas.slice(0, 6)
+  const hiddenPicks = pickedArcanas.length - shownPicks.length
+  const pickBoxes: Array<ArcanaSlotView | undefined> = [...shownPicks]
+  const targetPicks = unlimitedArcanas ? Math.max(5, pickBoxes.length + 1) : Math.max(evaluation.maxArcanas, pickBoxes.length)
+  while (pickBoxes.length < Math.min(targetPicks, 6)) pickBoxes.push(undefined)
+  const fixedTiles = fixedArcanas.length > 2 ? 1 : fixedArcanas.length
+  const arcanaBoxes = fixedTiles + pickBoxes.length
+  const arcanaCols = Math.max(1, Math.min(arcanaBoxes, 5))
+
+  const freed = evaluation.freedWeaponSlots
 
   return (
     <aside className="panel build-panel" aria-label="Your build">
@@ -217,14 +299,26 @@ export function BuildPanel() {
         {/* ---------------- weapons ---------------- */}
         <section className="bp-section">
           <div className="bp-head">
-            <h3>Weapons</h3>
-            <span className="bp-count">
-              <b>{evaluation.usedWeaponSlots}</b>/{evaluation.maxWeaponSlots}
-              {freed > 0 ? <em>+{freed} freed</em> : null}
-            </span>
+            <h3>
+              Weapons
+              <RuleTip title="How weapon slots work">
+                <p>
+                  You draft up to <b>6 weapons</b> from level-ups. A character’s starting weapon is locked into one of those slots — even when it is already evolved, like Leda’s Holy Wand.
+                </p>
+                <p>
+                  These never use a slot: <b>stage pickups</b>, <b>hidden character weapons</b>, and the result of a <b>union</b> — a union merges several weapons into one slot and frees the rest (shown as “+N freed”).
+                </p>
+                <p>
+                  In <b>co-op / Party Mode</b> each player gets fewer slots: <b>4</b> with 2 players, <b>3</b> with 3, <b>2</b> with 4. Hover the counter to see where its number comes from.
+                </p>
+              </RuleTip>
+            </h3>
+            <LimitCount title="Weapon slots" unit="slots" used={evaluation.usedWeaponSlots} max={evaluation.maxWeaponSlots} breakdown={limits.weapons}>
+              {freed > 0 ? <em className="bp-freed">+{freed} freed</em> : null}
+            </LimitCount>
           </div>
           <div className="weapon-grid">
-            {weaponSlots.slice(0, 6).map((slot, i) => (
+            {weaponSlots.slice(0, weaponBoxes).map((slot, i) => (
               <WeaponSlot key={slot ? `${slot.baseId}-${i}` : `empty-${i}`} slot={slot} position={i + 1} />
             ))}
           </div>
@@ -233,23 +327,37 @@ export function BuildPanel() {
         {/* ---------------- passives ---------------- */}
         <section className="bp-section">
           <div className="bp-head">
-            <h3>Passives</h3>
-            <span className="bp-count">
-              <b>{evaluation.usedPassiveSlots}</b>/{evaluation.maxPassiveSlots}
-            </span>
+            <h3>
+              Passives
+              <RuleTip title="How passive slots work">
+                <p>
+                  You draft up to <b>6 passives</b> from level-ups. <b>Stage pickups</b> and <b>gift passives</b> (marked “no slot”, like the Amimic family, Mini Crewmates and Weapon Power-Up) never use one of those slots.
+                </p>
+                <p>
+                  Some characters raise the limit: <b>Perkeo</b> (100), <b>Engineer Gino</b> (+3 at levels 2, 12, 22), <b>Congregation</b> (+1 for every Revival you own). <b>Amimic Valkyrie</b> adds up to +3 slots.
+                </p>
+                <p>
+                  In <b>co-op / Party Mode</b> each player gets <b>4 / 3 / 2</b> passive slots with 2 / 3 / 4 players (Perkeo ignores this). Hover the counter for the exact breakdown.
+                </p>
+              </RuleTip>
+            </h3>
+            <LimitCount title="Passive slots" unit="slots" used={evaluation.usedPassiveSlots} max={evaluation.maxPassiveSlots} breakdown={limits.passives} />
           </div>
           <div className="passive-grid">
             {passiveSlots.map((slot, i) => (
               <PassiveSlot key={slot ? slot.id : `empty-${i}`} slot={slot} position={i + 1} />
             ))}
           </div>
-          {evaluation.freePassiveIds.length > 0 ? (
+          {passiveBoxesHidden > 0 ? <p className="slots-more">+{passiveBoxesHidden} more passive slot{passiveBoxesHidden > 1 ? 's' : ''} — hover the counter for details</p> : null}
+          {evaluation.freeExtraIds.length > 0 ? (
             <div className="bp-free">
-              <span className="bp-free-label">Gift passives · no slot</span>
+              <span className="bp-free-label">Free extras · no slot used</span>
               <div className="chip-row">
-                {evaluation.freePassiveIds.map((id) => (
-                  <ItemChip key={id} id={id} state="info" tag="no slot" size={16} />
-                ))}
+                {evaluation.freeExtraIds.map((id) => {
+                  const item = index.byId.get(id)
+                  const tag = item && WEAPON_KINDS.has(item.kind) ? 'hidden' : evaluation.freePassiveIds.includes(id) ? 'no slot' : 'free'
+                  return <ItemChip key={id} id={id} state="info" tag={tag} size={16} />
+                })}
               </div>
             </div>
           ) : null}
@@ -258,22 +366,57 @@ export function BuildPanel() {
         {/* ---------------- arcanas ---------------- */}
         <section className="bp-section">
           <div className="bp-head">
-            <h3>Arcanas</h3>
-            <span className="bp-count">
-              <b>{evaluation.usedArcanas}</b>/{evaluation.maxArcanas >= 99 ? '∞' : evaluation.maxArcanas}
-            </span>
+            <h3>
+              Arcanas
+              <RuleTip title="How Arcana picks work">
+                <p>
+                  Normally you pick <b>3 Arcanas</b> per run: one at the start, then one at 11:00 and one at 21:00 from the Arcana bosses.
+                </p>
+                <p>
+                  <b>Inverse Mode</b> adds one more (the Merchant sells it for 20,000 gold). <b>Queen Sigma</b> gets 5 picks, <b>Nathan Graves</b> 5 plus his built-in Awake, <b>Chaos</b> only 1 but starts with 21 built-in Arcanas. Built-in Arcanas never use a pick.
+                </p>
+                <p>
+                  <b>VI - Moonlight Bolero</b> lifts the cap (dark-chest bosses can keep dropping Arcana Chests). <b>Eudaimonia Machine</b> disables Arcanas completely.
+                </p>
+              </RuleTip>
+            </h3>
+            <LimitCount title="Arcana picks" unit="picks" used={evaluation.usedArcanas} max={evaluation.maxArcanas} breakdown={limits.arcanas} unlimited={unlimitedArcanas}>
+              {fixedArcanas.length > 0 ? <em className="bp-builtin">+{fixedArcanas.length} built-in</em> : null}
+            </LimitCount>
           </div>
-          <div className="arcana-grid" style={{ gridTemplateColumns: `repeat(${Math.min(arcanaBoxes, 5)}, minmax(0, 1fr))` }}>
-            {arcanaSlots.slice(0, 5).map((slot, i) => (
-              <ArcanaSlot key={slot ? slot.id : `empty-${i}`} slot={slot} />
-            ))}
-          </div>
+          {evaluation.maxArcanas === 0 && evaluation.arcanaSlots.length === 0 ? (
+            <div className="arcana-off">
+              <Icon name="info" size={13} /> Arcanas are disabled on {stage?.name ?? 'this stage'}.
+            </div>
+          ) : (
+            <div className="arcana-grid" style={{ gridTemplateColumns: `repeat(${arcanaCols}, minmax(0, 1fr))` }}>
+              {fixedArcanas.length > 2 ? (
+                <BuiltInArcanas key="builtin" ids={fixedArcanas.map((slot) => slot.id)} />
+              ) : (
+                fixedArcanas.map((slot) => <ArcanaSlot key={`fixed-${slot.id}`} slot={slot} />)
+              )}
+              {pickBoxes.map((slot, i) => (
+                <ArcanaSlot key={slot ? `pick-${slot.id}` : `empty-${i}`} slot={slot} />
+              ))}
+            </div>
+          )}
+          {hiddenPicks > 0 ? <p className="arcana-more">+{hiddenPicks} more pick{hiddenPicks > 1 ? 's' : ''} — hover the counter for the full limit.</p> : null}
         </section>
 
         {/* ---------------- stage ---------------- */}
         <section className="bp-section">
           <div className="bp-head">
-            <h3>Stage</h3>
+            <h3>
+              Stage
+              <RuleTip title="What stage pickups are">
+                <p>
+                  Many stages have <b>free items lying on the map</b> (the small icons in the stage card). They never use a slot, but count as owned for recipes — a stage can hand you the passive you are missing.
+                </p>
+                <p>
+                  Most stages also hide four relics — <b>Silver Ring, Gold Ring, Metaglio Left, Metaglio Right</b> — needed for Infinite Corridor and Crimson Shroud. They appear after unlocking the Yellow Sign.
+                </p>
+              </RuleTip>
+            </h3>
           </div>
           {stage ? (
             <div className="stage-card">

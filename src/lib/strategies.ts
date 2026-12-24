@@ -23,11 +23,18 @@ export function categoryMeta(category: string): { label: string; tone: string } 
  * Evolutions/unions/gifts/morphs are walked back to their roots; passives required by
  * those recipes are added too.
  */
+/** Santa Ladonna's hidden evolutions need no passive and are granted at level 8+. */
+const SANTA_HIDDEN_BASE: Record<string, string> = { water_: 'water', bible_: 'bible', cross_: 'cross' }
+
 export function strategyToBuild(index: DatasetIndex, strategy: Strategy): BuildState {
   const weapons: string[] = []
   const passives: string[] = []
   const stage = strategy.stageId ? index.byId.get(strategy.stageId) : undefined
   const stageProvides = new Set(stage?.kind === 'stage' ? stage.pickups ?? [] : [])
+  const character = strategy.characterId ? index.byId.get(strategy.characterId) : undefined
+  /* Weapons the character already starts with (Leda's Holy Wand, Chaos' Infinite Corridor…) are
+     fixed slots — listing them in a strategy must not re-draft their base recipe. */
+  const characterOwns = new Set([...(character?.starts ?? []), ...(character?.freeItems ?? [])])
 
   const addPassive = (id: string, fromRecipe: boolean) => {
     const item = index.byId.get(id)
@@ -42,8 +49,15 @@ export function strategyToBuild(index: DatasetIndex, strategy: Strategy): BuildS
     if (depth > 8) return
     const item = index.byId.get(id)
     if (!item) return
+    if (characterOwns.has(id)) return
     if (item.kind === 'weapon') {
       if (!weapons.includes(id)) weapons.push(id)
+      return
+    }
+    if (character?.id === 'santa' && SANTA_HIDDEN_BASE[id]) {
+      /* Santa's hidden evolutions only need the three base weapons drafted — no passives. */
+      const base = SANTA_HIDDEN_BASE[id]
+      if (!weapons.includes(base)) weapons.push(base)
       return
     }
     const recipe = index.recipeByResult.get(id)

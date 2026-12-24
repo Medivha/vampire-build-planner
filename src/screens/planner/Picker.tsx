@@ -1,20 +1,25 @@
 /* Center column: searchable, filterable tile picker for weapons (+ evolutions), passives,
- * arcanas, characters and stages. */
+ * arcanas, characters and stages.
+ *
+ * "Fits my build" turns the picker into a guided view: only items connected to the current
+ * build are shown, grouped by WHY they fit, with a caption under every tile and the full
+ * explanation in its hover card. */
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useApp, type PickerTab } from '../../state/AppState'
 import { searchItems } from '../../lib/dataset'
-import { isDlcEnabled, type Settings } from '../../lib/storage'
+import { computeFits, fitItemsForTab, fitStrength, FIT_GROUPS, primaryGroup, weaponNeedCaption, type FitReason, type FitTab } from '../../lib/fits'
+import { isDlcEnabled } from '../../lib/storage'
 import { ItemTile, type TileState } from '../../components/ItemTile'
 import { Icon, type IconName } from '../../components/icons'
 import type { Evaluation } from '../../lib/engine'
 import type { BuildState, Item } from '../../lib/types'
 
-const TABS: Array<{ id: PickerTab; label: string; short: string; icon: IconName }> = [
-  { id: 'weapons', label: 'Weapons', short: 'Weapons', icon: 'wand' },
-  { id: 'passives', label: 'Passives', short: 'Passives', icon: 'sparkles' },
-  { id: 'arcanas', label: 'Arcanas', short: 'Arcanas', icon: 'cards' },
-  { id: 'characters', label: 'Characters', short: 'Heroes', icon: 'user' },
-  { id: 'stages', label: 'Stages', short: 'Stages', icon: 'map' },
+const TABS: Array<{ id: PickerTab; label: string; icon: IconName }> = [
+  { id: 'weapons', label: 'Weapons', icon: 'wand' },
+  { id: 'passives', label: 'Passives', icon: 'sparkles' },
+  { id: 'arcanas', label: 'Arcanas', icon: 'cards' },
+  { id: 'characters', label: 'Characters', icon: 'user' },
+  { id: 'stages', label: 'Stages', icon: 'map' },
 ]
 
 const HINTS: Record<PickerTab, string> = {
@@ -52,29 +57,10 @@ function tileStateFor(item: Item, build: BuildState, evaluation: Evaluation): Ti
   }
 }
 
-/** Everything a player might sensibly pick next, given the current build. */
-function buildRelevantIds(build: BuildState, evaluation: Evaluation, related: (id: string) => Set<string>): Set<string> {
-  const relevant = new Set<string>()
-  const seeds = new Set<string>()
-  for (const [id, availability] of evaluation.available) if (availability.source !== 'stage') seeds.add(id)
-  for (const slot of evaluation.arcanaSlots) seeds.add(slot.id)
-  if (build.characterId) seeds.add(build.characterId)
-  for (const seed of seeds) {
-    relevant.add(seed)
-    for (const rel of related(seed)) relevant.add(rel)
-  }
-  for (const status of [...evaluation.nextSteps, ...evaluation.passiveLinks]) {
-    relevant.add(status.recipe.resultId)
-    for (const ingredient of status.ingredients) if (!ingredient.present) relevant.add(ingredient.itemId)
-  }
-  for (const id of evaluation.readyIds) relevant.add(id)
-  return relevant
-}
-
 export function Picker() {
   const { index, build, evaluation, settings, pickerTab, setPickerTab, act } = useApp()
   const [query, setQuery] = useState('')
-  const [onlyRelevant, setOnlyRelevant] = useState(false)
+  const [fitsOn, setFitsOn] = useState(false)
   const inputRef = useRef<HTMLInputElement>(null)
   const scrollRef = useRef<HTMLDivElement>(null)
 
@@ -88,23 +74,29 @@ export function Picker() {
 
   useEffect(() => {
     if (scrollRef.current) scrollRef.current.scrollTop = 0
-  }, [pickerTab, query, onlyRelevant])
+  }, [pickerTab, query, fitsOn])
 
-  const visible = (item: Item): boolean => isDlcEnabled(settings as Settings, item.dlc)
+  const fits = useMemo(() => (fitsOn ? computeFits(index, build, evaluation) : null), [fitsOn, index, build, evaluation])
+  const fitsPerTab = useMemo(() => {
+    if (!fits) return null
+    const out = {} as Record<PickerTab, Set<string>>
+    for (const tab of TABS) out[tab.id] = fitItemsForTab(fits, index, tab.id as FitTab)
+    return out
+  }, [fits, index])
+
+  const visible = (item: Item): boolean => isDlcEnabled(settings, item.dlc)
   const hiddenDlcCount = useMemo(() => Object.entries(settings.dlcs).filter(([id, on]) => id !== 'base' && on === false).length, [settings])
 
-  const relevant = useMemo(
-    () => (onlyRelevant ? buildRelevantIds(build, evaluation, (id) => index.related.get(id) ?? new Set()) : null),
-    [onlyRelevant, index, build, evaluation],
-  )
-
-  const applyFilters = (items: Item[], useRelevant: boolean): Item[] => {
+  const applyFilters = (items: Item[], tab: PickerTab): Item[] => {
     let list = items.filter(visible)
-    if (useRelevant && relevant) list = list.filter((item) => relevant.has(item.id))
+    if (fits && fitsPerTab) {
+      const allowed = fitsPerTab[tab]
+      list = list.filter((item) => allowed.has(item.id))
+    }
     return searchItems(index, list, query)
   }
 
-  const counts: Record<PickerTab, number> = useMemo(
+  const baseCounts: Record<PickerTab, number> = useMemo(
     () => ({
       weapons: index.weapons.length,
       passives: index.passives.filter((p) => !p.hidden).length,
@@ -114,16 +106,78 @@ export function Picker() {
     }),
     [index],
   )
+  const tabCounts: Record<PickerTab, number> = fitsPerTab ? { weapons: fitsPerTab.weapons.size, passives: fitsPerTab.passives.size, arcanas: fitsPerTab.arcanas.size, characters: fitsPerTab.characters.size, stages: fitsPerTab.stages.size } : baseCounts
+  const totalFits = fitsPerTab ? fitsPerTab.weapons.size + fitsPerTab.passives.size + fitsPerTab.arcanas.size + fitsPerTab.characters.size + fitsPerTab.stages.size : 0
 
   const onClick = (item: Item) => act({ type: 'clickPicker', id: item.id })
-  const useRel = onlyRelevant
+  const why = (item: Item): FitReason[] | undefined => fits?.get(item.id)
+
+  /* ---------- fits mode: grouped by reason ---------- */
+  const renderFits = (tab: FitTab, candidates: Item[]): { body: ReactNode; shown: number } => {
+    const list = applyFilters(candidates, tab)
+    const groups = FIT_GROUPS[tab]
+    const placed = new Set<string>()
+    const sections: ReactNode[] = []
+    for (const group of groups) {
+      const items = list
+        .filter((item) => {
+          if (placed.has(item.id)) return false
+          const reasons = why(item)
+          return Boolean(reasons) && primaryGroup(tab, reasons as FitReason[]) === group.kind
+        })
+        /* Closest recipes first: an item that finishes a recipe on its own comes before one that needs two more. */
+        .sort((a, b) => fitStrength(why(a) as FitReason[]) - fitStrength(why(b) as FitReason[]))
+      for (const item of items) placed.add(item.id)
+      if (items.length === 0) continue
+      sections.push(
+        <section className="pick-section pick-section-fit" key={group.kind}>
+          <div className="fit-head">
+            <div className="fit-title">
+              <span className={`fit-dot tone-${fitsColor(group.kind)}`} aria-hidden="true" />
+              <h4>{group.title}</h4>
+              <span className="fit-count">{items.length}</span>
+            </div>
+            <p className="fit-hint">{group.hint}</p>
+          </div>
+          <div className="tile-grid">
+            {items.map((item) => (
+              <ItemTile key={item.id} item={item} state={tileStateFor(item, build, evaluation)} onClick={onClick} why={why(item)} />
+            ))}
+          </div>
+        </section>,
+      )
+    }
+    return { body: sections, shown: placed.size }
+  }
 
   let body: ReactNode = null
   let shownCount = 0
 
-  if (pickerTab === 'weapons') {
-    const base = applyFilters(index.weapons, useRel)
-    const results = applyFilters(index.results, useRel)
+  if (fits) {
+    if (pickerTab === 'weapons') {
+      const res = renderFits('weapons', index.weapons)
+      body = res.body
+      shownCount = res.shown
+    } else if (pickerTab === 'passives') {
+      const res = renderFits('passives', index.passives.filter((p) => !p.hidden))
+      body = res.body
+      shownCount = res.shown
+    } else if (pickerTab === 'arcanas') {
+      const res = renderFits('arcanas', [...index.arcanas].sort((a, b) => Number(Boolean(a.isDarkana)) - Number(Boolean(b.isDarkana)) || arcanaOrder(a) - arcanaOrder(b)))
+      body = res.body
+      shownCount = res.shown
+    } else if (pickerTab === 'characters') {
+      const res = renderFits('characters', index.characters)
+      body = res.body
+      shownCount = res.shown
+    } else {
+      const res = renderFits('stages', index.stages)
+      body = res.body
+      shownCount = res.shown
+    }
+  } else if (pickerTab === 'weapons') {
+    const base = applyFilters(index.weapons, 'weapons')
+    const results = applyFilters(index.results, 'weapons')
     shownCount = base.length + results.length
     body = (
       <>
@@ -133,9 +187,10 @@ export function Picker() {
               <h4>Base weapons</h4>
               <span>{base.length}</span>
             </div>
+            <p className="pick-sub">The caption under a weapon names the passive or partner its evolution needs.</p>
             <div className="tile-grid">
               {base.map((item) => (
-                <ItemTile key={item.id} item={item} state={tileStateFor(item, build, evaluation)} onClick={onClick} />
+                <ItemTile key={item.id} item={item} state={tileStateFor(item, build, evaluation)} onClick={onClick} sub={weaponNeedCaption(index, item, evaluation)} />
               ))}
             </div>
           </section>
@@ -159,7 +214,7 @@ export function Picker() {
   } else if (pickerTab === 'passives') {
     const list = applyFilters(
       index.passives.filter((p) => !p.hidden),
-      useRel,
+      'passives',
     )
     shownCount = list.length
     body = (
@@ -177,7 +232,10 @@ export function Picker() {
       </section>
     )
   } else if (pickerTab === 'arcanas') {
-    const list = applyFilters([...index.arcanas].sort((a, b) => Number(Boolean(a.isDarkana)) - Number(Boolean(b.isDarkana)) || arcanaOrder(a) - arcanaOrder(b)), useRel)
+    const list = applyFilters(
+      [...index.arcanas].sort((a, b) => Number(Boolean(a.isDarkana)) - Number(Boolean(b.isDarkana)) || arcanaOrder(a) - arcanaOrder(b)),
+      'arcanas',
+    )
     const majors = list.filter((a) => !a.isDarkana)
     const darks = list.filter((a) => a.isDarkana)
     shownCount = list.length
@@ -191,7 +249,7 @@ export function Picker() {
             </div>
             <div className="tile-grid tile-grid-arcana">
               {majors.map((item) => (
-                <ItemTile key={item.id} item={item} state={tileStateFor(item, build, evaluation)} onClick={onClick} showKind />
+                <ItemTile key={item.id} item={item} state={tileStateFor(item, build, evaluation)} onClick={onClick} />
               ))}
             </div>
           </section>
@@ -212,7 +270,7 @@ export function Picker() {
       </>
     )
   } else if (pickerTab === 'characters') {
-    const list = applyFilters(index.characters, useRel)
+    const list = applyFilters(index.characters, 'characters')
     shownCount = list.length
     body = (
       <section className="pick-section">
@@ -228,7 +286,7 @@ export function Picker() {
       </section>
     )
   } else {
-    const list = applyFilters(index.stages, useRel)
+    const list = applyFilters(index.stages, 'stages')
     shownCount = list.length
     body = (
       <section className="pick-section">
@@ -245,14 +303,23 @@ export function Picker() {
     )
   }
 
+  const fitsEmpty = fits !== null && totalFits === 0
+
   return (
     <main className="panel picker-panel" aria-label="Item picker">
       <div className="picker-tabs" role="tablist" aria-label="Item categories">
         {TABS.map((tab) => (
-          <button key={tab.id} type="button" role="tab" aria-selected={pickerTab === tab.id} className={`picker-tab ${pickerTab === tab.id ? 'is-active' : ''}`} onClick={() => setPickerTab(tab.id)}>
+          <button
+            key={tab.id}
+            type="button"
+            role="tab"
+            aria-selected={pickerTab === tab.id}
+            className={`picker-tab ${pickerTab === tab.id ? 'is-active' : ''} ${fits && tabCounts[tab.id] === 0 ? 'is-nofit' : ''}`}
+            onClick={() => setPickerTab(tab.id)}
+          >
             <Icon name={tab.icon} size={15} />
             <span className="picker-tab-label">{tab.label}</span>
-            <span className="picker-tab-count">{counts[tab.id]}</span>
+            <span className={`picker-tab-count ${fits ? 'is-fit' : ''}`}>{tabCounts[tab.id]}</span>
           </button>
         ))}
       </div>
@@ -267,18 +334,39 @@ export function Picker() {
             </button>
           ) : null}
         </label>
-        <button type="button" className={`filter-toggle ${onlyRelevant ? 'is-active' : ''}`} onClick={() => setOnlyRelevant((v) => !v)} aria-pressed={onlyRelevant} title="Only show items that fit or extend your current build">
+        <button type="button" className={`filter-toggle ${fitsOn ? 'is-active' : ''}`} onClick={() => setFitsOn((v) => !v)} aria-pressed={fitsOn} title="Only show items that fit or extend your current build — each one explains why">
           <Icon name="sparkles" size={14} />
           <span>Fits my build</span>
         </button>
       </div>
 
+      {fitsOn ? (
+        <div className="fit-guide">
+          <Icon name="sparkles" size={14} />
+          <p>
+            <b>Only showing items that fit your build.</b> Tiles are grouped by how they help and every tile says why below its name — hover it for the full reason. The numbers on the tabs count what fits in each category.
+          </p>
+        </div>
+      ) : null}
+
       <div className="picker-scroll" ref={scrollRef}>
-        {shownCount === 0 ? (
+        {fitsEmpty ? (
           <div className="pick-empty">
             <p>
-              No {TABS.find((t) => t.id === pickerTab)?.label.toLowerCase()} match{query ? ` “${query}”` : ''}
-              {onlyRelevant ? ' in your build’s reach' : ''}.
+              <b>Nothing to match yet.</b> Pick a character or a weapon first and this view fills up with the items that complete, extend or empower your build.
+            </p>
+            <div className="pick-empty-actions">
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => setFitsOn(false)}>
+                Show everything instead
+              </button>
+            </div>
+          </div>
+        ) : shownCount === 0 ? (
+          <div className="pick-empty">
+            <p>
+              {fits
+                ? `Nothing in ${TABS.find((t) => t.id === pickerTab)?.label.toLowerCase()} fits your build${query ? ` for “${query}”` : ''} yet.${tabCounts[pickerTab] > 0 ? '' : ' Try another tab — the numbers show what fits where.'}`
+                : `No ${TABS.find((t) => t.id === pickerTab)?.label.toLowerCase()} match${query ? ` “${query}”` : ''}.`}
             </p>
             <div className="pick-empty-actions">
               {query ? (
@@ -286,8 +374,8 @@ export function Picker() {
                   Clear search
                 </button>
               ) : null}
-              {onlyRelevant ? (
-                <button type="button" className="btn btn-ghost btn-sm" onClick={() => setOnlyRelevant(false)}>
+              {fits ? (
+                <button type="button" className="btn btn-ghost btn-sm" onClick={() => setFitsOn(false)}>
                   Show everything
                 </button>
               ) : null}
@@ -299,11 +387,26 @@ export function Picker() {
       </div>
 
       <div className="picker-foot">
-        <span>{HINTS[pickerTab]}</span>
+        <span>{fitsOn ? 'Grouped by why it fits · hover any tile for details' : HINTS[pickerTab]}</span>
         {hiddenDlcCount > 0 ? <span className="picker-foot-dlc">{hiddenDlcCount} DLC hidden</span> : null}
       </div>
     </main>
   )
+}
+
+function fitsColor(kind: string): string {
+  switch (kind) {
+    case 'completes':
+    case 'result-partial':
+      return 'gold'
+    case 'result-ready':
+      return 'green'
+    case 'arcana-empowers':
+    case 'morph-unlock':
+      return 'violet'
+    default:
+      return 'blue'
+  }
 }
 
 /* Rings & Metaglios are hidden stage items; they appear in the stage card, not the passive grid. */

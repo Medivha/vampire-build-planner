@@ -1,0 +1,1544 @@
+{
+  "researchedAt": "2026-12-24",
+  "gamePatch": "1.17",
+  "extends": "strategies.json",
+  "strategies": [
+    {
+      "id": "santa-workshop-hidden-evolutions",
+      "title": "Santa's Workshop: The Hidden Triple Evolution",
+      "tagline": "Level Santa Water, King Bible and Cross to 8 for three free evolutions.",
+      "category": "evolution-rush",
+      "difficulty": "intermediate",
+      "requiresDlc": [
+        "none"
+      ],
+      "character": "Santa Ladonna",
+      "stage": "Laborratory",
+      "weapons": [
+        {
+          "name": "Seraphic Cry",
+          "note": "Santa Javelin (max) + Clover (max); Santa Ladonna's starter is Santa Javelin. Luck raises its critical chance and damage (up to 11x at +900% Luck)."
+        },
+        {
+          "name": "La Borra",
+          "note": "Hidden evolution: with Santa Water, King Bible and Cross all at level 8, her next level-up grants all three evolved weapons at once — no Attractorb needed."
+        },
+        {
+          "name": "Unholy Vespers",
+          "note": "Hidden evolution from the same trigger; no Spellbinder needed."
+        },
+        {
+          "name": "Heaven Sword",
+          "note": "Hidden evolution from the same trigger; make sure Cross does not evolve normally first."
+        },
+        {
+          "name": "Gorgeous Moon",
+          "note": "Pentagram (max) + Crown; erases the screen and vacuums the gems."
+        },
+        {
+          "name": "Thunder Loop",
+          "note": "Lightning Ring (max) + Duplicator"
+        }
+      ],
+      "passives": [
+        {
+          "name": "Clover",
+          "note": "Take it to max level only after the hidden trio fires: Seraphic Cry needs max Clover, and holding Clover early risks Cross evolving into Heaven Sword first."
+        },
+        {
+          "name": "Duplicator",
+          "note": "Evolver for Thunder Loop; +2 Amount at max."
+        },
+        {
+          "name": "Crown",
+          "note": "Required for Gorgeous Moon; +40% Growth at max."
+        },
+        {
+          "name": "Empty Tome",
+          "note": "-40% Cooldown at max."
+        },
+        {
+          "name": "Spinach",
+          "note": "+50% Might at max."
+        },
+        {
+          "name": "Candelabrador",
+          "note": "+50% Area at max; widens La Borra pools, Thunder Loop and Seraphic Cry shockwaves."
+        }
+      ],
+      "arcanas": [
+        "X - Hail from the Future",
+        "VIII - Mad Groove",
+        "XV - Disco of Gold"
+      ],
+      "whyItWorks": "Santa Ladonna has a private evolution rule: if she holds Santa Water, King Bible and Cross at level 8 or higher, her next level-up makes all three vanish and grants hidden La Borra, Unholy Vespers and Heaven Sword — no Attractorb, Spellbinder or Clover required, and three weapon slots open up. Her starter Santa Javelin still evolves normally into Seraphic Cry with max Clover, and Seraphic Cry turns every Rosary into a Weird Souls Purifier (four screen-clearing explosions) while tripling Rosary drop weight. Hail from the Future (X) is her own Darkana: each level-up drops a d20 of light-source loot (Coin Bags, Rich Coin Bags, Rosaries, Orologions, Vacuum, Gilded Clover, Sorbetto, Reroll, Nduja Fritta Tanto, and up to seven Candyboxes and seven Arma Dios per run). Mad Groove vacuums gems, light sources, pickups and chests into a ring around you immediately and every even minute, feeding level-ups into more Hail dice. Disco of Gold turns Hail's coin bags and Rich Coin Bags into Gold Fever and heals you for all gold collected.",
+      "howToPlay": [
+        "Unlock Santa Ladonna by surviving 20:00 in Laborratory, then play her there. She starts with Santa Javelin, +2 Armor, +30% Luck and a temporary Cooldown bonus (-70% at level 1, decaying to -10% from level 4) that carries you through Santa Javelin's 6.5-second base cooldown.",
+        "Take VIII - Mad Groove first (it triggers immediately and every even minute), then X - Hail from the Future, then XV - Disco of Gold. Mad Groove drags Laborratory's Clover and Attractorb stage items into a ring around you: do not touch either one yet.",
+        "Max Santa Water, King Bible and Cross to level 8. Do not hold Attractorb, Spellbinder or Clover, and do not open evolution chests until the hidden trigger fires: otherwise La Borra, Unholy Vespers or Heaven Sword can form normally and permanently block the hidden trio.",
+        "On the level-up after the third weapon reaches level 8, all three turn into hidden La Borra, Unholy Vespers and Heaven Sword at once. Now take Clover to max and open a chest with Santa Javelin maxed for Seraphic Cry; the Rosaries from Hail from the Future become Weird Souls Purifiers while Seraphic Cry is held.",
+        "Add Pentagram + Crown for Gorgeous Moon and Lightning Ring + Duplicator for Thunder Loop, and fill the remaining passives (Empty Tome, Spinach, Candelabrador). Her HP-critical skill (below 20% HP) triggers a free Rosary and re-arms at full health; at level 40 an Arma Dio and at level 80 a Candybox also spawn under her.",
+        "Keep moving through the horde: Seraphic Cry's beams land on enemies, Gorgeous Moon erases the screen and Thunder Loop strikes at random. Laborratory's levers spawn Coin Bags, Vacuum, Rosary and Little Clover, which Mad Groove sweeps up; the coin bags become Gold Fever and healing through Disco of Gold."
+      ],
+      "sources": [
+        {
+          "title": "Santa Ladonna",
+          "url": "https://vampire.survivors.wiki/w/Santa_Ladonna"
+        },
+        {
+          "title": "Hail from the Future (X)",
+          "url": "https://vampire.survivors.wiki/w/Hail_from_the_Future_(X)"
+        },
+        {
+          "title": "Mad Groove (VIII)",
+          "url": "https://vampire.survivors.wiki/w/Mad_Groove_(VIII)"
+        },
+        {
+          "title": "Disco of Gold (XV)",
+          "url": "https://vampire.survivors.wiki/w/Disco_of_Gold_(XV)"
+        },
+        {
+          "title": "Seraphic Cry",
+          "url": "https://vampire.survivors.wiki/w/Seraphic_Cry"
+        },
+        {
+          "title": "Laborratory",
+          "url": "https://vampire.survivors.wiki/w/Laborratory"
+        },
+        {
+          "title": "Evolution",
+          "url": "https://vampire.survivors.wiki/w/Evolution"
+        }
+      ],
+      "sourceNotes": "Built from the wiki pages Santa Ladonna (hidden evolution rule at level 8 for all three weapons, no catalysts required; Clover-evolution risk warning; level 40 Arma Dio and level 80 Candybox; temporary Cooldown table; HP-critical Rosary), Hail from the Future (X) (drop list, weights, seven-Candybox and seven-Arma-Dio caps, five-dice cap, unlocked by triggering a Weird Souls Purifier as Santa Ladonna), Seraphic Cry (Rosary to Weird Souls Purifier, Rosary weight x3 including Hail drops, Duration adds Amount, Luck up to 11x damage at +900% Luck), Mad Groove (VIII) (immediate trigger then every even minute; attracts stage items, pickups including gems, chests and light sources), Disco of Gold (XV) (gold heals, coin bags trigger Gold Fever) and Laborratory (Clover and Attractorb stage items, lever drops). We added Gorgeous Moon and Thunder Loop as the two free weapon slots after the hidden trio and chose Disco of Gold as the economy closer; the order of passives and the warning about not touching Clover/Attractorb early are our own play advice derived from the Santa page's warning. Note: the unlocked Darkasso relic is required to use Darkanas such as Hail from the Future. Current for 1.17."
+    },
+    {
+      "id": "ameya-crystal-cries-showstopper",
+      "title": "Ameya's Showstopper: Crystal Cries & the 20% Freeze",
+      "tagline": "Showstopper and Crystal Cries fire at 20% health together: freeze, restack, repeat.",
+      "category": "arcana-combo",
+      "difficulty": "intermediate",
+      "requiresDlc": [
+        "emerald-diorama"
+      ],
+      "character": "Ameya Aisling",
+      "stage": "Emerald Diorama",
+      "weapons": [
+        {
+          "name": "Rings of Calamity",
+          "note": "Evolved Spirit Rings; Ameya's starter is Spirit Rings and no extra passive is needed. Triggers Chaos Disaster (five orbs fire across the screen) and gains extra techs once Area, Speed, Duration or Growth reach +55%."
+        },
+        {
+          "name": "Fleuret",
+          "note": "Emerald Diorama rapier; its slashes can freeze enemies (Freeze page)."
+        },
+        {
+          "name": "Celestial Voulge",
+          "note": "Glass Fandango (max) + Wings (max); has a 5% chance, modified by Luck, to critically hit and freeze enemies hit."
+        },
+        {
+          "name": "NO FUTURE",
+          "note": "Runetracer (max) + Armor; while Jail of Crystal is active its projectiles gain a 25% chance, modified by Luck, to freeze."
+        },
+        {
+          "name": "Gorgeous Moon",
+          "note": "Pentagram (max) + Crown; erases the frozen screen so the Crystallized Souls drop."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Wings",
+          "note": "Must be max level — evolver for Celestial Voulge; +50% Move Speed at max."
+        },
+        {
+          "name": "Armor",
+          "note": "Evolver for NO FUTURE; 1 point of Armor per level."
+        },
+        {
+          "name": "Crown",
+          "note": "Required for Gorgeous Moon; +40% Growth at max."
+        },
+        {
+          "name": "Clover",
+          "note": "+50% Luck at max: scales every freeze chance, Celestial Voulge crits and Sapphire Mist."
+        },
+        {
+          "name": "Attractorb",
+          "note": "Pickup range to sweep up Crystallized Souls and the cats."
+        },
+        {
+          "name": "Empty Tome",
+          "note": "-40% Cooldown at max, so the freeze weapons and Gorgeous Moon cycle faster."
+        }
+      ],
+      "arcanas": [
+        "XII - Crystal Cries",
+        "X - Hail from the Future",
+        "XIV - Jail of Crystal"
+      ],
+      "whyItWorks": "Ameya Aisling is built around Showstopper: at 20% health she gains +100% Might, -100% Cooldown and +100% Luck for 10 seconds (and every glimmer fires with every activation), and Showstopper re-arms once she is back to full health. Crystal Cries (XII) triggers an Orologion at exactly the same 20% threshold, freezing everything for 10 seconds, and every frozen enemy you defeat drops a Crystallized Soul that grants Max Health, Recovery and Growth — and the Growth they grant raises the value of the next souls. The wiki notes this pairing is perfect for Emerald Diorama characters: the Orologion freezes the screen while Showstopper removes your cooldowns, letting you kill the frozen horde, heal to full on the Crystallized Souls and re-arm both effects for another cycle. Hail from the Future (X) drops Orologions and Sorbettos (a cone that freezes for 10 seconds) and is called a perfect partner for Crystal Cries, because its pickups clear frozen enemies faster; its Candyboxes and Arma Dios also fill in evolution pieces. Jail of Crystal adds another 25% (Luck-scaled) freeze roll on NO FUTURE and on Rings of Calamity’s Aqua Sphere tech, while Fleuret and Celestial Voulge freeze on their own. Ameya’s cats keep stacking Might, Area, Speed, Duration, Cooldown, Luck, Growth and Magnet as you collect them, and that Luck feeds every freeze roll in the kit.",
+      "howToPlay": [
+        "Unlock Ameya by fully evolving Twin Dragon into Gekkabijin and taking it to level 6, then play her on Emerald Diorama with the Darkasso relic unlocked. She starts with Spirit Rings, +20% Move Speed and +5 Reroll/Skip/Banish.",
+        "Take XII - Crystal Cries first so Crystallized Souls compound your Growth from the start, X - Hail from the Future second (more Orologions, Sorbettos and free Candyboxes/Arma Dios), and XIV - Jail of Crystal third.",
+        "Evolve Spirit Rings into Rings of Calamity (no extra passive), draft Fleuret for its innate freeze, and build Celestial Voulge (Glass Fandango + Wings max) and NO FUTURE (Runetracer + Armor). Add Gorgeous Moon when Pentagram + Crown are ready.",
+        "Chase your cats: each collected cat gives permanent +2% Might, Area, Speed, Duration, Luck and Growth, -1% Cooldown and +0.2 Magnet. Attractorb and a wide Magnet make them easy to vacuum up, and the Area/Speed/Duration/Growth bonuses also unlock Rings of Calamity's Vermillion Sands, Heaven's Thunder, Aqua Spheres and Hypergravity techs.",
+        "Do not panic at 20% health: that is the engine starting. Showstopper's -100% Cooldown and the Crystal Cries Orologion fire together; kill the frozen enemies, collect the souls to refill to full, and both Showstopper and the Orologion re-arm. Clover and Showstopper's +100% Luck push the freeze rolls on NO FUTURE, Celestial Voulge and Fleuret.",
+        "Keep attacking through the frozen window: Gorgeous Moon's erasure and the 25%-freeze NO FUTURE shots are what turn the freeze into a full-health reset."
+      ],
+      "sources": [
+        {
+          "title": "Ameya Aisling",
+          "url": "https://vampire.survivors.wiki/w/Ameya_Aisling"
+        },
+        {
+          "title": "Showstopper",
+          "url": "https://vampire.survivors.wiki/w/Showstopper"
+        },
+        {
+          "title": "Crystal Cries (XII)",
+          "url": "https://vampire.survivors.wiki/w/Crystal_Cries_(XII)"
+        },
+        {
+          "title": "Hail from the Future (X)",
+          "url": "https://vampire.survivors.wiki/w/Hail_from_the_Future_(X)"
+        },
+        {
+          "title": "Jail of Crystal (XIV)",
+          "url": "https://vampire.survivors.wiki/w/Jail_of_Crystal_(XIV)"
+        },
+        {
+          "title": "Rings of Calamity",
+          "url": "https://vampire.survivors.wiki/w/Rings_of_Calamity"
+        },
+        {
+          "title": "Freeze",
+          "url": "https://vampire.survivors.wiki/w/Freeze"
+        },
+        {
+          "title": "Fleuret",
+          "url": "https://vampire.survivors.wiki/w/Fleuret"
+        },
+        {
+          "title": "Celestial Voulge",
+          "url": "https://vampire.survivors.wiki/w/Celestial_Voulge"
+        },
+        {
+          "title": "NO FUTURE",
+          "url": "https://vampire.survivors.wiki/w/NO_FUTURE"
+        },
+        {
+          "title": "Gorgeous Moon",
+          "url": "https://vampire.survivors.wiki/w/Gorgeous_Moon"
+        },
+        {
+          "title": "Sapphire Mist (I)",
+          "url": "https://vampire.survivors.wiki/w/Sapphire_Mist_(I)"
+        }
+      ],
+      "sourceNotes": "Our composition from the emerald pages and Darkana pages: Ameya Aisling (cat spawn rates and stat table, Showstopper), Showstopper (10-second buff, +100% Might/-100% Cooldown/+100% Luck, re-arms at full health, Crystal Cries synergy), Crystal Cries (XII) (Crystallized Soul formulas, 20% Orologion, Emerald Showstopper synergy, Hail from the Future synergy), Hail from the Future (X) (drops and caps), Jail of Crystal (XIV) (25% Luck-scaled freeze list including NO FUTURE; Rings of Calamity's Aqua Spheres), Rings of Calamity (Chaos Disaster and the +55% stat techs), Freeze (Fleuret, Celestial Voulge 5% crit freeze, Hail Orologion/Sorbetto), Fleuret, Celestial Voulge, NO FUTURE, Gorgeous Moon and Sapphire Mist (I). The third Arcana (Sapphire Mist) is our choice to convert Ameya's Luck stacks into extra activations; the weapons selection is built to stay inside Emerald Diorama + base game."
+    },
+    {
+      "id": "cosmo-pavone-recovery-carry",
+      "title": "Cosmo Pavone's Recovery Carry: Rain, Rod and Tongue",
+      "tagline": "One Recovery point per level turns Recovery-scaled weapons and every heal into damage.",
+      "category": "glass-cannon",
+      "difficulty": "advanced",
+      "requiresDlc": [
+        "legacy-of-the-bloodmoon",
+        "ode-to-castlevania",
+        "emergency-meeting"
+      ],
+      "character": "Cosmo Pavone",
+      "stage": null,
+      "weapons": [
+        {
+          "name": "Cardinal Rain",
+          "note": "Scarlet Needle (max) + Pummarola (max); its damage is multiplied by (1 + Recovery)."
+        },
+        {
+          "name": "Moon Rod",
+          "note": "Star Flail (max) + Pummarola (max); Star Flail and Moon Rod deal damage multiplied by Recovery."
+        },
+        {
+          "name": "Impostongue",
+          "note": "Sharp Tongue (max) + Mini Impostor (Knife) (max; consumed by the evolution); damage is multiplied by (1 + Recovery) and it crits for 4x at 5% chance, scaled by Luck."
+        },
+        {
+          "name": "Phieraggi",
+          "note": "Union of Phiera Der Tuphello (max) + Eight The Sparrow (max) + Tiragisú; every current Revival gives +1 Amount and +1 base damage (max +10 each)."
+        },
+        {
+          "name": "Meal Ticket",
+          "note": "Wine Glass (max) + Tiragisú (max); damage is (base damage + Divine Bloodline flat damage) x current Revivals, and its food heals 1 x Recovery."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Pummarola",
+          "note": "Must be max level — evolver for both Cardinal Rain and Moon Rod; +1.0 Recovery at max."
+        },
+        {
+          "name": "Mini Impostor (Knife)",
+          "note": "Must be max level — evolver for Impostongue; consumed by the evolution, freeing the slot afterwards."
+        },
+        {
+          "name": "Tiragisú",
+          "note": "Must be max level — required by Phieraggi and Meal Ticket; +2 Revivals at max."
+        },
+        {
+          "name": "Clover",
+          "note": "+50% Luck at max: more Floor Chicken, more crits on Impostongue and more Hidden Anathema food rolls from Meal Ticket."
+        },
+        {
+          "name": "Empty Tome",
+          "note": "-40% Cooldown at max."
+        },
+        {
+          "name": "Attractorb",
+          "note": "Sweeps up Meal Ticket food before it vanishes and pulls XP gems in from range."
+        }
+      ],
+      "arcanas": [
+        "VI - Sarabande of Healing",
+        "III - Hidden Anathema",
+        "IV - Awake"
+      ],
+      "whyItWorks": "Cosmo Pavone is the only character who gains +1 Recovery every level with no cap (plus +1% Luck per level, +1 Revival per 100 levels and hidden Peachone + Ebony Wings that never take weapon slots). That single stat is the whole build: Cardinal Rain and Impostongue multiply their damage by (1 + Recovery), Star Flail and Moon Rod multiply their damage by Recovery outright, and Meal Ticket’s food heals 1 x Recovery. Sarabande of Healing doubles all healing and makes every HP recovery pulse for the amount healed in an area — since Cosmo’s Recovery is enormous, every tick becomes a screen-wide damage pulse (the pulse ignores Might but scales with Area). Hidden Anathema turns every food pickup into permanent stat boosts: Floor Chicken grants one stat per 30 healing (up to five) and Meal Ticket’s food has a 20% x Luck chance to grant a stat, so Cosmo’s Luck finds more food and his Recovery makes each chicken worth more stats, including more Recovery. Awake adds +3 Revivals: every current Revival feeds Phieraggi (+1 Amount and +1 base damage each) and multiplies Meal Ticket’s damage, each revive triggers Cosmo’s built-in Rosary, and every Revival spent still grants Awake’s permanent +10% Max Health, +1 Armor and +5% Might/Area/Duration/Speed. Pummarola adds another +1.0 Recovery and Tiragisú adds two more Revivals.",
+      "howToPlay": [
+        "Unlock Cosmo Pavone (Cappella Magna, no Golden Eggs on the character, Peachone and Ebony Wings unevolved, then the Nduja Fritta Tanto on the north balcony). He starts with hidden Peachone and Ebony Wings that level every five levels from level 10 to 40 and cannot become Vandalier; they are free damage while you draft.",
+        "Take VI - Sarabande of Healing first, then III - Hidden Anathema, then IV - Awake. Sarabande doubles every heal into an area pulse; Awake’s +3 Revivals are ammunition for Phieraggi and Meal Ticket.",
+        "Draft Pummarola to max first, then Scarlet Needle -> Cardinal Rain and Star Flail -> Moon Rod (both share the same max Pummarola). Add Sharp Tongue + Mini Impostor (Knife, max) -> Impostongue, then Phiera Der Tuphello + Eight The Sparrow + Tiragisú -> Phieraggi, then Wine Glass + Tiragisú (already max) -> Meal Ticket.",
+        "Eat everything: Floor Chicken, Wall Chicken and Meal Ticket food feed Hidden Anathema, and every heal fires a Sarabande pulse. Collect Meal Ticket food quickly (Attractorb helps) so it heals, pulses and rolls a stat before it disappears after one second.",
+        "Respect the glass: Cosmo has only 20 base Max Health. Use Awake’s revivals and Tiragisú’s two as your safety net; each revive triggers a Rosary and Sarabande doubles revival healing to a full heal. Do not waste Revivals before your Phieraggi and Meal Ticket are online, because both scale with your current Revival count.",
+        "Once Cardinal Rain, Moon Rod, Impostongue, Phieraggi and Meal Ticket are up, keep moving through crowds so your Recovery-scaled weapons and pulse damage never stop firing."
+      ],
+      "sources": [
+        {
+          "title": "Cosmo Pavone",
+          "url": "https://vampire.survivors.wiki/w/Cosmo_Pavone"
+        },
+        {
+          "title": "Recovery",
+          "url": "https://vampire.survivors.wiki/w/Recovery"
+        },
+        {
+          "title": "Sarabande of Healing (VI)",
+          "url": "https://vampire.survivors.wiki/w/Sarabande_of_Healing_(VI)"
+        },
+        {
+          "title": "Hidden Anathema (III)",
+          "url": "https://vampire.survivors.wiki/w/Hidden_Anathema_(III)"
+        },
+        {
+          "title": "Awake (IV)",
+          "url": "https://vampire.survivors.wiki/w/Awake_(IV)"
+        },
+        {
+          "title": "Cardinal Rain",
+          "url": "https://vampire.survivors.wiki/w/Cardinal_Rain"
+        },
+        {
+          "title": "Star Flail",
+          "url": "https://vampire.survivors.wiki/w/Star_Flail"
+        },
+        {
+          "title": "Moon Rod",
+          "url": "https://vampire.survivors.wiki/w/Moon_Rod"
+        },
+        {
+          "title": "Sharp Tongue",
+          "url": "https://vampire.survivors.wiki/w/Sharp_Tongue"
+        },
+        {
+          "title": "Impostongue",
+          "url": "https://vampire.survivors.wiki/w/Impostongue"
+        },
+        {
+          "title": "Phieraggi",
+          "url": "https://vampire.survivors.wiki/w/Phieraggi"
+        },
+        {
+          "title": "Meal Ticket",
+          "url": "https://vampire.survivors.wiki/w/Meal_Ticket"
+        },
+        {
+          "title": "Pummarola",
+          "url": "https://vampire.survivors.wiki/w/Pummarola"
+        }
+      ],
+      "sourceNotes": "Our own composition from the wiki pages: Cosmo Pavone (hidden Peachone/Ebony Wings, +1 Recovery and +1% Luck per level, +1 Revival per 100 levels, Rosary on revive, tips naming Sarabande of Healing, Hidden Anathema, Cardinal Rain, Moon Rod, Sharp Tongue/Impostongue, Phieraggi, Meal Ticket and Muramasa), Recovery, Sarabande of Healing (VI) (double healing, pulse equal to healed amount, pulsing ignores Might, revival counts as healing), Hidden Anathema (III) (stat per 30 healing for chicken and how Meal Ticket food works), Awake (IV), Cardinal Rain ((1 + Recovery) multiplier), Star Flail (Recovery multiplier), Impostongue ((1 + Recovery), 4x crits), Phieraggi (Revival scaling), Meal Ticket (Revival damage formula and food healing), Pummarola (+1.0 Recovery, max level for Cardinal Rain/Moon Rod) and Tiragisú (+2 Revivals). We picked Meal Ticket over Grand Cross because Meal Ticket converts Cosmo’s absurd healing into Sarabande pulses and Hidden Anathema rolls; Awake is our third Arcana to feed the Revival scalers and Cosmo’s revive-Rosary."
+    },
+    {
+      "id": "luminaire-foscari-awake-revival",
+      "title": "Luminaire Foscari: The Awake Revival Engine",
+      "tagline": "Every level-up triggers a Rosary; every Revival triggers a stat boost and a power spike.",
+      "category": "survival",
+      "difficulty": "intermediate",
+      "requiresDlc": [
+        "foscari",
+        "ode-to-castlevania"
+      ],
+      "character": "Luminaire Foscari",
+      "stage": "Lake Foscari",
+      "weapons": [
+        {
+          "name": "Luminaire",
+          "note": "Prismatic Missile (max) + Crown (max); Luminaire Foscari starts with Prismatic Missile. Each attack also raises the value of XP gems and coins on the ground."
+        },
+        {
+          "name": "Phieraggi",
+          "note": "Union of Phiera Der Tuphello (max) + Eight The Sparrow (max) + Tiragisú; +1 Amount and +1 base damage per current Revival (max +10 each)."
+        },
+        {
+          "name": "Meal Ticket",
+          "note": "Wine Glass (max) + Tiragisú (max); its damage is multiplied by her current Revivals and its food heals her."
+        },
+        {
+          "name": "Gorgeous Moon",
+          "note": "Pentagram (max) + Crown; erases enemies and vacuums gems for steady level-ups."
+        },
+        {
+          "name": "Thunder Loop",
+          "note": "Lightning Ring (max) + Duplicator"
+        }
+      ],
+      "passives": [
+        {
+          "name": "Crown",
+          "note": "Must be max level — evolver for Luminaire (and required for Gorgeous Moon); +40% Growth at max means more level-ups and more Rosaries."
+        },
+        {
+          "name": "Tiragisú",
+          "note": "Must be max level — required by Phieraggi and Meal Ticket; +2 Revivals at max."
+        },
+        {
+          "name": "Duplicator",
+          "note": "Evolver for Thunder Loop; +2 Amount at max."
+        },
+        {
+          "name": "Clover",
+          "note": "+50% Luck at max; more crits and better pickups."
+        },
+        {
+          "name": "Attractorb",
+          "note": "The wiki recommends it so gems come to you at a steady pace instead of piling into super-gems."
+        },
+        {
+          "name": "Skull O'Maniac",
+          "note": "Curse: more enemies means more XP and more level-ups, which is more Rosaries. It is also a Lake Foscari stage item."
+        }
+      ],
+      "arcanas": [
+        "IV - Awake",
+        "XIII - Wicked Season",
+        "XVIII - Boogaloo of Illusions"
+      ],
+      "whyItWorks": "Luminaire Foscari starts with +7 Revivals, and every level-up triggers a Rosary (huge screen clear). After each Revival she gains +200% Might, -100% Cooldown and +60% Move Speed (up to +300%) for 15 + 2 x (times revived) seconds, plus 4 + 2 x (times revived) seconds of invulnerability. Awake (IV) adds +3 Revivals and turns every consumed Revival into permanent +10% Max Health, +1 Armor and +5% Might/Area/Duration/Speed — and that bonus applies to every Revival, including Tiragisú and her own seven base ones. Wicked Season scales Growth and Curse every level and periodically doubles them, so she levels faster and triggers more Rosaries; Crown, Clover and Skull O’Maniac push Growth, Luck and Curse further (the wiki also names Torrona’s Box and Karoma’s Mana). Phieraggi and Meal Ticket are her best weapons because both scale with her current Revival count — Phieraggi gains +1 Amount and +1 base damage per Revival, Meal Ticket multiplies its damage by Revivals — and Tiragisú feeds both while adding two more Revivals. Luminaire the weapon also inflates the value of XP gems and coins on the ground, compounding the level-up loop, and Tides of the Foscari’s own Academy Badge stage item on Lake Foscari can add even more Revivals.",
+      "howToPlay": [
+        "Unlock Luminaire Foscari by breaking the Seal of the Abyss in Abyss Foscari with Legionnaire as Maruto Cuts, then play her on Lake Foscari. Her starter Prismatic Missile is already the base of Luminaire.",
+        "Take IV - Awake first for +3 Revivals and the permanent per-Revival stat bonuses, XIII - Wicked Season second, and XVIII - Boogaloo of Illusions third for Area on Luminaire, Gorgeous Moon and Thunder Loop.",
+        "Max Prismatic Missile and Crown to evolve Luminaire; Lake Foscari’s stage items include Crown, Clover, Skull O’Maniac, Armor and an Academy Badge, so you can pick some passives up on the map.",
+        "Build Phieraggi (Phiera Der Tuphello + Eight The Sparrow + Tiragisú) and Meal Ticket (Wine Glass + the same max Tiragisú) because both scale with the Revivals Awake and Tiragisú provide; add Gorgeous Moon and Thunder Loop as automatic screen coverage.",
+        "Play around level-ups, not manic movement: the wiki notes she wants a steady stream of level-ups (each one a Rosary) rather than whole-screen super-gems. Attractorb and Gorgeous Moon’s gem vacuum keep the XP flowing.",
+        "If things go badly, each Revival makes her invulnerable for longer, gives -100% Cooldown and +200% Might, and re-triggers a boosted window that lasts 2 seconds longer every time; Awake converts each spent Revival into permanent stats, so even a rough run gets stronger. Avoid Vicious Hunger: it slows leveling and therefore her Rosaries."
+      ],
+      "sources": [
+        {
+          "title": "Luminaire Foscari",
+          "url": "https://vampire.survivors.wiki/w/Luminaire_Foscari"
+        },
+        {
+          "title": "Awake (IV)",
+          "url": "https://vampire.survivors.wiki/w/Awake_(IV)"
+        },
+        {
+          "title": "Wicked Season (XIII)",
+          "url": "https://vampire.survivors.wiki/w/Wicked_Season_(XIII)"
+        },
+        {
+          "title": "Luminaire",
+          "url": "https://vampire.survivors.wiki/w/Luminaire"
+        },
+        {
+          "title": "Prismatic Missile",
+          "url": "https://vampire.survivors.wiki/w/Prismatic_Missile"
+        },
+        {
+          "title": "Phieraggi",
+          "url": "https://vampire.survivors.wiki/w/Phieraggi"
+        },
+        {
+          "title": "Meal Ticket",
+          "url": "https://vampire.survivors.wiki/w/Meal_Ticket"
+        },
+        {
+          "title": "Lake Foscari",
+          "url": "https://vampire.survivors.wiki/w/Lake_Foscari"
+        },
+        {
+          "title": "Crown",
+          "url": "https://vampire.survivors.wiki/w/Crown"
+        },
+        {
+          "title": "Boogaloo of Illusions (XVIII)",
+          "url": "https://vampire.survivors.wiki/w/Boogaloo_of_Illusions_(XVIII)"
+        }
+      ],
+      "sourceNotes": "From the wiki pages Luminaire Foscari (starting +7 Revivals, +0.5 Recovery, +40% Move Speed, +5 Banish, Rosary on level-up, post-revival bonuses and formulas, 13+ Revive count including Tiragisú and Awake and the optional Academy Badge, Attractorb and anti-Vicious Hunger advice, Wicked Season with Growth/Curse/Charm items), Awake (IV), Wicked Season (XIII), Luminaire (weapon; gem and coin value formula, Crown max requirement), Prismatic Missile, Phieraggi (Revival scaling), Meal Ticket (Revival multiplication), Lake Foscari (stage items) and Boogaloo of Illusions. We chose Gorgeous Moon + Thunder Loop as the remaining slots and Skull O’Maniac as the sixth passive for extra Curse and XP; the wiki’s optional Academy Badge (Lake Foscari stage item, up to +2 Revivals) and Weapon Power-Up revival tricks are deliberately left out of the six listed passives."
+    },
+    {
+      "id": "babi-onna-pose-orchestra",
+      "title": "Babi-Onna's Pose Orchestra: Five Heavy Weapons, No Cooldown Stat",
+      "tagline": "She ignores Cooldown and fires one big weapon per pose — bring five heavyweights.",
+      "category": "dlc-showcase",
+      "difficulty": "intermediate",
+      "requiresDlc": [
+        "moonspell",
+        "foscari",
+        "ode-to-castlevania"
+      ],
+      "character": "Babi-Onna",
+      "stage": "Mt.Moonspell",
+      "weapons": [
+        {
+          "name": "J'Odore",
+          "note": "Mirage Robe (max) + Attractorb (max); Babi-Onna starts with Mirage Robe. J'Odore's mirages freeze enemies; with Out of Bounds its explosions always trigger on hit."
+        },
+        {
+          "name": "La Borra",
+          "note": "Santa Water (max) + Attractorb; follows you and grows as it moves."
+        },
+        {
+          "name": "Gorgeous Moon",
+          "note": "Pentagram (max) + Crown; a long-cooldown nuke the wiki says she can fire faster than any other character."
+        },
+        {
+          "name": "Ophion",
+          "note": "Shadow Servant (max) + Skull O'Maniac (max); orbs have a 1% chance per hit, scaled by Luck, to instantly kill."
+        },
+        {
+          "name": "Sword Brothers",
+          "note": "Standalone Ode to Castlevania weapon; 5 seconds of invulnerability per cast, which the wiki says can become permanent early on Babi-Onna."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Attractorb",
+          "note": "Must be max level — evolver for J'Odore; also La Borra's catalyst and pickup range for gems and food."
+        },
+        {
+          "name": "Skull O'Maniac",
+          "note": "Must be max level — evolver for Ophion."
+        },
+        {
+          "name": "Crown",
+          "note": "Required for Gorgeous Moon; +40% Growth at max."
+        },
+        {
+          "name": "Wings",
+          "note": "The wiki calls it a must-pick: +50% Move Speed at max means faster poses and shorter cooldowns for every weapon."
+        },
+        {
+          "name": "Clover",
+          "note": "+50% Luck at max for J'Odore explosion rolls and Ophion insta-kills."
+        },
+        {
+          "name": "Candelabrador",
+          "note": "+50% Area at max: bigger J'Odore explosions, La Borra pools and Ophion orbs."
+        }
+      ],
+      "arcanas": [
+        "XII - Out of Bounds",
+        "I - Sapphire Mist",
+        "XVIII - Boogaloo of Illusions"
+      ],
+      "whyItWorks": "Babi-Onna throws out the normal rules: she ignores the Cooldown stat completely, and instead poses while moving, firing one weapon per pose; the faster she moves, the shorter every weapon’s cooldown. Overhealing by +16 gives +30% Move Speed for 10 seconds with no cap. That makes her a low-weapon-count, big-impact character — the wiki recommends only a few strong, long-cooldown weapons and lists La Borra, Ophion, Gorgeous Moon and Sword Brothers among the best. Out of Bounds (XII) makes J'Odore’s mirages always explode on hit and adds cold explosions whenever anything freezes (10 base damage plus 2 per minute survived); her starter Mirage Robe’s evolution gives her a freeze weapon she already wants to fire. Sapphire Mist gives every activation a 28% chance, scaled by Luck, to fire twice — excellent on a kit of slow, heavy weapons. Boogaloo adds +1% Area per level (with a -25%/+25% oscillation) to grow J'Odore’s explosions and La Borra’s pools. Do not take Empty Tome: it is worthless on her. Wings is mandatory because Move Speed is her cooldown stat.",
+      "howToPlay": [
+        "Unlock Babi-Onna by evolving Summon Night into Echo Night, then play her on Mt.Moonspell. She starts with Mirage Robe and +10 Reroll; she ignores Cooldown entirely.",
+        "Take XII - Out of Bounds first so Mirage Robe/J'Odore freezes pay off immediately, I - Sapphire Mist second and XVIII - Boogaloo of Illusions third.",
+        "Max Mirage Robe and Attractorb to evolve J'Odore; La Borra shares the same Attractorb. Add Pentagram + Crown for Gorgeous Moon, Shadow Servant + max Skull O'Maniac for Ophion, and Sword Brothers as the fifth and final weapon.",
+        "Take Wings early and never stop moving: she only poses (and fires) while moving, and the faster she moves the lower the cooldown for every weapon. Candelabrador and Clover round out the six passives; skip Empty Tome and any Cooldown item.",
+        "Keep the weapon count at five. She fires one weapon per pose, so a short list of big effects beats a crowded bar; Sword Brothers' 5-second invulnerability and Gorgeous Moon's erasure are what you want coming up often.",
+        "Overheal when you can (Floor Chicken and healing pickups): each +16 overheal adds +30% Move Speed for 10 seconds, which feeds straight back into faster firing."
+      ],
+      "sources": [
+        {
+          "title": "Babi-Onna",
+          "url": "https://vampire.survivors.wiki/w/Babi-Onna"
+        },
+        {
+          "title": "Mirage Robe",
+          "url": "https://vampire.survivors.wiki/w/Mirage_Robe"
+        },
+        {
+          "title": "J'Odore",
+          "url": "https://vampire.survivors.wiki/w/J'Odore"
+        },
+        {
+          "title": "Out of Bounds (XII)",
+          "url": "https://vampire.survivors.wiki/w/Out_of_Bounds_(XII)"
+        },
+        {
+          "title": "La Borra",
+          "url": "https://vampire.survivors.wiki/w/La_Borra"
+        },
+        {
+          "title": "Gorgeous Moon",
+          "url": "https://vampire.survivors.wiki/w/Gorgeous_Moon"
+        },
+        {
+          "title": "Ophion",
+          "url": "https://vampire.survivors.wiki/w/Ophion"
+        },
+        {
+          "title": "Sword Brothers",
+          "url": "https://vampire.survivors.wiki/w/Sword_Brothers"
+        },
+        {
+          "title": "Wings",
+          "url": "https://vampire.survivors.wiki/w/Wings"
+        },
+        {
+          "title": "Sapphire Mist (I)",
+          "url": "https://vampire.survivors.wiki/w/Sapphire_Mist_(I)"
+        },
+        {
+          "title": "Boogaloo of Illusions (XVIII)",
+          "url": "https://vampire.survivors.wiki/w/Boogaloo_of_Illusions_(XVIII)"
+        },
+        {
+          "title": "Attractorb",
+          "url": "https://vampire.survivors.wiki/w/Attractorb"
+        }
+      ],
+      "sourceNotes": "Built from the wiki pages Babi-Onna (ignores Cooldown, poses while moving, faster movement lowers every weapon's cooldown, +30% Move Speed per +16 overheal with no cap, tips naming La Borra, Godai Shuffle, Echo Night, Ophion, Rocket Science, Gorgeous Moon/Pentagram, Troll Bomb, Sword Brothers, Wings must-pick, Empty Tome useless, few strong weapons), Mirage Robe (freezing mirages, Out of Bounds always creates explosions), J'Odore (freezes, 80% explosion chance scaled by Luck, Attractorb max requirement, Out of Bounds note), Out of Bounds (XII) (freeze explosion formula, Orologion/Sorbetto weights), La Borra, Gorgeous Moon, Ophion (1% Luck-scaled instant kill, Skull O'Maniac max), Sword Brothers (5 seconds invulnerability, 14s cooldown at max), Wings, Sapphire Mist (I), Boogaloo of Illusions (XVIII) and Attractorb. Choice of five weapons, three Arcanas and the six passives is ours, guided by the Babi-Onna page's advice to use few, heavy weapons."
+    },
+    {
+      "id": "sargon-firestall-singularity",
+      "title": "Sargon's Firestorm: FireStall, Heir of Fate & Heart of Fire",
+      "tagline": "Three fire starters merge into a union; every fire kill feeds an uncapped Might snowball.",
+      "category": "endgame-combo",
+      "difficulty": "advanced",
+      "requiresDlc": [
+        "legacy-of-the-bloodmoon"
+      ],
+      "character": "Sargon",
+      "stage": "Red Moon Manor",
+      "weapons": [
+        {
+          "name": "FireStall",
+          "note": "Union of FireFall (max, lvl 6) + FireBall (max, lvl 6) + FireWall (max, lvl 6). Sargon begins with one of the three and summons the other two at run start, so all three start in his slots."
+        },
+        {
+          "name": "Ashes of Muspell",
+          "note": "Flames of Misspell (max) + Torrona's Box (max, lvl 9); its base damage grows +1 per 5,000 enemies killed with no cap."
+        },
+        {
+          "name": "Hellfire",
+          "note": "Fire Wand (max) + Spinach (max)"
+        },
+        {
+          "name": "La Borra",
+          "note": "Santa Water (max) + Attractorb (max); Heir of Fate counts Santa Water and La Borra as Fire damage."
+        },
+        {
+          "name": "Valkyrie Turner",
+          "note": "Shadow Pinion (max) + Wings (max); its flames count as Fire for Heir of Fate and explode on contact with Heart of Fire."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Torrona's Box",
+          "note": "Must be max level (9) — evolver for Ashes of Muspell; +25% Might/Speed/Duration/Area at level 8 and +100% Curse at level 9."
+        },
+        {
+          "name": "Spinach",
+          "note": "Must be max level — evolver for Hellfire; +50% Might at max."
+        },
+        {
+          "name": "Attractorb",
+          "note": "Must be max level — evolver for La Borra; pickup range."
+        },
+        {
+          "name": "Wings",
+          "note": "Must be max level — evolver for Valkyrie Turner; +50% Move Speed at max."
+        },
+        {
+          "name": "Candelabrador",
+          "note": "+50% Area at max: FireBall's damage scales with Area and Area is part of FireStall's singularity formula."
+        },
+        {
+          "name": "Empty Tome",
+          "note": "-40% Cooldown at max: FireStall's singularity comes every 20-30 seconds reduced by Cooldown."
+        }
+      ],
+      "arcanas": [
+        "XIX - Heir of Fate",
+        "XIX - Heart of Fire",
+        "XIII - Wicked Season"
+      ],
+      "whyItWorks": "Sargon is Adept with FireFall, FireBall, FireWall and FireStall, which halves their weapon cooldown, and he begins every run with all three fire weapons. Once all three reach level 6 they unite into FireStall: FireWall is duplicated and mirrored on both sides of you, FireFall aims at those walls, FireBall fires from them, and every 20-30 seconds (reduced by Cooldown) the walls spiral inward into a singularity. Singularity base damage is Amount x (BaseDamage + 0.001 x Duration + Speed + Area) and grows +5 for every singularity, with no limit. All five weapons deal Fire-type damage that Heir of Fate (XIX) recognizes, so their kills drop Scorched Souls (+0.1 x XP Max Health and +0.01% x XP Might each, with a small fiery explosion on pickup) and enemy kills with them feed a Might bonus with no cap. Heart of Fire (XIX) makes the projectiles of Hellfire, Ashes of Muspell, FireStall and Valkyrie Turner explode for 50% of base damage on impact as retaliatory damage, makes light sources explode and makes you explode when hit. Wicked Season keeps scaling Growth, Luck, Greed and Curse. Ashes of Muspell adds a second uncapped scaler (+1 base damage per 5,000 kills).",
+      "howToPlay": [
+        "Unlock Sargon by evolving Incineration into Dust to Dust, then play him on Red Moon Manor. At run start, whichever of FireFall / FireBall / FireWall you pick spawns the other two, so you begin with all three; Sargon is Adept with all of them.",
+        "Take XIX - Heir of Fate first, XIX - Heart of Fire second and XIII - Wicked Season third. (The wiki notes Divine Bloodline (IX) can replace Heir of Fate for even higher damage because Heart of Fire explosions count as retaliation damage and then feed Divine Bloodline's Max Health.)",
+        "Max FireFall, FireBall and FireWall to level 6 and open a chest to unite FireStall, which frees two weapon slots. Then build Ashes of Muspell (Flames of Misspell + max Torrona's Box), Hellfire (Fire Wand + Spinach), La Borra (Santa Water + Attractorb) and Valkyrie Turner (Shadow Pinion + Wings).",
+        "Red Moon Manor hands out two Torrona's Box and two Attractorb stage items plus Nduja Fritta Tanto and Rosary pickups, so the map itself helps max your catalysts. Stay in the open so Valkyrie Turner's trail and La Borra's puddles stay on top of enemies.",
+        "Fight in the horde: every fire kill drops Scorched Souls that raise Max Health and Might and explode on pickup; Heart of Fire also detonates light sources and retaliates when you are hit. Sweep the Scorched Souls up (Attractorb helps) so the Might piles on.",
+        "Optional morph: the wiki describes Velvet Dodecahedron, a slot-free gift (Red Moon Manor stage item once collected once before, also Mt.Moonspell), which triggers LastBreath/OnRevival/HPCritical skills on level-up and lets Sargon summon clones (max 7, they taunt enemies then explode). Holding FireStall and Velvet Dodecahedron morphs Sargon into Megalo Sargon: invincible, flying, ignoring walls, but the run ends at the stage timer - banish Velvet Dodecahedron if you want to fight The Reaper or use self-damage tricks."
+      ],
+      "sources": [
+        {
+          "title": "Sargon",
+          "url": "https://vampire.survivors.wiki/w/Sargon"
+        },
+        {
+          "title": "FireStall",
+          "url": "https://vampire.survivors.wiki/w/FireStall"
+        },
+        {
+          "title": "FireFall",
+          "url": "https://vampire.survivors.wiki/w/FireFall"
+        },
+        {
+          "title": "FireBall",
+          "url": "https://vampire.survivors.wiki/w/FireBall"
+        },
+        {
+          "title": "FireWall",
+          "url": "https://vampire.survivors.wiki/w/FireWall"
+        },
+        {
+          "title": "Heir of Fate (XIX)",
+          "url": "https://vampire.survivors.wiki/w/Heir_of_Fate_(XIX)"
+        },
+        {
+          "title": "Heart of Fire (XIX)",
+          "url": "https://vampire.survivors.wiki/w/Heart_of_Fire_(XIX)"
+        },
+        {
+          "title": "Adept",
+          "url": "https://vampire.survivors.wiki/w/Adept"
+        },
+        {
+          "title": "Ashes of Muspell",
+          "url": "https://vampire.survivors.wiki/w/Ashes_of_Muspell"
+        },
+        {
+          "title": "Torrona's Box",
+          "url": "https://vampire.survivors.wiki/w/Torrona's_Box"
+        },
+        {
+          "title": "Velvet Dodecahedron",
+          "url": "https://vampire.survivors.wiki/w/Velvet_Dodecahedron"
+        },
+        {
+          "title": "Red Moon Manor",
+          "url": "https://vampire.survivors.wiki/w/Red_Moon_Manor"
+        },
+        {
+          "title": "Valkyrie Turner",
+          "url": "https://vampire.survivors.wiki/w/Valkyrie_Turner"
+        },
+        {
+          "title": "Wicked Season (XIII)",
+          "url": "https://vampire.survivors.wiki/w/Wicked_Season_(XIII)"
+        }
+      ],
+      "sourceNotes": "Our composition from the 1.17-era wiki pages: Sargon (three starting fire weapons, adept with all four, clone/morph rules, tips calling Heir of Fate (XIX) and Heart of Fire (XIX) obvious picks and naming Divine Bloodline (IX) plus Inverse Mode as an alternative), FireStall (union of FireFall/FireBall/FireWall at max level, mirrored walls, singularity formula and +5 per singularity, Limit Break carry-over), FireFall/FireBall/FireWall (level 6 max, damage/Area/Duration scaling), Heir of Fate (XIX) (Scorched Soul formulas, fire weapon list, uncapped Might, HP-critical Nduja Fritta), Heart of Fire (XIX) (50% explosion, retaliatory classification, affected-weapon list including FireStall, Valkyrie Turner, Ashes of Muspell, Hellfire), Adept (halves weapon cooldown), Ashes of Muspell (+1 base damage per 5,000 kills), Torrona's Box (max level 9 gives +100% Curse), Velvet Dodecahedron (gift, slot-free, trigger list, Megalo Sargon requirements and warnings) and Red Moon Manor (stage items/pickups). FireFall's own 'damage further multiplied by Might' caption is currently bugged per its page, so the build leans on Heir of Fate/Heart of Fire and standard stats instead. Megalo Sargon cannot take damage, so choose deliberately whether to pick up Velvet Dodecahedron."
+    },
+    {
+      "id": "road-to-heaven-enlightenment",
+      "title": "Road to Heaven: 24 Activations to Enlightenment",
+      "tagline": "Stack Luck, shun Curse and survive 24 full casts to become permanently invulnerable.",
+      "category": "dlc-showcase",
+      "difficulty": "intermediate",
+      "requiresDlc": [
+        "legacy-of-the-bloodmoon",
+        "moonspell",
+        "ode-to-castlevania"
+      ],
+      "character": "Jaman Jato ★",
+      "stage": "Red Moon Manor",
+      "weapons": [
+        {
+          "name": "Road to Heaven",
+          "note": "Union of 108 Bocce (max, lvl 8; Legacy of the Moonspell) + 108 Responsive Prayers (max, lvl 8; Legacy of the Bloodmoon). Jaman Jato ★ starts with 108 Responsive Prayers."
+        },
+        {
+          "name": "Heaven Sword",
+          "note": "Cross (max) + Clover (max); its criticals (2.5x, 10% chance, scaled by Luck) grow with the Luck you are already stacking."
+        },
+        {
+          "name": "Sanctuary",
+          "note": "Refectio (max) + Clover (max); heals to full and purges the screen when charged; shares the max Clover with Heaven Sword."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Clover",
+          "note": "Must be max level — evolver for Heaven Sword and Sanctuary; +50% Luck at max feeds the Road to Heaven damage multiplier."
+        },
+        {
+          "name": "Empty Tome",
+          "note": "-40% Cooldown at max: faster Road to Heaven activations, fewer real minutes to 24 casts."
+        },
+        {
+          "name": "Spinach",
+          "note": "+50% Might at max."
+        },
+        {
+          "name": "Candelabrador",
+          "note": "+50% Area at max."
+        },
+        {
+          "name": "Crown",
+          "note": "+40% Growth at max to reach Road to Heaven's higher levels quickly."
+        },
+        {
+          "name": "Attractorb",
+          "note": "Pickup range to hoover up gems, the map's Little Clovers and drops."
+        }
+      ],
+      "arcanas": [
+        "XX - Silent Old Sanctuary",
+        "XIII - Wicked Season",
+        "XI - Waltz of Pearls"
+      ],
+      "whyItWorks": "Road to Heaven is a win condition disguised as a weapon. Both ingredients max at level 8 and unite into one slot; the union summons tiles showing Menya Moonspell that wander the screen, and their damage rises by 1% for every 1% gap between Luck and Curse (up to 11x at a 1000% gap). At max level Road to Heaven gives +90% Luck and -90% Curse by itself, so Clover (+50%) and Wicked Season (+0.5% Luck per level and periodic doubling; it also doubles Curse periodically, but with Curse kept near zero the net gap stays strongly positive) keep the gap wide. Even better: after 24 full activations the user becomes enlightened — permanently invulnerable, level reset to 1 (keeping everything gained) and the tiles stay permanently arranged with the screen-wide glow firing on the same interval. Each glow instantly defeats enemies it hits (enemies with instant-kill resistance take 10x tile damage instead), and each grid alignment also makes you invulnerable for 3 seconds. Silent Old Sanctuary with only three weapons gives +60% Might, -24% Cooldown and +3 Reroll/Skip/Banish from the three empty weapon slots, cutting Road to Heaven's cooldown (20 seconds at max level) and powering up Heaven Sword and Sanctuary. Jaman Jato ★ also gains +1 Amount every 20 levels (to +4 at level 80), which keeps 108 Responsive Prayers’ explosion count growing while you level, and Waltz of Pearls gives Heaven Sword two extra bounces off screen edges.",
+      "howToPlay": [
+        "Unlock Jaman Jato ★ by defeating 6,000 Jaman Jato enemies in total (the wiki points to the unlimited spawn in the northern edge of Red Moon Manor's maze, above the northmost Pummarola). He starts with 108 Responsive Prayers and +20% Move Speed.",
+        "Play Red Moon Manor: 108 Bocce is a stage item there if you own Legacy of the Moonspell and have collected it, Red Moon Manor also has an Arcana chest and three Little Clover pickups (+10% Luck each), and 108 Responsive Prayers is a stage item too.",
+        "Take XX - Silent Old Sanctuary first so you keep the weapon count at three, then XIII - Wicked Season, then XI - Waltz of Pearls. Avoid every Curse source (Torrona's Box, Skull O'Maniac, Gold Ring, Metaglio Right): Curse narrows the Luck-minus-Curse gap that powers Road to Heaven.",
+        "Max 108 Responsive Prayers and draft 108 Bocce (max both at level 8), then open a chest to unite Road to Heaven. Level Road to Heaven to 8 early: it starts at level 1 with a 30-second cooldown and reaches 20 seconds plus +90% Luck and -90% Curse at level 8 (the wiki warns leveling it counts as a forced activation that can briefly stall its timer, so get the levels done first).",
+        "Then simply survive. Keep moving away from danger and let Heaven Sword, Sanctuary and Road to Heaven clear the screen. Avoid forced activations that stall Road to Heaven's timer: the wiki lists Sapphire Mist, Fibonacci Spritz, leveling Road to Heaven and the passives of Space Dude, Babi-Onna, Menya, Megalo Menya and Jiangshi — so skip Sapphire Mist as an Arcana and do not run those characters for this plan.",
+        "Count to 24 full casts, not 108: when the enlightenment triggers you are permanently invulnerable for the rest of the run, your level resets to 1 while keeping all items and stats, and the glow keeps deleting anything the tiles touch."
+      ],
+      "sources": [
+        {
+          "title": "Jaman Jato ?",
+          "url": "https://vampire.survivors.wiki/w/Jaman_Jato_%3F"
+        },
+        {
+          "title": "108 Responsive Prayers",
+          "url": "https://vampire.survivors.wiki/w/108_Responsive_Prayers"
+        },
+        {
+          "title": "108 Bocce",
+          "url": "https://vampire.survivors.wiki/w/108_Bocce"
+        },
+        {
+          "title": "Road to Heaven",
+          "url": "https://vampire.survivors.wiki/w/Road_to_Heaven"
+        },
+        {
+          "title": "Red Moon Manor",
+          "url": "https://vampire.survivors.wiki/w/Red_Moon_Manor"
+        },
+        {
+          "title": "Silent Old Sanctuary (XX)",
+          "url": "https://vampire.survivors.wiki/w/Silent_Old_Sanctuary_(XX)"
+        },
+        {
+          "title": "Wicked Season (XIII)",
+          "url": "https://vampire.survivors.wiki/w/Wicked_Season_(XIII)"
+        },
+        {
+          "title": "Waltz of Pearls (XI)",
+          "url": "https://vampire.survivors.wiki/w/Waltz_of_Pearls_(XI)"
+        },
+        {
+          "title": "Clover",
+          "url": "https://vampire.survivors.wiki/w/Clover"
+        },
+        {
+          "title": "Sanctuary",
+          "url": "https://vampire.survivors.wiki/w/Sanctuary"
+        },
+        {
+          "title": "Heaven Sword",
+          "url": "https://vampire.survivors.wiki/w/Heaven_Sword"
+        }
+      ],
+      "sourceNotes": "From the wiki pages Jaman Jato ? (starter 108 Responsive Prayers, +1 Amount every 20 levels up to +4, unlock at 6,000 kills), 108 Responsive Prayers and 108 Bocce (Luck-minus-Curse damage formula, 11x at 1000% gap, 8-level max), Road to Heaven (union, tile and grid effects, 24 activations not 108, permanent invulnerability, level reset, +90% Luck/-90% Curse and 20s cooldown at level 8, warning that leveling/forced activations such as Sapphire Mist stall activations), Silent Old Sanctuary (XX), Wicked Season (XIII), Waltz of Pearls (XI), Clover, Heaven Sword and Sanctuary. Choice of the three weapons, the Silent Old Sanctuary shell and the Luck passives is our own construction; the Luck-over-Curse rule follows directly from the Road to Heaven formula."
+    },
+    {
+      "id": "real-trio-coin-fed-sefi-rotto",
+      "title": "Real Trio: Coin-Fed Sefi Rotto",
+      "tagline": "Every coin is Might for Chest'Ello — and SpellStrike keeps paying out past the Might cap.",
+      "category": "arcana-combo",
+      "difficulty": "advanced",
+      "requiresDlc": [
+        "foscari"
+      ],
+      "character": "Real Trio",
+      "stage": "Biggus Discus",
+      "weapons": [
+        {
+          "name": "One Disserting Angel",
+          "note": "Vergamena (Real Trio's starter) evolves at level 80 as Real Trio while holding the Chaos Jet relic; it fuses all three of Vergamena's attacks into one weapon."
+        },
+        {
+          "name": "Gorgeous Moon",
+          "note": "Pentagram (max) + Crown; on the Jaws of a Golden Sky weapon list, so its kills can turn into gold."
+        },
+        {
+          "name": "Phieraggi",
+          "note": "Union of Phiera Der Tuphello (max) + Eight The Sparrow (max) + Tiragisú; also on the Jaws list."
+        },
+        {
+          "name": "Greatest Jubilee",
+          "note": "Standalone; on the Jaws list, and its 1% Luck-scaled chance to spawn light sources adds pickups and coins."
+        },
+        {
+          "name": "SpellStrike",
+          "note": "Tides of the Foscari weapon; its damage is multiplied by 1.25x Might and ignores the Might cap, so it keeps scaling after every other weapon caps out."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Crown",
+          "note": "Required for Gorgeous Moon; +40% Growth at max."
+        },
+        {
+          "name": "Tiragisú",
+          "note": "Required for the Phieraggi union; +2 Revivals at max."
+        },
+        {
+          "name": "Clover",
+          "note": "+50% Luck at max: the Jaws of a Golden Sky coin conversion is Luck-based."
+        },
+        {
+          "name": "Stone Mask",
+          "note": "+50% Greed at max: more gold value per coin and faster Chest'Ello Might thresholds."
+        },
+        {
+          "name": "Empty Tome",
+          "note": "-40% Cooldown at max."
+        },
+        {
+          "name": "Attractorb",
+          "note": "Pickup range to pull in coins, gems and Greatest Jubilee drops."
+        }
+      ],
+      "arcanas": [
+        "XIII - Wicked Season",
+        "XIV - Jaws of a Golden Sky",
+        "I - Sapphire Mist"
+      ],
+      "whyItWorks": "The wiki’s tips for Real Trio practically write this build: play Chest’Ello as the primary via Mindbender, start Wicked Season because Greed feeds his Might, and take Jaws of a Golden Sky (XIV) because it \"almost feels made for the Trio\". Chest’Ello gains +1% Might at gold thresholds with no limit. Jaws turns enemies killed by its listed weapons (Gorgeous Moon, Phieraggi, Greatest Jubilee) into gold coins with a Luck-based chance, and also multiplies your Might by Fever. Wicked Season raises Growth, Luck, Greed and Curse by +0.5% per level and periodically doubles each, growing both the coin drops and the gold value; Stone Mask adds another +50% Greed. Because the Trio starts with the equivalent of three weapons, its early horde clear is excellent, and at level 80 with the Chaos Jet relic it merges into Sefi Rotto with +100 Max Health, all three members’ bonuses (gold-to-Might, Cicova’s standing-still cooldown, Sir Tristevere’s periodic slashes) and Vergamena becomes One Disserting Angel. The catch is the Might cap on normal weapons (the SpellStrike page cites a 1000% total Might cap), which is why SpellStrike is here: its damage is multiplied by Might and ignores the cap, turning five-figure Might into real damage. Sapphire Mist is our third pick: Luck-scaled double activations mean more kills from the Jaws-listed weapons and more coins.",
+      "howToPlay": [
+        "Unlock Real Trio at Biggus Discus: beat Sir Tristevere in a Battle Arena, then beat Cicova in the race starting at the Lucky Fountain flags (Chest'Ello is optional for the unlock). Pick the Chest'Ello skin as your primary — the wiki recommends him for the earliest Might growth.",
+        "Collect the Chaos Jet relic once: it drops from the Bat Dragon that spawns south of the Wall of Greed in Biggus Discus (once Real Trio is unlocked). Without it, Vergamena cannot become One Disserting Angel.",
+        "Take XIII - Wicked Season first, XIV - Jaws of a Golden Sky second and I - Sapphire Mist third. Keep Curse in mind: Wicked Season doubles it periodically, but the gold and Might gains are the point.",
+        "Draft Gorgeous Moon (Pentagram + Crown), Phieraggi (Phiera Der Tuphello + Eight The Sparrow + Tiragisú), Greatest Jubilee and SpellStrike. The first three — Gorgeous Moon, Phieraggi and Greatest Jubilee — are all on the Jaws of a Golden Sky list, so their kills roll for coins; SpellStrike is the uncapped Might payoff.",
+        "Stack Greed with Stone Mask and Wicked Season's Greed cycle, and walk over every coin: each gold pickup pushes Chest'Ello's Might thresholds higher, and Sefi Rotto keeps that passive after the level 80 morph.",
+        "At level 80, with Chaos Jet held, the Trio becomes Sefi Rotto and Vergamena turns into One Disserting Angel. The wiki notes that FireFall is an alternative uncapped Might weapon once its scaling bug is fixed; and Disco of Gold can replace Sapphire Mist if you would rather have Jaws' gold heal you and turn hurting enemies into gold while invincible."
+      ],
+      "sources": [
+        {
+          "title": "Real Trio",
+          "url": "https://vampire.survivors.wiki/w/Real_Trio"
+        },
+        {
+          "title": "Vergamena",
+          "url": "https://vampire.survivors.wiki/w/Vergamena"
+        },
+        {
+          "title": "One Disserting Angel",
+          "url": "https://vampire.survivors.wiki/w/One_Disserting_Angel"
+        },
+        {
+          "title": "Chaos Jet",
+          "url": "https://vampire.survivors.wiki/w/Chaos_Jet"
+        },
+        {
+          "title": "Jaws of a Golden Sky (XIV)",
+          "url": "https://vampire.survivors.wiki/w/Jaws_of_a_Golden_Sky_(XIV)"
+        },
+        {
+          "title": "SpellStrike",
+          "url": "https://vampire.survivors.wiki/w/SpellStrike"
+        },
+        {
+          "title": "Gorgeous Moon",
+          "url": "https://vampire.survivors.wiki/w/Gorgeous_Moon"
+        },
+        {
+          "title": "Phieraggi",
+          "url": "https://vampire.survivors.wiki/w/Phieraggi"
+        },
+        {
+          "title": "Greatest Jubilee",
+          "url": "https://vampire.survivors.wiki/w/Greatest_Jubilee"
+        },
+        {
+          "title": "Wicked Season (XIII)",
+          "url": "https://vampire.survivors.wiki/w/Wicked_Season_(XIII)"
+        },
+        {
+          "title": "Sapphire Mist (I)",
+          "url": "https://vampire.survivors.wiki/w/Sapphire_Mist_(I)"
+        },
+        {
+          "title": "Biggus Discus",
+          "url": "https://vampire.survivors.wiki/w/Biggus_Discus"
+        }
+      ],
+      "sourceNotes": "Our own 1.17 build assembled from the wiki pages Real Trio (Chest'Ello gold-to-Might thresholds, Cicova standing-still cooldown, Sir Tristevere charge, follower passive rules, Sefi Rotto at level 80 with Chaos Jet, +100 Max Health, tips naming Chest'Ello as best primary, Wicked Season and Jaws of a Golden Sky, and SpellStrike/FireFall against the Might cap), Vergamena and One Disserting Angel (stats-based attacks, level 80 + Chaos Jet evolution), Chaos Jet (dropped by the Bat Dragon south of the Wall of Greed in Biggus Discus, one-time pickup), Jaws of a Golden Sky (XIV) (Luck-based coin conversion on listed weapons, Might x Fever, list including Gorgeous Moon, Phieraggi, Greatest Jubilee, and the Disco of Gold immortality note), SpellStrike (1.25x Might, ignores the Might cap), Gorgeous Moon, Phieraggi, Greatest Jubilee, Wicked Season and Sapphire Mist. The third Arcana (Sapphire Mist) and the exact weapon/passive list are our picks; the Trio is three weeks old at 1.17, so which support pieces are optimal is reasoned recommendation rather than settled meta."
+    },
+    {
+      "id": "ashtart-skeleton-legion",
+      "title": "Ashtart's Skeleton Legion: Curse, Revivals & Endless Scaling",
+      "tagline": "Each minute raises a bone horde; each near-death adds a Revival she turns into stats.",
+      "category": "curse-farming",
+      "difficulty": "advanced",
+      "requiresDlc": [
+        "legacy-of-the-bloodmoon",
+        "ode-to-castlevania"
+      ],
+      "character": "Ashtart",
+      "stage": "Red Moon Manor",
+      "weapons": [
+        {
+          "name": "Dust to Dust",
+          "note": "Incineration (max; Ashtart's starter) + Candelabrador (max); its ash wave rebounds off the screen edge and erases enemies (Hell damage)."
+        },
+        {
+          "name": "Phieraggi",
+          "note": "Union of Phiera Der Tuphello (max) + Eight The Sparrow (max) + Tiragisú; +1 Amount and +1 base damage per current Revival (max +10 each)."
+        },
+        {
+          "name": "Meal Ticket",
+          "note": "Wine Glass (max) + Tiragisú (max); damage is multiplied by current Revivals and its food heals her."
+        },
+        {
+          "name": "Soul Eater",
+          "note": "Garlic (max) + Pummarola; kills can drop Little Hearts and its damage grows with all healing done."
+        },
+        {
+          "name": "Gorgeous Moon",
+          "note": "Pentagram (max) + Crown; screen wipe and gem vacuum."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Candelabrador",
+          "note": "Must be max level — evolver for Dust to Dust; +50% Area at max."
+        },
+        {
+          "name": "Tiragisú",
+          "note": "Must be max level — required by Phieraggi and Meal Ticket; +2 Revivals at max."
+        },
+        {
+          "name": "Pummarola",
+          "note": "Evolver for Soul Eater; +1.0 Recovery at max makes every Little Heart heal more."
+        },
+        {
+          "name": "Crown",
+          "note": "Required for Gorgeous Moon; +40% Growth at max."
+        },
+        {
+          "name": "Torrona's Box",
+          "note": "Its final level adds +100% Curse, which directly increases how many skeletons her passive rolls each minute."
+        },
+        {
+          "name": "Empty Tome",
+          "note": "-40% Cooldown at max."
+        }
+      ],
+      "arcanas": [
+        "IV - Awake",
+        "VI - Sarabande of Healing",
+        "I - Sapphire Mist"
+      ],
+      "whyItWorks": "Ashtart turns enemy density into an army. At the start of every minute she summons skeletons based on how many enemies died that minute; each kill has a 25% chance multiplied by Curse to add one more skeleton to the next batch. The skeletons are briefly invulnerable, hunt enemies down, explode and instantly kill what they hit (instant-kill resistant enemies take direct damage instead), with up to 200 on screen. Her HP-critical skill grants +1 Revival every time she drops to 20% health, and the Velvet Dodecahedron gift can add up to six more Revivals just by leveling it (it is slot-free). Those Revivals are the fuel: Phieraggi and Meal Ticket both scale with her current Revival count, and each current Revival is a safety net. Awake (IV) adds +3 Revivals and converts every consumed Revival into permanent +10% Max Health, +1 Armor and +5% Might/Area/Duration/Speed. Sarabande of Healing doubles all healing and turns every heal into an area damage pulse; the wiki notes it makes Ashtart’s HP-critical ability recharge almost immediately after a revival, and with Awake she can keep scaling as long as enemies can still kill her. Sapphire Mist can directly increase how many skeletons a summon produces, because her skeleton summon counts internally as a special weapon. Soul Eater turns all that healing into extra damage and drops Little Hearts (doubled by Sarabande), while Dust to Dust, Phieraggi, Meal Ticket and Gorgeous Moon keep the screen clear.",
+      "howToPlay": [
+        "Unlock Ashtart by evolving Ashella (Calogero Bloodmoon's axe) into Bloodlust, then play her on Red Moon Manor. She starts with Incineration, -20% Might, -10% Cooldown, +50% Greed and +8 Banish, is immune to Health Drain, and gains +1 Revival each time she reaches critical health.",
+        "Take IV - Awake first (+3 Revivals and permanent stat gains per Revival spent), VI - Sarabande of Healing second (double healing, damage pulses, HP-critical recharge) and I - Sapphire Mist third (more skeletons per summon).",
+        "Build Dust to Dust (Incineration + max Candelabrador) and Soul Eater (Garlic + Pummarola); add max Tiragisú and build Meal Ticket (Wine Glass + Tiragisú) and Phieraggi (Phiera + Eight + Tiragisú), which both grow with your current Revivals; finish with Gorgeous Moon (Pentagram + Crown).",
+        "Level up Velvet Dodecahedron whenever it appears (it is a slot-free gift; it is a stage item on Mt.Moonspell and on Red Moon Manor once you have collected it before): every level triggers LastBreath, OnRevival and HPCritical skills, which for Ashtart means more Revivals, and at max it gives +60% Greed, +60% Growth and -50% Max Health.",
+        "Raise Curse deliberately with Torrona's Box's final level (+100% Curse) so each kill is more likely to bank a skeleton for the next minute's summon. On the minute mark, step into open ground and let the skeletons seek and detonate.",
+        "Let the revival loop run: when you hit 20% health, HP-critical gives +1 Revival; Sarabande doubles the healing that brings you back and pulses damage; Awake banks +10% Max Health, +1 Armor and +5% Might/Area/Duration/Speed each time a Revival is actually spent. Keep Soul Eater and Meal Ticket online so the healing (and pulses) never stop."
+      ],
+      "sources": [
+        {
+          "title": "Ashtart",
+          "url": "https://vampire.survivors.wiki/w/Ashtart"
+        },
+        {
+          "title": "Dust to Dust",
+          "url": "https://vampire.survivors.wiki/w/Dust_to_Dust"
+        },
+        {
+          "title": "Incineration",
+          "url": "https://vampire.survivors.wiki/w/Incineration"
+        },
+        {
+          "title": "Sarabande of Healing (VI)",
+          "url": "https://vampire.survivors.wiki/w/Sarabande_of_Healing_(VI)"
+        },
+        {
+          "title": "Awake (IV)",
+          "url": "https://vampire.survivors.wiki/w/Awake_(IV)"
+        },
+        {
+          "title": "Sapphire Mist (I)",
+          "url": "https://vampire.survivors.wiki/w/Sapphire_Mist_(I)"
+        },
+        {
+          "title": "Phieraggi",
+          "url": "https://vampire.survivors.wiki/w/Phieraggi"
+        },
+        {
+          "title": "Meal Ticket",
+          "url": "https://vampire.survivors.wiki/w/Meal_Ticket"
+        },
+        {
+          "title": "Soul Eater",
+          "url": "https://vampire.survivors.wiki/w/Soul_Eater"
+        },
+        {
+          "title": "Velvet Dodecahedron",
+          "url": "https://vampire.survivors.wiki/w/Velvet_Dodecahedron"
+        },
+        {
+          "title": "Torrona's Box",
+          "url": "https://vampire.survivors.wiki/w/Torrona's_Box"
+        },
+        {
+          "title": "Red Moon Manor",
+          "url": "https://vampire.survivors.wiki/w/Red_Moon_Manor"
+        }
+      ],
+      "sourceNotes": "Our composition from the wiki pages Ashtart (skeleton thresholds 500 to 15,000, 25% x Curse skeleton rolls, 200 skeleton cap, HP-critical +1 Revival, immune to Health Drain, tips naming Velvet Dodecahedron up to +6 Revivals, Phieraggi/Meal Ticket for Revival builds, Sarabande + Awake infinite scaling, Sapphire Mist for the skeleton summon), Dust to Dust and Incineration (ash wave rebound, instant-kill behavior, Candelabrador max), Sarabande of Healing (VI), Awake (IV), Sapphire Mist (I), Phieraggi and Meal Ticket (Revival scaling), Soul Eater (healing-scaled damage and Little Hearts), Velvet Dodecahedron (gift, trigger list, +60% Greed/+60% Growth/-50% Max Health) and Torrona's Box (+100% Curse at level 9). The exact weapon list and the Empty Tome slot are our picks; Empty Tome is there to cycle Dust to Dust, Phieraggi, Meal Ticket and Gorgeous Moon, and can be swapped for another Curse or Recovery stick if you prefer."
+    },
+    {
+      "id": "kermet-armor-thorns-fortress",
+      "title": "Kermet's Fortress: Armor, Thorns & Duration",
+      "tagline": "A 20-Armor tank that walks through walls, reflects 200+ per touch and snowballs health.",
+      "category": "survival",
+      "difficulty": "intermediate",
+      "requiresDlc": [
+        "ode-to-castlevania",
+        "moonspell"
+      ],
+      "character": "Kermet",
+      "stage": null,
+      "weapons": [
+        {
+          "name": "Keremet Morbus",
+          "note": "Keremet Bubbles (max; Kermet's starter) + Armor (max); fast homing projectiles. Evolving keeps Keremet Bubbles as a hidden weapon."
+        },
+        {
+          "name": "Wrecking Ball",
+          "note": "Iron Ball (max) + Armor; Iron Ball's damage is affected by Armor."
+        },
+        {
+          "name": "Godai Shuffle",
+          "note": "Four Seasons (max) + Candelabrador (max); its damage is (base damage + Duration in seconds) x Amount."
+        },
+        {
+          "name": "Seraphic Cry",
+          "note": "Santa Javelin (max) + Clover (max); Duration increases its Amount, and Luck raises its crit chance and damage."
+        },
+        {
+          "name": "Victory Sword",
+          "note": "Standalone base-game sword; on Divine Bloodline's weapon list and it retaliates when you are hit."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Armor",
+          "note": "Must be max level — evolver for Keremet Morbus; also Wrecking Ball's catalyst. +5 Armor and +50% retaliatory damage at max, and every point of Armor feeds Divine Bloodline."
+        },
+        {
+          "name": "Candelabrador",
+          "note": "Must be max level — evolver for Godai Shuffle; +50% Area at max."
+        },
+        {
+          "name": "Clover",
+          "note": "Must be max level — evolver for Seraphic Cry; +50% Luck at max."
+        },
+        {
+          "name": "Spellbinder",
+          "note": "+50% Duration at max: Godai Shuffle adds Duration in seconds straight to its damage, and it stretches Keremet Bubbles and Lost & Found Painting’s bonus."
+        },
+        {
+          "name": "Duplicator",
+          "note": "+2 Amount at max: multiplies Godai Shuffle's damage and adds Keremet Morbus projectiles."
+        },
+        {
+          "name": "Attractorb",
+          "note": "Kermet has no Magnet bonus; Attractorb drags in XP gems, food and the pickups Edge of the Earth pulls with Magnet."
+        }
+      ],
+      "arcanas": [
+        "VIII - Edge of the Earth",
+        "IX - Divine Bloodline",
+        "X - Beginning"
+      ],
+      "whyItWorks": "Kermet (listed as \"Keremet\" on the wiki) begins with +20 Armor, +2.0 Recovery and -100% Move Speed, and he also starts with an extra free Lost & Found Painting (XVII): +1% Duration every level plus a -50%/+50% Duration oscillation. Edge of the Earth (VIII) fixes his biggest flaw by locking Move Speed at +100%, lets him walk through walls, doubles the maximum number of light sources, and grants +3 Thorns — 30 retaliatory damage to enemies he touches — while his Magnet pulls chests, light sources and floor items to him. Divine Bloodline (IX) is where the Armor pays off: enemies that touch you take 10 flat damage per Armor (200+ at his starting 20, up to 500+ at the +50 Armor cap, reached far sooner here thanks to the Armor passive), the listed weapons (Victory Sword) gain +5 flat damage per Armor up to +250, all weapons gain +0.1 flat damage per missing HP with no cap, and every kill with retaliatory damage — touch damage, Thorns, Victory Sword’s retaliation — grants +0.5 Max Health. Armor as a passive adds +5 Armor and +50% retaliatory damage because every point of Armor also boosts retaliatory damage by 10%. Overhealing by +8 re-triggers Keremet Morbus, and Kermet’s +5% Might/Curse and Move Speed every 10 levels (up to level 40) round him out. Duration is his second scaling axis: Godai Shuffle adds Duration in seconds to its damage and multiplies by Amount, Seraphic Cry turns Duration into extra beams, and Lost & Found Painting gives +1% Duration per level for free.",
+      "howToPlay": [
+        "Unlock Kermet/Keremet in Ode to Castlevania (obtain the Black Disk, then defeat Keremet as Jonathan & Charlotte or Charlotte & Jonathan) and play him anywhere — Edge of the Earth removes his -100% Move Speed problem. He starts with Keremet Bubbles and a free Lost & Found Painting.",
+        "Take VIII - Edge of the Earth first: +3 Thorns, fixed +100% Move Speed, wall-walking, light sources destroyed on contact and doubled on the map. Then IX - Divine Bloodline for the Armor-scaling touch damage and Max Health snowball, then X - Beginning (+3 Amount on your starting weapon line).",
+        "Take Armor early (it is mandatory at max level for Keremet Morbus and doubles as Divine Bloodline fuel) and evolve Keremet Bubbles into Keremet Morbus. Draft Iron Ball + the same Armor for Wrecking Ball.",
+        "Build Godai Shuffle (Four Seasons + max Candelabrador) and Seraphic Cry (Santa Javelin + max Clover), and add Victory Sword as the fifth weapon; Spellbinder and Duplicator turn Duration and Amount into Godai Shuffle damage and more Keremet Morbus bubbles.",
+        "Walk into enemies on purpose: Divine Bloodline makes anything that touches you take 10 x Armor, Edge of the Earth adds 30 Thorns damage, and every one of those retaliatory kills adds +0.5 Max Health. With Attractorb and Edge of the Earth, chests, light sources and floor items fly to you — remember that extra chests can open before you want them to evolve weapons.",
+        "Overheal when you can: Keremet's +2.0 base Recovery plus Floor Chicken and Little Hearts pushes you past full, and every +8 overheal re-triggers Keremet Morbus. Leveling to 30+ also adds Armor every 20 levels up to the +50 Armor cap and +5% Might/Curse every 10 levels up to level 40."
+      ],
+      "sources": [
+        {
+          "title": "Keremet",
+          "url": "https://vampire.survivors.wiki/w/Keremet"
+        },
+        {
+          "title": "Keremet Morbus",
+          "url": "https://vampire.survivors.wiki/w/Keremet_Morbus"
+        },
+        {
+          "title": "Keremet Bubbles",
+          "url": "https://vampire.survivors.wiki/w/Keremet_Bubbles"
+        },
+        {
+          "title": "Edge of the Earth (VIII)",
+          "url": "https://vampire.survivors.wiki/w/Edge_of_the_Earth_(VIII)"
+        },
+        {
+          "title": "Divine Bloodline (IX)",
+          "url": "https://vampire.survivors.wiki/w/Divine_Bloodline_(IX)"
+        },
+        {
+          "title": "Lost & Found Painting (XVII)",
+          "url": "https://vampire.survivors.wiki/w/Lost_%26_Found_Painting_(XVII)"
+        },
+        {
+          "title": "Beginning (X)",
+          "url": "https://vampire.survivors.wiki/w/Beginning_(X)"
+        },
+        {
+          "title": "Wrecking Ball",
+          "url": "https://vampire.survivors.wiki/w/Wrecking_Ball"
+        },
+        {
+          "title": "Iron Ball",
+          "url": "https://vampire.survivors.wiki/w/Iron_Ball"
+        },
+        {
+          "title": "Godai Shuffle",
+          "url": "https://vampire.survivors.wiki/w/Godai_Shuffle"
+        },
+        {
+          "title": "Four Seasons",
+          "url": "https://vampire.survivors.wiki/w/Four_Seasons"
+        },
+        {
+          "title": "Seraphic Cry",
+          "url": "https://vampire.survivors.wiki/w/Seraphic_Cry"
+        },
+        {
+          "title": "Victory Sword",
+          "url": "https://vampire.survivors.wiki/w/Victory_Sword"
+        },
+        {
+          "title": "Armor (item)",
+          "url": "https://vampire.survivors.wiki/w/Armor_(item)"
+        }
+      ],
+      "sourceNotes": "From the wiki pages Keremet (starts with extra Lost & Found Painting; +2.0 Recovery, +20 Armor, -100% Move Speed; +5% Move Speed/Might/Curse every 10 levels to 40; +1 Armor every 20 levels from 30 up to +50; +8 overheal retriggers Keremet Morbus; tips naming Legionnaire/Wrecking Ball/Divine Bloodline for his Armor, Wings/Attractorb for his immobility, and Godai Shuffle/Seraphic Cry for Duration), Keremet Morbus and Keremet Bubbles (Armor max requirement, hidden Keremet Bubbles kept on evolution), Edge of the Earth (VIII) (+3 Thorns = 30 retaliatory damage, Move Speed locked to +100%, wall-walking, Magnet attracts chests/light sources/floor items, doubled light source cap, Keremet + Divine Bloodline tip), Divine Bloodline (IX) (10 flat damage per Armor to touchers, +5 per Armor on listed weapons up to +250, +0.1 per missing HP uncapped, +0.5 Max Health per retaliatory kill), Lost & Found Painting (XVII), Beginning (X) (+3 Amount to the main weapon), Iron Ball/Wrecking Ball, Godai Shuffle/Four Seasons (damage formula), Seraphic Cry, Victory Sword and Armor (item) (+5 Armor and +50% retaliatory damage at max; Armor max required for Keremet Morbus). The character field must be spelled \"Kermet\" to match the planner dataset, which lists the playable character under that name; the wiki page is Keremet. Choice of Arcana three (Beginning) and the passive list is ours."
+    },
+    {
+      "id": "crewmate-dino-task-tour",
+      "title": "Crewmate Dino's Task Tour: Six Emergency Meeting Evolutions",
+      "tagline": "Six Emergency Meeting evolutions, and every maxed mini feeds Dino's stat snowball.",
+      "category": "dlc-showcase",
+      "difficulty": "intermediate",
+      "requiresDlc": [
+        "emergency-meeting"
+      ],
+      "character": "Crewmate Dino",
+      "stage": "Polus Replica",
+      "weapons": [
+        {
+          "name": "Emergency Meeting",
+          "note": "Report! (max, lvl 8; Crewmate Dino's starter) + Mini Crewmate (Garlic) (max); cone of soundwaves plus a periodic random enemy type 'voted out' and destroyed."
+        },
+        {
+          "name": "Crossed Wires",
+          "note": "Lucky Swipe (max) + Mini Engineer (Lightning) (max); matching coloured wires connect for pulses and then continuous electricity."
+        },
+        {
+          "name": "Clear Asteroids",
+          "note": "Clear Debris (max) + Mini Guardian (Laurel) (max); a crosshair shoots drifting asteroids, explosions scale with Amount."
+        },
+        {
+          "name": "Rocket Science",
+          "note": "Science Rocks (max) + Mini Scientist (Water) (max); step on the numbered buttons 1-5 in order to call rocket engines."
+        },
+        {
+          "name": "Unjust Ejection",
+          "note": "Just Vent (max) + Mini Shapeshifter (Bone) (max); a hatch sucks enemies in and instantly kills most of them."
+        },
+        {
+          "name": "Impostongue",
+          "note": "Sharp Tongue (max) + Mini Impostor (Knife) (max); seeking tongues plus a red flash blast, with 4x crits that Slash doubles."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Mini Crewmate (Garlic)",
+          "note": "Must be max level — evolver for Emergency Meeting; a Polus Replica stage item. Consumed on evolution, so it is replaced by a real passive afterwards."
+        },
+        {
+          "name": "Mini Engineer (Lightning)",
+          "note": "Must be max level — evolver for Crossed Wires; Polus Replica stage item; consumed on evolution."
+        },
+        {
+          "name": "Mini Guardian (Laurel)",
+          "note": "Must be max level — evolver for Clear Asteroids; Polus Replica stage item; consumed on evolution."
+        },
+        {
+          "name": "Mini Scientist (Water)",
+          "note": "Must be max level — evolver for Rocket Science; Polus Replica stage item; consumed on evolution."
+        },
+        {
+          "name": "Mini Shapeshifter (Bone)",
+          "note": "Must be max level — evolver for Unjust Ejection; Polus Replica stage item; consumed on evolution."
+        },
+        {
+          "name": "Mini Impostor (Knife)",
+          "note": "Must be max level — evolver for Impostongue; Polus Replica stage item; consumed on evolution."
+        }
+      ],
+      "arcanas": [
+        "XVI - Slash",
+        "I - Sapphire Mist",
+        "XVIII - Boogaloo of Illusions"
+      ],
+      "whyItWorks": "Crewmate Dino gains permanent stat bonuses every time a unique weapon or passive item reaches its maximum level, with no limit: maxed active weapons give a random +4% Might/Speed/Duration/Area multiplied by the weapon’s level, and maxed passives give Max Health, Recovery, Armor, Move Speed, Cooldown, Amount, Revival, Magnet, Luck or Growth scaled by the passive’s level. Emergency Meeting weapons are the perfect engine because each evolution swallows its mini passive: the mini hits max level (one passive trigger), is consumed to evolve the weapon, and the evolved weapon enters play already at max level (another active trigger) while freeing the slot. Six evolutions therefore fire twelve triggers before you add normal passives. Slash doubles all critical damage, turning Impostongue’s 4x crits into 8x; Sapphire Mist adds a 28% chance scaled by Luck for any weapon to fire twice; Boogaloo gives Area plus +1% Area per level for Clear Asteroids’ explosions, Unjust Ejection’s hatch, Emergency Meeting’s cone and Impostongue. Every Emergency Meeting weapon is also a solid stand-alone clear tool: Emergency Meeting deletes a random enemy type each cast, Crossed Wires floods the screen with lightning once all four wires connect, Clear Asteroids clusters explosions, Unjust Ejection instantly kills whatever the hatch swallows, and Rocket Science’s 1-5 button order calls a screen-wide rocket barrage.",
+      "howToPlay": [
+        "Unlock Crewmate Dino by finding and opening the coffin in Polus Replica, then play them there. Polus Replica conveniently places Mini Crewmate, Mini Engineer, Mini Shapeshifter, Mini Guardian, Mini Impostor and Mini Scientist as stage items around the map, and adds an Arcana chest to the far south.",
+        "Take XVI - Slash first, I - Sapphire Mist second, XVIII - Boogaloo of Illusions third. Dino starts with Report! and +20% Move Speed.",
+        "Draft one weapon at a time and grab its matching Mini from the stage (or level-ups) once the weapon is at least level 2. Keep an eye on your passive slots: each mini occupies one until its weapon reaches max and a chest evolves it; then the mini is consumed and the slot opens again for the Crown/Spinach/Empty Tome-type passives you actually want.",
+        "Evolve Report! -> Emergency Meeting, Lucky Swipe -> Crossed Wires, Clear Debris -> Clear Asteroids, Science Rocks -> Rocket Science, Just Vent -> Unjust Ejection and Sharp Tongue -> Impostongue. Every mini at max and every evolved weapon at max triggers Dino's passive stat gain.",
+        "For Rocket Science, walk over the numbered buttons in ascending order (1 to 5) for the rocket-engine barrage; for Crossed Wires let the wires connect and stay near the connected line; for Unjust Ejection turn around when the hatch is about to fire again to trigger its push wall once Cooldown is low enough.",
+        "Once a mini is consumed, spend that freed passive slot on a normal passive: maxing it gives another Dino stat roll (passives give Max Health, Recovery, Armor, Move Speed, Cooldown, Amount, Revival, Magnet, Luck or Growth scaled by level). Hail from the Future is not needed here, but the wiki also notes its Candyboxes and Arma Dios can feed Dino up to fourteen extra stat triggers."
+      ],
+      "sources": [
+        {
+          "title": "Crewmate Dino",
+          "url": "https://vampire.survivors.wiki/w/Crewmate_Dino"
+        },
+        {
+          "title": "Emergency Meeting",
+          "url": "https://vampire.survivors.wiki/w/Emergency_Meeting"
+        },
+        {
+          "title": "Report!",
+          "url": "https://vampire.survivors.wiki/w/Report!"
+        },
+        {
+          "title": "Emergency Meeting (weapon)",
+          "url": "https://vampire.survivors.wiki/w/Emergency_Meeting_(weapon)"
+        },
+        {
+          "title": "Lucky Swipe",
+          "url": "https://vampire.survivors.wiki/w/Lucky_Swipe"
+        },
+        {
+          "title": "Crossed Wires",
+          "url": "https://vampire.survivors.wiki/w/Crossed_Wires"
+        },
+        {
+          "title": "Clear Debris",
+          "url": "https://vampire.survivors.wiki/w/Clear_Debris"
+        },
+        {
+          "title": "Clear Asteroids",
+          "url": "https://vampire.survivors.wiki/w/Clear_Asteroids"
+        },
+        {
+          "title": "Science Rocks",
+          "url": "https://vampire.survivors.wiki/w/Science_Rocks"
+        },
+        {
+          "title": "Rocket Science",
+          "url": "https://vampire.survivors.wiki/w/Rocket_Science"
+        },
+        {
+          "title": "Just Vent",
+          "url": "https://vampire.survivors.wiki/w/Just_Vent"
+        },
+        {
+          "title": "Unjust Ejection",
+          "url": "https://vampire.survivors.wiki/w/Unjust_Ejection"
+        },
+        {
+          "title": "Sharp Tongue",
+          "url": "https://vampire.survivors.wiki/w/Sharp_Tongue"
+        },
+        {
+          "title": "Impostongue",
+          "url": "https://vampire.survivors.wiki/w/Impostongue"
+        },
+        {
+          "title": "Slash (XVI)",
+          "url": "https://vampire.survivors.wiki/w/Slash_(XVI)"
+        },
+        {
+          "title": "Sapphire Mist (I)",
+          "url": "https://vampire.survivors.wiki/w/Sapphire_Mist_(I)"
+        },
+        {
+          "title": "Boogaloo of Illusions (XVIII)",
+          "url": "https://vampire.survivors.wiki/w/Boogaloo_of_Illusions_(XVIII)"
+        },
+        {
+          "title": "Polus Replica",
+          "url": "https://vampire.survivors.wiki/w/Polus_Replica"
+        }
+      ],
+      "sourceNotes": "From the wiki pages Crewmate Dino (stat tables for maxed active and passive weapons, no cap, tip that Emergency Meeting weapons are effective because the mini evolution item is subsumed, and the Hail from the Future note), Emergency Meeting DLC page, Report!/Emergency Meeting (weapon), Lucky Swipe/Crossed Wires, Clear Debris/Clear Asteroids, Science Rocks/Rocket Science, Just Vent/Unjust Ejection, Sharp Tongue/Impostongue (4x crits, Slash -> 8x, Mini max requirement), Slash (XVI) (doubles all critical damage), Sapphire Mist (I) (28% x Luck double activation), Boogaloo of Illusions (XVIII) and Polus Replica (stage items: the mini passives, Lifesign Scan and the Arcana chest). The planner note: the six listed passives are the mini passives the evolutions consume; in game each is swallowed on evolution and the slot should be refilled with a normal passive such as Crown, Spinach, Empty Tome or Clover. Choice of the six evolutions and the three Arcanas is ours."
+    },
+    {
+      "id": "bill-rizer-contra-bullet-hell",
+      "title": "Bill Rizer's Contra Bullet Hell: Five Guns, Two Drones Each",
+      "tagline": "Five Operation Guns evolutions share one slot-free power-up and fire exploding bullets.",
+      "category": "dlc-showcase",
+      "difficulty": "intermediate",
+      "requiresDlc": [
+        "operation-guns"
+      ],
+      "character": "Bill Rizer",
+      "stage": "Neo Galuga",
+      "weapons": [
+        {
+          "name": "Prototype A",
+          "note": "Long Gun (max, lvl 8; Bill Rizer's starter) + Weapon Power-Up (consumed); helix fire plus two jet drones that copy the Long Gun."
+        },
+        {
+          "name": "Prototype B",
+          "note": "Short Gun (max) + Weapon Power-Up + Bracer (max); 30% chance of 3x critical hits and two drones that can shoot in any direction."
+        },
+        {
+          "name": "Prototype C",
+          "note": "Spread Shot (max) + Weapon Power-Up + Empty Tome (max); two drones fire Spread Shot projectiles in any direction."
+        },
+        {
+          "name": "Pronto Beam",
+          "note": "C-U-Laser (max) + Weapon Power-Up + Tiragisú (max); lasers that split into smaller beams on hitting enemies, which split again."
+        },
+        {
+          "name": "Fire-L3GS",
+          "note": "Firearm (max) + Weapon Power-Up + Candelabrador (max); fire wave that releases another wave when it destroys a light source."
+        }
+      ],
+      "passives": [
+        {
+          "name": "Bracer",
+          "note": "Must be max level — evolver for Prototype B; +50% Speed at max, which also feeds Pale Diamond Incursion's Speed-based cooldown bonus."
+        },
+        {
+          "name": "Empty Tome",
+          "note": "Must be max level — evolver for Prototype C; -40% Cooldown at max."
+        },
+        {
+          "name": "Tiragisú",
+          "note": "Must be max level — evolver for Pronto Beam; +2 Revivals at max."
+        },
+        {
+          "name": "Candelabrador",
+          "note": "Must be max level — evolver for Fire-L3GS; +50% Area at max."
+        },
+        {
+          "name": "Weapon Power-Up",
+          "note": "Slot-free Operation Guns item: +1 Revival and it levels a random weapon; one is consumed by each gun evolution. Four are stage items on Neo Galuga and it keeps returning as a level-up choice after being consumed."
+        },
+        {
+          "name": "Spinach",
+          "note": "+50% Might at max."
+        }
+      ],
+      "arcanas": [
+        "V - Pale Diamond Incursion",
+        "XIX - Heart of Fire",
+        "XVI - Slash"
+      ],
+      "whyItWorks": "Operation Guns weapons evolve with a Weapon Power-Up plus one ordinary passive, and the Weapon Power-Up does not occupy a passive slot (it even returns as a level-up option after each evolution while keeping its +1 Revival). Bill Rizer starts with Long Gun and gains 2.5% projectile Speed (to +50%) and 1% Might with no cap at exponential kill thresholds (100, 130, 169, 220 ...). Pale Diamond Incursion (V) is the engine: it makes the listed guns aim at the nearest enemy and gives them a cooldown multiplier equal to Speed (x2 at +100% Speed, up to x5 at +400%), independent of the normal Cooldown cap. It affects the main attacks of Long Gun/Prototype A, Short Gun/Prototype B and Spread Shot/Prototype C, while Bracer (+50% Speed) and Bill’s own kill-threshold Speed bonuses push that multiplier up, and Empty Tome layers a further -40% Cooldown on top. Heart of Fire (XIX) makes the projectiles of Long Gun/Prototype A, Short Gun/Prototype B, Spread Shot/Prototype C and Firearm/Fire-L3GS explode for 50% of base damage on contact, which massively widens the low-pierce guns; Fire-L3GS also releases an extra wave whenever it breaks a light source. Slash (XVI) doubles all critical damage, so Prototype B’s 30% chance of 3x crits becomes 6x. Pronto Beam, Firearm/Fire-L3GS and Prototype A’s drones fill the screen while Spinach and the Weapon Power-Ups’ revivals keep you alive.",
+      "howToPlay": [
+        "Unlock Bill Rizer by opening his coffin in Neo Galuga, then play him there. Neo Galuga has four Weapon Power-Up stage items, and Operation Guns light sources can drop the special Barrier, Rapid Fire and Grenade pickups for Bill.",
+        "Take V - Pale Diamond Incursion first, XIX - Heart of Fire second and XVI - Slash third. Pale Diamond forces the listed guns to aim at the nearest enemy, which removes the classic facing problem of Long Gun, Short Gun and Spread Shot.",
+        "Draft Long Gun -> Prototype A first (Long Gun max + any Weapon Power-Up), then the other four guns: Short Gun + Bracer (max) + Weapon Power-Up -> Prototype B; Spread Shot + Empty Tome (max) + Weapon Power-Up -> Prototype C; C-U-Laser + Tiragisú (max) + Weapon Power-Up -> Pronto Beam; Firearm + Candelabrador (max) + Weapon Power-Up -> Fire-L3GS.",
+        "Collect every Weapon Power-Up you see: each one gives +1 Revival and levels a random weapon, is consumed by the next gun evolution, and then re-enters the level-up pool while you keep the Revival. Four sit on Neo Galuga as stage items.",
+        "Stack Speed for Pale Diamond Incursion: Bracer max gives +50% Speed on top of Bill's kill-threshold bonuses (up to +50% from 2.5% increments), which makes the main guns aim at the nearest enemy and fire far faster than the Cooldown stat alone allows. Empty Tome's -40% Cooldown applies on top. Keep moving so the guns face the horde.",
+        "Watch your weapon count: all five guns use five of the six weapon slots, and each evolution keeps its slot. If you want a sixth weapon avoid anything that needs Candelabrador, Bracer, Empty Tome or Tiragisú: they are already committed as catalysts."
+      ],
+      "sources": [
+        {
+          "title": "Bill Rizer",
+          "url": "https://vampire.survivors.wiki/w/Bill_Rizer"
+        },
+        {
+          "title": "Long Gun",
+          "url": "https://vampire.survivors.wiki/w/Long_Gun"
+        },
+        {
+          "title": "Short Gun",
+          "url": "https://vampire.survivors.wiki/w/Short_Gun"
+        },
+        {
+          "title": "Spread Shot",
+          "url": "https://vampire.survivors.wiki/w/Spread_Shot"
+        },
+        {
+          "title": "C-U-Laser",
+          "url": "https://vampire.survivors.wiki/w/C-U-Laser"
+        },
+        {
+          "title": "Firearm",
+          "url": "https://vampire.survivors.wiki/w/Firearm"
+        },
+        {
+          "title": "Prototype A",
+          "url": "https://vampire.survivors.wiki/w/Prototype_A"
+        },
+        {
+          "title": "Prototype B",
+          "url": "https://vampire.survivors.wiki/w/Prototype_B"
+        },
+        {
+          "title": "Prototype C",
+          "url": "https://vampire.survivors.wiki/w/Prototype_C"
+        },
+        {
+          "title": "Pronto Beam",
+          "url": "https://vampire.survivors.wiki/w/Pronto_Beam"
+        },
+        {
+          "title": "Fire-L3GS",
+          "url": "https://vampire.survivors.wiki/w/Fire-L3GS"
+        },
+        {
+          "title": "Weapon Power-Up",
+          "url": "https://vampire.survivors.wiki/w/Weapon_Power-Up"
+        },
+        {
+          "title": "Pale Diamond Incursion (V)",
+          "url": "https://vampire.survivors.wiki/w/Pale_Diamond_Incursion_(V)"
+        },
+        {
+          "title": "Heart of Fire (XIX)",
+          "url": "https://vampire.survivors.wiki/w/Heart_of_Fire_(XIX)"
+        },
+        {
+          "title": "Slash (XVI)",
+          "url": "https://vampire.survivors.wiki/w/Slash_(XVI)"
+        },
+        {
+          "title": "Neo Galuga",
+          "url": "https://vampire.survivors.wiki/w/Neo_Galuga"
+        }
+      ],
+      "sourceNotes": "Our own Operation Guns composition from the wiki pages Bill Rizer (kill-threshold Speed and Might bonuses, special pickups), Long Gun/Short Gun/Spread Shot/C-U-Laser/Firearm (stats, crit chance on Prototype B), Prototype A/B/C, Pronto Beam and Fire-L3GS (drone behavior, splitting lasers, light-source fire wave), Weapon Power-Up (slot-free, +1 Revival, random weapon level, 4 on Neo Galuga, consumed on evolution), Pale Diamond Incursion (V) (nearest-enemy targeting, Speed-based cooldown multiplier capped at +400% Speed, affected-weapon list including main attacks only), Heart of Fire (XIX) (explosion list; it does not list C-U-Laser/Pronto Beam) and Slash (XVI) (doubles critical damage). The five-gun lineup, the three Arcanas and the passive list are our picks; the wiki's Fire-L3GS tip about pairing it with Greatest Jubilee is noted but left out to stay within the five weapon slots."
+    }
+  ]
+}

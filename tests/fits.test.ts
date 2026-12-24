@@ -1,0 +1,190 @@
+﻿import { describe, expect, it } from 'vitest'
+import datasetJson from '../src/data/dataset.json'
+import gifs from '../src/data/gifs.json'
+import { createIndex } from '../src/lib/dataset'
+import { computeFits, fitItemsForTab, fitStrength, primaryGroup, weaponNeedCaption, type FitMap } from '../src/lib/fits'
+import { evaluate } from '../src/lib/engine'
+import type { BuildState, Dataset } from '../src/lib/types'
+
+const index = createIndex(datasetJson as unknown as Dataset, gifs as Record<string, boolean>)
+const make = (partial: Partial<BuildState> = {}): BuildState => ({ weapons: [], passives: [], arcanas: [], ...partial })
+const fitsFor = (partial: Partial<BuildState>): FitMap => {
+  const build = make(partial)
+  return computeFits(index, build, evaluate(index, build))
+}
+const kinds = (fits: FitMap, id: string) => (fits.get(id) ?? []).map((reason) => reason.kind)
+const labels = (fits: FitMap, id: string) => (fits.get(id) ?? []).map((reason) => reason.label)
+
+describe('"Fits my build" reasons', () => {
+  it('is empty for an empty build', () => {
+    expect(fitsFor({}).size).toBe(0)
+  })
+
+  it('shows the missing passive that finishes a recipe, including the max-level hint', () => {
+    const fits = fitsFor({ characterId: 'antonio' }) // Whip locked → Bloody Tear needs Hollow Heart
+    expect(kinds(fits, 'health')).toContain('completes')
+    const reason = fits.get('health')!.find((r) => r.kind === 'completes')!
+    expect(reason.label).toBe('→ Bloody Tear')
+    expect(reason.detail).toMatch(/Finishes Bloody Tear/)
+    expect(reason.detail).toMatch(/Hollow Heart/)
+    expect(reason.tone).toBe('gold')
+    expect(fitStrength([reason])).toBe(1) // only this one item is missing
+
+    // Hellfire's Spinach is not flagged max-level on the wiki; Carnagon Heart's Spinach is.
+    const hellfire = fitsFor({ weapons: ['firewand'] })
+    expect(labels(hellfire, 'might')).toContain('→ Hellfire')
+    const carnagon = fitsFor({ weapons: ['garneton'] })
+    const spinach = carnagon.get('might')!.find((r) => r.kind === 'completes')!
+    expect(spinach.label).toBe('→ Carnagon Heart · max')
+    expect(spinach.detail).toMatch(/max level/)
+  })
+
+  it('shows a started recipe exactly once — as the missing base weapon, never as a duplicate result tile', () => {
+    // Only Hollow Heart picked: Whip is the single actionable pick; Bloody Tear is NOT repeated as a tile
+    const passiveOnly = fitsFor({ passives: ['health'] })
+    const whip = passiveOnly.get('whip')!.find((r) => r.kind === 'completes')!
+    expect(whip.label).toBe('→ Bloody Tear')
+    expect(whip.detail).toMatch(/only this/)
+    expect(passiveOnly.has('whip_')).toBe(false)
+    expect(fitItemsForTab(passiveOnly, index, 'weapons').has('whip_')).toBe(false)
+    expect(fitItemsForTab(passiveOnly, index, 'weapons').has('whip')).toBe(true)
+
+    // Only Whip picked: the passive is the single actionable pick; the result tile is not repeated either
+    const weaponOnly = fitsFor({ weapons: ['whip'] })
+    expect(labels(weaponOnly, 'health')).toContain('→ Bloody Tear')
+    expect(weaponOnly.has('whip_')).toBe(false)
+  })
+
+  it('shows nothing for a recipe that is already complete and suggests the next chain step instead', () => {
+    const fits = fitsFor({ characterId: 'antonio', passives: ['health'] })
+    expect(fits.has('whip_')).toBe(false)
+    expect(kinds(fits, 'health').includes('completes')).toBe(false)
+    // Fuwalafuwaloo needs Vento Sacro now that Bloody Tear exists
+    expect(labels(fits, 'vento')).toContain('→ Fuwalafuwaloo')
+    expect(fits.has('vento_')).toBe(false)
+  })
+
+  it('mentions a recipe once per missing item when two started chains wait for the same passive', () => {
+    // Whip + Vento Sacro: Hollow Heart finishes Bloody Tear directly AND is the last item missing for Fuwalafuwaloo
+    const fits = fitsFor({ weapons: ['whip', 'vento'] })
+    const healthLabels = labels(fits, 'health')
+    expect(healthLabels).toContain('→ Bloody Tear')
+    expect(healthLabels).toContain('→ Fuwalafuwaloo')
+    const chain = fits.get('health')!.find((r) => r.label === '→ Fuwalafuwaloo')!
+    expect(chain.detail).toMatch(/recipe chain/)
+    // no result tiles duplicated
+    expect(fits.has('whip_')).toBe(false)
+    expect(fits.has('vento_')).toBe(false)
+  })
+
+  it('sorts closer completions first (one missing item before two)', () => {
+    // Whip picked: Bloody Tear is missing only Hollow Heart (strength 1); nothing else shares Whip.
+    const one = fitsFor({ weapons: ['whip', 'firewand'] }) // health → Bloody Tear (1), might → Hellfire (1)
+    expect(fitStrength(one.get('health')!)).toBe(1)
+    expect(fitStrength(one.get('might')!)).toBe(1)
+    // Hollow Heart alone: Bloody Tear misses only Whip (1); Big Fuzzy Fist misses Claw + Weapon Power-Up (2)
+    const two = fitsFor({ passives: ['health'] })
+    expect(fitStrength(two.get('whip')!)).toBe(1)
+    expect(fitStrength(two.get('claw')!)).toBeGreaterThan(fitStrength(two.get('whip')!))
+  })
+
+  it('explains Arcana synergy in both directions', () => {
+    // Selected Arcana with no empowered items yet → boosted items are suggested
+    const onlyArcana = fitsFor({ arcanas: ['arcana16'] }) // XVI - Slash
+    const knife = onlyArcana.get('knife')!.find((r) => r.kind === 'arcana-empowers')!
+    expect(knife.label).toBe('Boosted by XVI')
+    expect(knife.detail).toMatch(/XVI - Slash/)
+    expect(knife.tone).toBe('violet')
+    expect(kinds(onlyArcana, 'arcana16')).toEqual([])
+
+    // Owned items + matching Arcana → the Arcana itself fits the build
+    const withKnife = fitsFor({ weapons: ['knife'], arcanas: ['arcana1'] })
+    const arcana = withKnife.get('arcana16')!.find((r) => r.kind === 'arcana-empowers')!
+    expect(arcana.label).toBe('Empowers 1 of yours')
+    expect(arcana.detail).toMatch(/Knife/)
+  })
+
+  it('points at the character that completes a morph you own ingredients for', () => {
+    const fits = fitsFor({ weapons: ['bone'], passives: ['chaosmalachite'] })
+    const unlock = fits.get('mortaccio')!.find((r) => r.kind === 'morph-unlock')!
+    expect(unlock.label).toBe('Unlocks Anima of Mortaccio')
+    expect(unlock.detail).toMatch(/Mortaccio/)
+    expect(unlock.tone).toBe('violet')
+    // not suggested when that character is already selected
+    expect(kinds(fitsFor({ characterId: 'mortaccio', passives: ['chaosmalachite'] }), 'mortaccio')).toEqual([])
+  })
+
+  it('highlights stages whose free pickups cover missing ingredients', () => {
+    const fits = fitsFor({ weapons: ['firewand'] }) // Hellfire waits for Spinach (might)
+    const forest = fits.get('forest')!.find((r) => r.kind === 'stage-provides')!
+    expect(forest.label).toBe('Free: Spinach')
+    expect(forest.detail).toMatch(/Spawns Spinach/)
+    expect(forest.tone).toBe('blue')
+    // a stage without Spinach does not fit this build
+    expect(kinds(fits, 'library')).toEqual([])
+  })
+
+  it('lists characters that already start with something you picked', () => {
+    const fits = fitsFor({ weapons: ['whip'] })
+    const antonio = fits.get('antonio')!.find((r) => r.kind === 'character-kit')!
+    expect(antonio.label).toBe('Starts with Whip')
+    expect(antonio.detail).toMatch(/natural fit/)
+  })
+
+  it('groups items by their strongest reason per tab and keeps result tiles out', () => {
+    const fits = fitsFor({ weapons: ['whip', 'firewand'], passives: ['health'] })
+    expect(primaryGroup('weapons', fits.get('vento')!)).toBe('completes')
+    expect(primaryGroup('passives', fits.get('might')!)).toBe('completes')
+    expect(primaryGroup('stages', fits.get('forest')!)).toBe('stage-provides')
+    expect(fitItemsForTab(fits, index, 'weapons').has('vento')).toBe(true)
+    expect(fitItemsForTab(fits, index, 'weapons').has('whip_')).toBe(false)
+    expect(fitItemsForTab(fits, index, 'passives').has('might')).toBe(true)
+    expect(fitItemsForTab(fits, index, 'stages').has('forest')).toBe(true)
+    // Choosing Mad Forest supplies Spinach for free → Hellfire is ready and Spinach is no longer suggested
+    const withStage = fitsFor({ weapons: ['whip', 'firewand'], passives: ['health'], stageId: 'forest' })
+    expect(kinds(withStage, 'might')).toEqual([])
+    // hidden stage relics never appear in the passive fits
+    const withRings = fitsFor({ weapons: ['lancet'] })
+    expect(fitItemsForTab(withRings, index, 'passives').has('ring1')).toBe(false)
+  })
+
+  it('does not suggest items that are already owned or fixed', () => {
+    const fits = fitsFor({ characterId: 'antonio', passives: ['health'] })
+    expect(kinds(fits, 'health').includes('completes')).toBe(false)
+    expect(kinds(fits, 'whip').includes('completes')).toBe(false)
+  })
+})
+
+describe('weapon evolution captions (shown under base weapon tiles and in the build slot)', () => {
+  const cap = (id: string, partial: Partial<BuildState> = {}) => {
+    const build = make(partial)
+    return weaponNeedCaption(index, index.byId.get(id)!, evaluate(index, build))
+  }
+
+  it('names the passive an evolution needs (compact "+ Name" caption) and turns green when you own it', () => {
+    expect(cap('whip')).toMatchObject({ text: '+ Hollow Heart', tone: 'gold' })
+    expect(cap('whip')?.full).toBe('Evolves into Bloody Tear — needs Hollow Heart')
+    expect(cap('whip', { characterId: 'antonio', passives: ['health'] })).toMatchObject({ text: '+ Hollow Heart', tone: 'green' })
+    expect(cap('whip', { stageId: 'forest' })).toMatchObject({ text: '+ Hollow Heart', tone: 'green' })
+    expect(cap('firewand')).toMatchObject({ text: '+ Spinach', tone: 'gold' })
+    expect(cap('garneton')).toMatchObject({ text: '+ Spinach (max)', tone: 'gold' })
+    expect(cap('sword')).toMatchObject({ text: "+ Torrona's Box (max)", tone: 'gold' })
+    // Two requirements: first one + a count, the full list via `full`
+    expect(cap('lancet')).toMatchObject({ text: '+ Silver Ring (max) +1', tone: 'gold' })
+    expect(cap('lancet')?.full).toContain('Silver Ring (max) + Gold Ring (max)')
+  })
+
+  it('describes union partners or passive-free evolutions', () => {
+    expect(cap('bird1')).toMatchObject({ text: '+ Ebony Wings', tone: 'gold' }) // Peachone → Vandalier with Ebony Wings
+    expect(cap('bird2')).toMatchObject({ text: '+ Peachone', tone: 'gold' })
+    expect(cap('bracelet')).toMatchObject({ text: '→ Bi-Bracelet', tone: 'green' })
+    // Phieraggi needs its partner weapon AND Tiragisú
+    expect(cap('guns1')).toMatchObject({ text: '+ Eight The Sparrow +1', tone: 'gold' })
+    expect(cap('guns1')?.full).toContain('Eight The Sparrow + Tiragisú')
+  })
+
+  it('returns nothing for weapons without an evolution recipe', () => {
+    expect(cap('unsurpassed')).toBeUndefined()
+    expect(cap('health' as string)).toBeUndefined() // passives have no weapon caption
+  })
+})

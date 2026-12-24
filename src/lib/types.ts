@@ -138,6 +138,8 @@ export interface Dataset {
     sources: string[]
   }
   dlcs: Dlc[]
+  /** Character-specific Arcana pick limits (e.g. sigma: 5, nathan5: 5, chaos5: 1). */
+  arcanePicks?: Record<string, number>
   items: Item[]
   recipes: Recipe[]
 }
@@ -147,10 +149,14 @@ export interface BuildState {
   characterId?: string
   /** Base weapons placed in weapon slots, in the order they were picked. */
   weapons: string[]
-  /** Passives picked for the six passive slots. */
+  /** Passives picked for the passive slots. */
   passives: string[]
   arcanas: string[]
   stageId?: string
+  /** Party size for co-op / Party Mode: 2, 3 or 4 players (undefined or 1 = solo). */
+  players?: 1 | 2 | 3 | 4
+  /** Inverse Mode: the Merchant sells one extra Arcana for 20,000 gold. */
+  inverse?: boolean
 }
 
 export const EMPTY_BUILD: BuildState = { weapons: [], passives: [], arcanas: [] }

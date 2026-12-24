@@ -2,24 +2,34 @@
 import { useEffect, useRef, useState } from 'react'
 import { useApp } from '../state/AppState'
 import { Icon } from './icons'
+import { COOP_SLOTS } from '../lib/limits'
 
 interface HeaderProps {
   onSave: () => void
 }
 
 export function Header({ onSave }: HeaderProps) {
-  const { index, screen, setScreen, saved, shareUrl, pushToast, settings, toggleDlc, updateSettings } = useApp()
+  const { index, screen, setScreen, saved, shareUrl, pushToast, settings, toggleDlc, updateSettings, build, act } = useApp()
   const [dlcOpen, setDlcOpen] = useState(false)
+  const [runOpen, setRunOpen] = useState(false)
   const popoverRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    if (!dlcOpen) return
+    if (!dlcOpen && !runOpen) return
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setDlcOpen(false)
+      if (event.key === 'Escape') {
+        setDlcOpen(false)
+        setRunOpen(false)
+      }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [dlcOpen])
+  }, [dlcOpen, runOpen])
+
+  const players = build.players && build.players > 1 ? build.players : 1
+  const runLabel = `${players === 1 ? 'Solo' : `${players} players`}${build.inverse ? ' · Inverse' : ''}`
+  const setPlayers = (value: 1 | 2 | 3 | 4) => act({ type: 'setRunMode', players: value })
+  const toggleInverse = () => act({ type: 'setRunMode', inverse: !build.inverse })
 
   const copyLink = async () => {
     try {
@@ -82,7 +92,7 @@ export function Header({ onSave }: HeaderProps) {
 
       <div className="topbar-actions">
         <div className="popover-wrap">
-          <button type="button" className={`btn btn-ghost dlc-btn ${dlcOpen ? 'is-open' : ''}`} onClick={() => setDlcOpen((v) => !v)} aria-expanded={dlcOpen} aria-haspopup="dialog" title="Choose which content packs appear in the picker">
+          <button type="button" className={`btn btn-ghost dlc-btn ${dlcOpen ? 'is-open' : ''}`} onClick={() => { setDlcOpen((v) => !v); setRunOpen(false) }} aria-expanded={dlcOpen} aria-haspopup="dialog" title="Choose which content packs appear in the picker">
             <Icon name="sliders" size={15} />
             <span className="btn-label-wide">DLC</span>
             <span className="dlc-dots" aria-hidden="true">
@@ -136,6 +146,68 @@ export function Header({ onSave }: HeaderProps) {
                   <button type="button" className="btn btn-ghost btn-sm" onClick={() => setAll(false)}>
                     Base game only
                   </button>
+                </div>
+              </div>
+            </>
+          ) : null}
+        </div>
+
+        <div className="popover-wrap">
+          <button
+            type="button"
+            className={`btn btn-ghost run-btn ${runOpen ? 'is-open' : ''} ${players > 1 || build.inverse ? 'is-modified' : ''}`}
+            onClick={() => {
+              setRunOpen((v) => !v)
+              setDlcOpen(false)
+            }}
+            aria-expanded={runOpen}
+            aria-haspopup="dialog"
+            title="Run set-up: party size (co-op / Party Mode) and Inverse Mode — these change your slot and Arcana limits"
+          >
+            <Icon name="users" size={15} />
+            <span className="btn-label-wide">Run: {runLabel}</span>
+          </button>
+          {runOpen ? (
+            <>
+              <div className="popover-scrim" onClick={() => setRunOpen(false)} />
+              <div className="popover run-popover" role="dialog" aria-label="Run set-up">
+                <div className="popover-head">
+                  <h4>Run set-up</h4>
+                  <button type="button" className="slot-x" onClick={() => setRunOpen(false)} aria-label="Close">
+                    <Icon name="x" size={12} />
+                  </button>
+                </div>
+                <p className="popover-sub">Optional rules that change your limits. Both are off by default — hover the slot counters to see how they apply.</p>
+
+                <div className="run-group">
+                  <div className="run-group-title">
+                    Players <span>co-op / Party Mode</span>
+                  </div>
+                  <div className="seg" role="group" aria-label="Number of players">
+                    {([1, 2, 3, 4] as const).map((n) => (
+                      <button key={n} type="button" className={`seg-btn ${players === n ? 'is-active' : ''}`} aria-pressed={players === n} onClick={() => setPlayers(n)}>
+                        {n === 1 ? 'Solo' : `${n} players`}
+                      </button>
+                    ))}
+                  </div>
+                  <p className="run-hint">
+                    {players === 1
+                      ? 'Solo run: 6 weapon slots and 6 passive slots.'
+                      : `With ${players} players each player gets ${COOP_SLOTS[players]} weapon slots and ${COOP_SLOTS[players]} passive slots instead of 6. Arcana picks are shared by the whole party. Perkeo ignores the passive reduction.`}
+                  </p>
+                </div>
+
+                <div className="run-group">
+                  <div className="run-group-title">Inverse Mode</div>
+                  <button type="button" className={`dlc-row run-toggle ${build.inverse ? 'is-on' : ''}`} role="switch" aria-checked={Boolean(build.inverse)} onClick={toggleInverse}>
+                    <span className="dlc-name">Inverse Mode</span>
+                    <span className={`switch ${build.inverse ? 'is-on' : ''}`} aria-hidden="true">
+                      <i />
+                    </span>
+                  </button>
+                  <p className="run-hint">
+                    The Merchant sells <b>one extra Arcana</b> for 20,000 gold — and another one each 30-minute cycle in Endless Mode. Enemies are also tougher and gold is +200%, but only the extra Arcana pick changes the planner.
+                  </p>
                 </div>
               </div>
             </>

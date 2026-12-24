@@ -6,6 +6,7 @@ import { DlcChip, KindChip, KIND_LABEL } from './ItemBits'
 import { Icon } from './icons'
 import { useApp } from '../state/AppState'
 import { itemName, type RecipeStatus } from '../lib/engine'
+import type { FitReason } from '../lib/fits'
 import type { Item, Recipe } from '../lib/types'
 
 interface ItemChipProps {
@@ -315,7 +316,7 @@ function ItemDetails({ item, recipe }: { item: Item; recipe?: Recipe }) {
   return null
 }
 
-export function ItemCard({ item }: { item: Item }) {
+export function ItemCard({ item, why }: { item: Item; why?: FitReason[] }) {
   const { index } = useApp()
   const recipe = index.recipeByResult.get(item.id)
   const artSize = item.kind === 'character' ? 52 : item.kind === 'arcana' ? 50 : 44
@@ -341,6 +342,20 @@ export function ItemCard({ item }: { item: Item }) {
           </div>
         </div>
       </div>
+      {why && why.length > 0 ? (
+        <div className="card-why" aria-label="Why it fits your build">
+          <div className="card-why-head">
+            <Icon name="sparkles" size={12} /> Why it fits your build
+          </div>
+          <ul>
+            {why.map((reason, i) => (
+              <li key={i} className={`tone-${reason.tone}`}>
+                {reason.detail}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
       {item.description ? <p className="item-card-desc">{item.description}</p> : null}
       {item.tips ? <p className="item-card-tips">{item.tips}</p> : null}
       <ItemDetails item={item} recipe={recipe} />

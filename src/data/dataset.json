@@ -3,7 +3,7 @@
   "patch": "1.17",
   "patchName": "Biggus Discus",
   "gameVersion": "1.17.127",
-  "generatedAt": "2026-12-24T21:39:41.088Z",
+  "generatedAt": "2026-12-24T22:20:36.256Z",
   "sources": [
    "https://vampire.survivors.wiki/w/Evolution (and individual item pages, fetched 2026-12-24)",
    "https://github.com/Danmer/vs-build-planner (base metadata, through the 1.16-era fork henriquemf/vs-build-planner)"
@@ -74,6 +74,11 @@
    "color": "#9a6bf2"
   }
  ],
+ "arcanePicks": {
+  "sigma": 5,
+  "nathan5": 5,
+  "chaos5": 1
+ },
  "items": [
   {
    "id": "whip",
@@ -3468,7 +3473,8 @@
    "dlc": "moonspell",
    "description": "Gift. Will provide bonus Recovery and Revivals in exchange for Greed. Fully heals.",
    "rarity": 10,
-   "icon": "pearlmagatama.png"
+   "icon": "pearlmagatama.png",
+   "noSlot": true
   },
   {
    "id": "badge",
@@ -3553,7 +3559,8 @@
    "dlc": "emergency",
    "description": "",
    "extra": true,
-   "icon": "minicrewmate.webp"
+   "icon": "minicrewmate.webp",
+   "noSlot": true
   },
   {
    "id": "miniengineer",
@@ -3562,7 +3569,8 @@
    "dlc": "emergency",
    "description": "",
    "extra": true,
-   "icon": "miniengineer.webp"
+   "icon": "miniengineer.webp",
+   "noSlot": true
   },
   {
    "id": "minighost",
@@ -3571,7 +3579,8 @@
    "dlc": "emergency",
    "description": "",
    "extra": true,
-   "icon": "minighost.webp"
+   "icon": "minighost.webp",
+   "noSlot": true
   },
   {
    "id": "minishapeshifter",
@@ -3580,7 +3589,8 @@
    "dlc": "emergency",
    "description": "",
    "extra": true,
-   "icon": "minishapeshifter.webp"
+   "icon": "minishapeshifter.webp",
+   "noSlot": true
   },
   {
    "id": "miniguardian",
@@ -3589,7 +3599,8 @@
    "dlc": "emergency",
    "description": "",
    "extra": true,
-   "icon": "miniguardian.webp"
+   "icon": "miniguardian.webp",
+   "noSlot": true
   },
   {
    "id": "miniimpostor",
@@ -3598,7 +3609,8 @@
    "dlc": "emergency",
    "description": "",
    "extra": true,
-   "icon": "miniimpostor.webp"
+   "icon": "miniimpostor.webp",
+   "noSlot": true
   },
   {
    "id": "miniscientist",
@@ -3607,7 +3619,8 @@
    "dlc": "emergency",
    "description": "",
    "extra": true,
-   "icon": "miniscientist.webp"
+   "icon": "miniscientist.webp",
+   "noSlot": true
   },
   {
    "id": "minihorse",
@@ -3615,7 +3628,8 @@
    "kind": "passive",
    "dlc": "emergency",
    "description": "",
-   "icon": "minihorse.webp"
+   "icon": "minihorse.webp",
+   "noSlot": true
   },
   {
    "id": "powerup",
@@ -3624,7 +3638,8 @@
    "dlc": "operationguns",
    "description": "Levels up a random equipped weapon. Gives +1 Revival. Does not occupy a weapon slot",
    "extra": true,
-   "icon": "powerup.webp"
+   "icon": "powerup.webp",
+   "noSlot": true
   },
   {
    "id": "outersaboteur",
@@ -3633,7 +3648,8 @@
    "dlc": "antechamber",
    "description": "Gives you gold coins, then makes an improper use of your savings.",
    "rarity": 35,
-   "icon": "outersaboteur.png"
+   "icon": "outersaboteur.png",
+   "noSlot": true
   },
   {
    "id": "velvetdodecahedron",
@@ -3642,7 +3658,8 @@
    "dlc": "bloodmoon",
    "description": "Gift. Will provide bonus Growth and Greed in exchange for MaxHealth. Triggers LastBreath, OnRevival, and HPCritical skills.",
    "rarity": 10,
-   "icon": "velvetdodecahedron.png"
+   "icon": "velvetdodecahedron.png",
+   "noSlot": true
   },
   {
    "id": "bird3",
@@ -5625,10 +5642,11 @@
    "kind": "character",
    "dlc": "moonspell",
    "description": "",
-   "starts": [
+   "starts": [],
+   "icon": "megalomiangmoonspell.png",
+   "freeItems": [
     "argentflow"
-   ],
-   "icon": "megalomiangmoonspell.png"
+   ]
   },
   {
    "id": "spiritoso",
@@ -5650,7 +5668,10 @@
    "starts": [
     "bolle"
    ],
-   "icon": "spiritosa.png"
+   "icon": "spiritosa.png",
+   "freeItems": [
+    "bolle"
+   ]
   },
   {
    "id": "gekkojin",
@@ -5661,7 +5682,10 @@
    "starts": [
     "lunarmight"
    ],
-   "icon": "gekkojin.png"
+   "icon": "gekkojin.png",
+   "freeItems": [
+    "pearlmagatama"
+   ]
   },
   {
    "id": "eleanor",
@@ -6015,7 +6039,10 @@
    "starts": [
     "alchemywhip"
    ],
-   "icon": "leon.png"
+   "icon": "leon.png",
+   "freeItems": [
+    "svarogstatue"
+   ]
   },
   {
    "id": "sonia",
@@ -6037,7 +6064,10 @@
    "starts": [
     "dragonwhip"
    ],
-   "icon": "trevorb.png"
+   "icon": "trevorb.png",
+   "freeItems": [
+    "arcana10"
+   ]
   },
   {
    "id": "christoph",
@@ -6070,7 +6100,10 @@
    "starts": [
     "vanitaswhip"
    ],
-   "icon": "julius.png"
+   "icon": "julius.png",
+   "freeItems": [
+    "arcana19"
+   ]
   },
   {
    "id": "richterb",
@@ -6081,7 +6114,10 @@
    "starts": [
     "platinumwhip"
    ],
-   "icon": "richterb.png"
+   "icon": "richterb.png",
+   "freeItems": [
+    "arcana9"
+   ]
   },
   {
    "id": "quincy",
@@ -6103,7 +6139,10 @@
    "starts": [
     "tyrfing"
    ],
-   "icon": "reinhardt.png"
+   "icon": "reinhardt.png",
+   "freeItems": [
+    "arcana16"
+   ]
   },
   {
    "id": "alucard",
@@ -6114,7 +6153,13 @@
    "starts": [
     "alucartsorb"
    ],
-   "icon": "alucard.png"
+   "icon": "alucard.png",
+   "freeItems": [
+    "soulsteal",
+    "dominusanger",
+    "summonspirit",
+    "swordbrothers"
+   ]
   },
   {
    "id": "ericlec",
@@ -6169,7 +6214,10 @@
    "starts": [
     "ironshield"
    ],
-   "icon": "vincent5.png"
+   "icon": "vincent5.png",
+   "freeItems": [
+    "arcana15"
+   ]
   },
   {
    "id": "juste",
@@ -6235,7 +6283,10 @@
    "starts": [
     "luminatio"
    ],
-   "icon": "lisa5.png"
+   "icon": "lisa5.png",
+   "freeItems": [
+    "arcana20"
+   ]
   },
   {
    "id": "shaft5",
@@ -6258,7 +6309,10 @@
    "starts": [
     "globus"
    ],
-   "icon": "saintgerm.png"
+   "icon": "saintgerm.png",
+   "freeItems": [
+    "arcana12"
+   ]
   },
   {
    "id": "nathan5",
@@ -6269,7 +6323,10 @@
    "starts": [
     "sonicdash"
    ],
-   "icon": "nathan5.png"
+   "icon": "nathan5.png",
+   "freeItems": [
+    "arcana4"
+   ]
   },
   {
    "id": "cornell5",
@@ -6433,7 +6490,10 @@
    "starts": [
     "jetblackwhip"
    ],
-   "icon": "brauner.png"
+   "icon": "brauner.png",
+   "freeItems": [
+    "arcana21"
+   ]
   },
   {
    "id": "galamoth",
@@ -6443,9 +6503,12 @@
    "description": "God of time who seeks to overthrow Dracula. Starts with Power of Sire.",
    "special": true,
    "starts": [
-    "powerofsire"
+    "tenebristonitrus"
    ],
-   "icon": "galamoth.png"
+   "icon": "galamoth.png",
+   "freeItems": [
+    "lightning"
+   ]
   },
   {
    "id": "julia5",
@@ -6456,7 +6519,10 @@
    "starts": [
     "familiarforge"
    ],
-   "icon": "julia5.png"
+   "icon": "julia5.png",
+   "freeItems": [
+    "arcana6"
+   ]
   },
   {
    "id": "megaloeiz",
@@ -6490,7 +6556,7 @@
    "description": "Megalo form. Reach 100,000 kills in a run as Death.",
    "special": true,
    "starts": [
-    "clocktower5"
+    "axe_"
    ],
    "icon": "megalodeath.png"
   },
@@ -6501,7 +6567,9 @@
    "dlc": "castlevania",
    "description": "Belmont from a parallel timeline. Starts with Platinum Whip.",
    "starts": [
-    "platinumwhip"
+    "jetblackwhip",
+    "vibhutiwhip",
+    "vanitaswhip"
    ],
    "icon": "soleil.png"
   },
@@ -6513,7 +6581,8 @@
    "description": "Cult leader seeking dark power. Starts with Globus.",
    "special": true,
    "starts": [
-    "globus"
+    "luminatio",
+    "umbra5"
    ],
    "icon": "celia5.png"
   },
@@ -6525,7 +6594,7 @@
    "description": "Dark Lord candidate with copying ability. Starts with Umbra.",
    "special": true,
    "starts": [
-    "umbra5"
+    "ebonydiabologue"
    ],
    "icon": "dmitri5.png"
   },
@@ -6539,7 +6608,10 @@
    "starts": [
     "wineglass"
    ],
-   "icon": "graham5.png"
+   "icon": "graham5.png",
+   "freeItems": [
+    "arcana13"
+   ]
   },
   {
    "id": "ferryman",
@@ -6548,9 +6620,7 @@
    "dlc": "castlevania",
    "description": "Transports souls across the river. Starts with Rapidus Fio.",
    "special": true,
-   "starts": [
-    "rapidusfio"
-   ],
+   "starts": [],
    "icon": "ferryman.png"
   },
   {
@@ -6561,9 +6631,13 @@
    "description": "Keeper of Dracula's library. Buy weapons to strengthen Coat of Arms.",
    "special": true,
    "starts": [
-    "coatofarms"
+    "rapidusfio"
    ],
-   "icon": "librarian.png"
+   "icon": "librarian.png",
+   "freeItems": [
+    "arcana8",
+    "poweroflire"
+   ]
   },
   {
    "id": "frozenshade",
@@ -6587,7 +6661,10 @@
    "starts": [
     "kermetbubbles"
    ],
-   "icon": "kermet.png"
+   "icon": "kermet.png",
+   "freeItems": [
+    "arcana17"
+   ]
   },
   {
    "id": "joachim",
@@ -6623,7 +6700,10 @@
    "starts": [
     "handgrenade5"
    ],
-   "icon": "somacruz.png"
+   "icon": "somacruz.png",
+   "freeItems": [
+    "soulsteal"
+   ]
   },
   {
    "id": "syphabelnades",
@@ -6635,7 +6715,10 @@
    "starts": [
     "icefang"
    ],
-   "icon": "syphabelnades.png"
+   "icon": "syphabelnades.png",
+   "freeItems": [
+    "arcana14"
+   ]
   },
   {
    "id": "yokobelnades",
@@ -6647,7 +6730,10 @@
    "starts": [
     "fulgur"
    ],
-   "icon": "yokobelnades.png"
+   "icon": "yokobelnades.png",
+   "freeItems": [
+    "arcana3"
+   ]
   },
   {
    "id": "henry",
@@ -6671,7 +6757,10 @@
    "starts": [
     "rockriot"
    ],
-   "icon": "carriefernandez.png"
+   "icon": "carriefernandez.png",
+   "freeItems": [
+    "arcana11"
+   ]
   },
   {
    "id": "rinaldogandolfi",
@@ -6683,7 +6772,10 @@
    "starts": [
     "kermetbubbles"
    ],
-   "icon": "rinaldogandolfi.png"
+   "icon": "rinaldogandolfi.png",
+   "freeItems": [
+    "arcana1"
+   ]
   },
   {
    "id": "minahakuba",
@@ -6695,7 +6787,10 @@
    "starts": [
     "refectio"
    ],
-   "icon": "minahakuba.png"
+   "icon": "minahakuba.png",
+   "freeItems": [
+    "arcana2"
+   ]
   },
   {
    "id": "elizabethbartley",
@@ -6876,7 +6971,13 @@
    "starts": [
     "pocketknife"
    ],
-   "icon": "genyaarikado.png"
+   "icon": "genyaarikado.png",
+   "freeItems": [
+    "soulsteal",
+    "dominusanger",
+    "summonspirit",
+    "swordbrothers"
+   ]
   },
   {
    "id": "walterbernhard",
@@ -6899,7 +7000,10 @@
    "description": "Charge ability affected by Curse: triggers all equipped Dominus weapons. Immune to health drain. Flies.",
    "price": 16650,
    "special": true,
-   "icon": "carmilla.png"
+   "icon": "carmilla.png",
+   "freeItems": [
+    "dominushatred"
+   ]
   },
   {
    "id": "cavetroll",
@@ -6922,7 +7026,10 @@
    "description": "He doesn't understand the game.",
    "price": 500,
    "special": true,
-   "icon": "fleaman.png"
+   "icon": "fleaman.png",
+   "freeItems": [
+    "arcana0"
+   ]
   },
   {
    "id": "axearmor",
@@ -6994,7 +7101,10 @@
    "description": "Starts with a hidden Star Flail. Enemies have a 15% chance to spawn Defanged. Can turn defeated enemies into followers.",
    "price": 5000,
    "special": true,
-   "icon": "astarte.png"
+   "icon": "astarte.png",
+   "freeItems": [
+    "starflail"
+   ]
   },
   {
    "id": "droltatzuentes",
@@ -7020,7 +7130,10 @@
    "starts": [
     "gemmatorpor"
    ],
-   "icon": "witchactrise.png"
+   "icon": "witchactrise.png",
+   "freeItems": [
+    "runetracer"
+   ]
   },
   {
    "id": "atlantisshrinewizard",
@@ -7046,7 +7159,10 @@
    "starts": [
     "nightmare"
    ],
-   "icon": "succubus.png"
+   "icon": "succubus.png",
+   "freeItems": [
+    "arcana18"
+   ]
   },
   {
    "id": "faketrio",
@@ -7111,7 +7227,10 @@
    "starts": [
     "summonspirit"
    ],
-   "icon": "blackmore.png"
+   "icon": "blackmore.png",
+   "freeItems": [
+    "arcana5"
+   ]
   },
   {
    "id": "countolrox",
@@ -7134,7 +7253,11 @@
    "description": "Has hidden weapons that grow stronger when leveling up. Can fly.",
    "price": 16650,
    "special": true,
-   "icon": "malphas.png"
+   "icon": "malphas.png",
+   "freeItems": [
+    "knife_",
+    "tenebristonitrus"
+   ]
   },
   {
    "id": "megalodracula",
@@ -7160,7 +7283,30 @@
    "starts": [
     "lancet_"
    ],
-   "icon": "chaos5.png"
+   "icon": "chaos5.png",
+   "freeItems": [
+    "arcana1",
+    "arcana2",
+    "arcana3",
+    "arcana4",
+    "arcana5",
+    "arcana6",
+    "arcana7",
+    "arcana8",
+    "arcana9",
+    "arcana10",
+    "arcana11",
+    "arcana12",
+    "arcana13",
+    "arcana14",
+    "arcana15",
+    "arcana16",
+    "arcana17",
+    "arcana18",
+    "arcana19",
+    "arcana20",
+    "arcana21"
+   ]
   },
   {
    "id": "tsunanori",
@@ -7263,7 +7409,10 @@
    "starts": [
     "khukuri6"
    ],
-   "icon": "machaae.png"
+   "icon": "machaae.png",
+   "freeItems": [
+    "ringsofcalamity"
+   ]
   },
   {
    "id": "litacaryx",
@@ -7375,7 +7524,9 @@
    "description": "Generates spatial distortions that confuse enemies. Master of FireFall, FireWall, and FireBall. OnRevival: spawns an additional spatial distortion.",
    "price": 5000,
    "starts": [
-    "firefall"
+    "firefall",
+    "fireball",
+    "firewall"
    ],
    "icon": "sargon.png"
   },
@@ -7443,7 +7594,10 @@
    "dlc": "bloodmoon",
    "description": "Slams the ground every few steps. Grows bigger when accumulating Armor. HP-Critical: gains a temporary Armor bonus.",
    "price": 5000,
-   "icon": "inkujata.png"
+   "icon": "inkujata.png",
+   "freeItems": [
+    "eskizzibur"
+   ]
   },
   {
    "id": "megalosargon",

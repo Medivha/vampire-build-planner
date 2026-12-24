@@ -3,6 +3,7 @@
 import type { BuildState } from './types'
 import type { DatasetIndex } from './dataset'
 import { evaluate, itemName } from './engine'
+import { COOP_SLOTS } from './limits'
 
 export type BuildAction =
   /** A tile click in the picker. Toggles picks; completes recipes when the tile is a result. */
@@ -16,6 +17,8 @@ export type BuildAction =
   /** Remove the base ingredients of a recipe that are removable. */
   | { type: 'removeRecipe'; resultId: string }
   | { type: 'addMany'; weapons?: string[]; passives?: string[]; arcanas?: string[] }
+  /** Change the run set-up: party size (2–4 players) and/or Inverse Mode. */
+  | { type: 'setRunMode'; players?: 1 | 2 | 3 | 4; inverse?: boolean }
   | { type: 'reset' }
   | { type: 'load'; build: BuildState }
 
@@ -36,6 +39,8 @@ function clone(build: BuildState): BuildState {
     weapons: [...build.weapons],
     passives: [...build.passives],
     arcanas: [...build.arcanas],
+    players: build.players && build.players > 1 ? build.players : undefined,
+    inverse: build.inverse || undefined,
   }
 }
 
@@ -89,7 +94,24 @@ export function applyBuildAction(index: DatasetIndex, current: BuildState, actio
       return { build: clone(action.build), notice: info('Build loaded.', 'good') }
 
     case 'reset':
-      return { build: { weapons: [], passives: [], arcanas: [] }, notice: info('Build cleared.') }
+      /* Clear the build but keep the run set-up (party size / Inverse Mode). */
+      return { build: { weapons: [], passives: [], arcanas: [], players: current.players, inverse: current.inverse }, notice: info('Build cleared.') }
+
+    case 'setRunMode': {
+      const next = clone(current)
+      if (action.players !== undefined) next.players = action.players > 1 ? action.players : undefined
+      if (action.inverse !== undefined) next.inverse = action.inverse || undefined
+      const { build, dropped } = clampBuild(index, next)
+      const players = build.players && build.players > 1 ? build.players : 1
+      const setup = `${players > 1 ? `${players}-player co-op — each player gets ${COOP_SLOTS[players]} weapon and passive slots` : 'Solo run'}${build.inverse ? ' · Inverse Mode (Merchant sells an extra Arcana)' : ''}`
+      return {
+        build,
+        notice: info(
+          `Run setup: ${setup}.${dropped.length ? ` Dropped ${dropped.length} pick(s) that no longer fit.` : ''}`,
+          dropped.length ? 'warn' : 'good',
+        ),
+      }
+    }
 
     case 'setCharacter': {
       if (!action.id) {
@@ -118,7 +140,14 @@ export function applyBuildAction(index: DatasetIndex, current: BuildState, actio
       const stage = byId.get(action.id)
       if (!stage || stage.kind !== 'stage') return { build: current }
       next.stageId = stage.id
-      return { build: next, notice: info(`${stage.name} selected — its stage pickups are now counted as free.`, 'good') }
+      const clamped = clampBuild(index, next)
+      return {
+        build: clamped.build,
+        notice: info(
+          `${stage.name} selected — its stage pickups are now counted as free.${clamped.dropped.length ? ` Dropped ${clamped.dropped.map((id) => itemName(index, id)).join(', ')}: it no longer fits this stage.` : ''}`,
+          clamped.dropped.length ? 'warn' : 'good',
+        ),
+      }
     }
 
     case 'removeSlot': {
@@ -224,8 +253,11 @@ export function applyBuildAction(index: DatasetIndex, current: BuildState, actio
           return { build, notice: info(dropped.length ? `${item.name} removed — ${dropped.map((id) => itemName(index, id)).join(', ')} no longer fits in the Arcana limit.` : `${item.name} removed.`) }
         }
         if (ev.freeArcanas <= 0) {
-          const limit = ev.maxArcanas >= 99 ? 'Arcana limit reached' : `All ${ev.maxArcanas} Arcana picks are in use`
-          return { build: current, notice: info(`${limit} — remove one first. (VI - Moonlight Bolero removes the cap.)`, 'warn') }
+          if (ev.maxArcanas <= 0) {
+            return { build: current, notice: info('Arcanas are disabled here — pick another stage to choose Arcana cards.', 'warn') }
+          }
+          const limit = ev.maxArcanas >= 99 ? 'Arcana limit reached' : `All ${ev.maxArcanas} Arcana pick${ev.maxArcanas > 1 ? 's are' : ' is'} in use`
+          return { build: current, notice: info(`${limit} — remove one first. (Inverse Mode adds a pick; VI - Moonlight Bolero removes the cap.)`, 'warn') }
         }
         next.arcanas.push(item.id)
         return { build: next, notice: info(`${item.name} added.`, 'good') }

@@ -5,6 +5,7 @@ import { ItemCard } from './ItemCard'
 import { KIND_SHORT } from './ItemBits'
 import { Icon } from './icons'
 import { useApp } from '../state/AppState'
+import type { FitReason } from '../lib/fits'
 import type { Item } from '../lib/types'
 
 export type TileState = 'normal' | 'selected' | 'fixed' | 'ready' | 'partial'
@@ -15,13 +16,18 @@ interface ItemTileProps {
   onClick?: (item: Item) => void
   showKind?: boolean
   dimmed?: boolean
+  /** Set while "Fits my build" is on: the reasons this item is shown (caption + hover card). */
+  why?: FitReason[]
+  /** A small one-line rule caption shown under the name (e.g. "+ Hollow Heart" for an evolution). */
+  sub?: { text: string; tone: 'gold' | 'green'; full?: string }
 }
 
-export function ItemTile({ item, state = 'normal', onClick, showKind = false, dimmed = false }: ItemTileProps) {
+export function ItemTile({ item, state = 'normal', onClick, showKind = false, dimmed = false, why, sub }: ItemTileProps) {
   const { hoverId, setHoverId, related } = useApp()
   const isHovered = hoverId === item.id
   const isRelated = Boolean(hoverId) && !isHovered && related.has(item.id)
   const kindShort = KIND_SHORT[item.kind]
+  const top = why && why.length > 0 ? why[0] : undefined
 
   const classes = [
     'tile',
@@ -29,6 +35,8 @@ export function ItemTile({ item, state = 'normal', onClick, showKind = false, di
     state !== 'normal' ? `is-${state}` : '',
     showKind && kindShort ? 'has-kind' : '',
     dimmed ? 'is-dimmed' : '',
+    top ? 'has-why' : '',
+    !top && sub ? 'has-sub' : '',
     isHovered ? 'is-hovered' : '',
     isRelated ? 'is-related' : '',
   ]
@@ -38,7 +46,7 @@ export function ItemTile({ item, state = 'normal', onClick, showKind = false, di
   return (
     <HoverCard
       className="tile-anchor"
-      render={() => <ItemCard item={item} />}
+      render={() => <ItemCard item={item} why={why} />}
       onHoverChange={(hovered) => {
         if (hovered) setHoverId(item.id)
         else if (hoverId === item.id) setHoverId(null)
@@ -76,6 +84,13 @@ export function ItemTile({ item, state = 'normal', onClick, showKind = false, di
           ) : null}
         </span>
         <span className="tile-name">{item.name}</span>
+        {top ? (
+          <span className={`tile-why tone-${top.tone}`}>{top.label}</span>
+        ) : sub ? (
+          <span className={`tile-need tile-need-${sub.tone}`} title={sub.full ?? sub.text}>
+            {sub.text}
+          </span>
+        ) : null}
       </button>
     </HoverCard>
   )

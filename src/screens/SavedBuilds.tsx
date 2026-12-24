@@ -10,12 +10,11 @@ import { buildHasContent, buildShareUrl, sanitizeBuild } from '../lib/share'
 import { downloadJson, type SavedBuild } from '../lib/storage'
 
 export function SavedBuilds() {
-  const { index, saved, deleteSaved, renameSaved, pushToast, settings, importBuilds, exportPayload } = useApp()
+  const { index, saved, deleteSaved, renameSaved, pushToast, importBuilds, exportPayload } = useApp()
   const [renamingId, setRenamingId] = useState<string | null>(null)
   const [renameText, setRenameText] = useState('')
   const [confirmId, setConfirmId] = useState<string | null>(null)
   const fileRef = useRef<HTMLInputElement>(null)
-  const enabledDlcs = settings.dlcs
 
   const onExport = () => {
     if (saved.length === 0) {
@@ -111,7 +110,7 @@ export function SavedBuilds() {
           </div>
         )}
         <p className="screen-footnote">
-          {saved.length} saved · dataset patch {index.data.meta.patch} · {enabledDlcs ? 'DLC filters affect only the picker' : ''}
+          {saved.length} saved in this browser · game data: patch {index.data.meta.patch} “{index.data.meta.patchName}” · DLC toggles only affect the picker
         </p>
       </div>
     </div>
