@@ -1729,6 +1729,8 @@ h5 {
 }
 .fit-guide p {
   margin: 0;
+  flex: 1;
+  min-width: 0;
   font-size: 11.3px;
   line-height: 1.45;
   color: var(--muted);
@@ -1736,6 +1738,33 @@ h5 {
 .fit-guide b {
   color: var(--gold-2);
   font-weight: 600;
+}
+.fit-exclude {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--muted);
+  font: inherit;
+  font-size: 10.2px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s, border-color 0.15s;
+}
+.fit-exclude:hover {
+  color: var(--text);
+  border-color: rgba(231, 195, 104, 0.45);
+}
+.fit-exclude.is-active {
+  color: #1c1408;
+  background: linear-gradient(180deg, var(--gold-2), var(--gold));
+  border-color: transparent;
 }
 .pick-section-fit {
   margin-bottom: 15px;

@@ -12,7 +12,7 @@
  */
 import type { DatasetIndex } from './dataset'
 import type { BuildState, Item } from './types'
-import { itemName, type Evaluation } from './engine'
+import { evaluate, itemName, type Evaluation } from './engine'
 
 export type FitKind = 'completes' | 'arcana-empowers' | 'morph-unlock' | 'stage-provides' | 'character-kit'
 
@@ -75,12 +75,21 @@ function push(map: FitMap, id: string, reason: FitReason): void {
   map.set(id, list)
 }
 
+export interface FitOptions {
+  /** Ignore the selected stage and the free items picked up there; also stop suggesting stages. */
+  excludeStage?: boolean
+}
+
 /** Builds the reason list for every item connected to the current build. */
-export function computeFits(index: DatasetIndex, build: BuildState, evaluation: Evaluation): FitMap {
+export function computeFits(index: DatasetIndex, build: BuildState, evaluation: Evaluation, options: FitOptions = {}): FitMap {
+  const excludeStage = Boolean(options.excludeStage)
+  /* Stage pickups count as available in `evaluation`; when the stage is excluded, recompute the
+     evaluation without it so its free items stop counting as owned (the build keeps its stage). */
+  const ev = excludeStage && build.stageId ? evaluate(index, { ...build, stageId: undefined }) : evaluation
   const fits: FitMap = new Map()
   const { byId, arcanas } = index
   const name = (id: string) => itemName(index, id)
-  const partials = [...evaluation.nextSteps, ...evaluation.passiveLinks]
+  const partials = [...ev.nextSteps, ...ev.passiveLinks]
   const needed = new Set<string>()
 
   /* ---------- 1. missing base ingredients of recipes you already started ---------- */
@@ -129,7 +138,7 @@ export function computeFits(index: DatasetIndex, build: BuildState, evaluation: 
   for (const arcana of arcanas) {
     const boosts = arcana.boosts ?? []
     if (boosts.length === 0) continue
-    const hit = boosts.filter((id) => evaluation.available.has(id))
+    const hit = boosts.filter((id) => ev.available.has(id))
     if (hit.length > 0) {
       push(fits, arcana.id, {
         kind: 'arcana-empowers',
@@ -141,11 +150,11 @@ export function computeFits(index: DatasetIndex, build: BuildState, evaluation: 
       })
     }
     /* If the Arcana is selected, every boosted item you do NOT own yet is a fitting pick. */
-    const selected = evaluation.arcanaSlots.some((slot) => slot.id === arcana.id)
+    const selected = ev.arcanaSlots.some((slot) => slot.id === arcana.id)
     if (selected) {
       for (const id of boosts) {
         const boosted = byId.get(id)
-        if (!boosted || evaluation.available.has(id)) continue
+        if (!boosted || ev.available.has(id)) continue
         /* Only real picks belong in the fits view (skip alternate forms such as counterparts). */
         if (!['weapon', 'passive', 'evolution', 'union'].includes(boosted.kind)) continue
         push(fits, id, {
@@ -162,7 +171,7 @@ export function computeFits(index: DatasetIndex, build: BuildState, evaluation: 
   /* ---------- 3. morphs that only need the right character ---------- */
   for (const recipe of index.recipes) {
     if (!recipe.characterId || recipe.characterId === build.characterId) continue
-    if (!recipe.weapons.every((id) => evaluation.available.has(id)) || !recipe.passives.every((id) => evaluation.available.has(id))) continue
+    if (!recipe.weapons.every((id) => ev.available.has(id)) || !recipe.passives.every((id) => ev.available.has(id))) continue
     const character = byId.get(recipe.characterId)
     if (!character) continue
     push(fits, character.id, {
@@ -174,21 +183,23 @@ export function computeFits(index: DatasetIndex, build: BuildState, evaluation: 
     })
   }
 
-  /* ---------- 4. stages that supply missing ingredients for free ---------- */
-  for (const stage of index.stages) {
-    const pickups = stage.pickups ?? []
-    const hits = pickups.filter((id) => needed.has(id))
-    if (hits.length === 0) continue
-    const first = name(hits[0])
-    push(fits, stage.id, {
-      kind: 'stage-provides',
-      label: `Free: ${first}${hits.length > 1 ? ` +${hits.length - 1}` : ''}`,
-      detail: `Spawns ${hits.map(name).join(', ')} on the map for free — ${hits.length === 1 ? 'it is an ingredient' : 'they are ingredients'} your started recipes still need, and stage pickups never use slots.${
-        pickups.some((id) => byId.get(id)?.hidden) ? ' Hidden relics need the Yellow Sign.' : ''
-      }`,
-      tone: TONE['stage-provides'],
-      strength: 10 - Math.min(5, hits.length),
-    })
+  /* ---------- 4. stages that supply missing ingredients for free (skipped when stages are excluded) ---------- */
+  if (!excludeStage) {
+    for (const stage of index.stages) {
+      const pickups = stage.pickups ?? []
+      const hits = pickups.filter((id) => needed.has(id))
+      if (hits.length === 0) continue
+      const first = name(hits[0])
+      push(fits, stage.id, {
+        kind: 'stage-provides',
+        label: `Free: ${first}${hits.length > 1 ? ` +${hits.length - 1}` : ''}`,
+        detail: `Spawns ${hits.map(name).join(', ')} on the map for free — ${hits.length === 1 ? 'it is an ingredient' : 'they are ingredients'} your started recipes still need, and stage pickups never use slots.${
+          pickups.some((id) => byId.get(id)?.hidden) ? ' Hidden relics need the Yellow Sign.' : ''
+        }`,
+        tone: TONE['stage-provides'],
+        strength: 10 - Math.min(5, hits.length),
+      })
+    }
   }
 
   /* ---------- 5. characters that start with something you picked ---------- */

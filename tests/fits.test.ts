@@ -2,15 +2,15 @@
 import datasetJson from '../src/data/dataset.json'
 import gifs from '../src/data/gifs.json'
 import { createIndex } from '../src/lib/dataset'
-import { computeFits, fitItemsForTab, fitStrength, primaryGroup, sortFitIds, weaponNeedCaption, type FitMap, type FitReason } from '../src/lib/fits'
+import { computeFits, fitItemsForTab, fitStrength, primaryGroup, sortFitIds, weaponNeedCaption, type FitMap, type FitOptions, type FitReason } from '../src/lib/fits'
 import { evaluate } from '../src/lib/engine'
 import type { BuildState, Dataset } from '../src/lib/types'
 
 const index = createIndex(datasetJson as unknown as Dataset, gifs as Record<string, boolean>)
 const make = (partial: Partial<BuildState> = {}): BuildState => ({ weapons: [], passives: [], arcanas: [], ...partial })
-const fitsFor = (partial: Partial<BuildState>): FitMap => {
+const fitsFor = (partial: Partial<BuildState>, options: FitOptions = {}): FitMap => {
   const build = make(partial)
-  return computeFits(index, build, evaluate(index, build))
+  return computeFits(index, build, evaluate(index, build), options)
 }
 const kinds = (fits: FitMap, id: string) => (fits.get(id) ?? []).map((reason) => reason.kind)
 const labels = (fits: FitMap, id: string) => (fits.get(id) ?? []).map((reason) => reason.label)
@@ -195,6 +195,30 @@ describe('"Fits my build" reasons', () => {
     const hitCounts = sorted.map((id) => fits.get(id)!.filter((r) => r.kind === 'arcana-empowers').length)
     expect(hitCounts[0]).toBeGreaterThanOrEqual(hitCounts[hitCounts.length - 1])
     expect(sorted.indexOf('arcana21')).toBeLessThan(sorted.indexOf('arcana12'))
+  })
+
+  it('can exclude the stage and the free items you pick up there', () => {
+    // Mad Forest supplies Spinach (Hellfire) and Hollow Heart (Bloody Tear) for free.
+    const partial: Partial<BuildState> = { characterId: 'antonio', weapons: ['firewand', 'knife'], stageId: 'forest' }
+    const withStage = fitsFor(partial)
+    expect(withStage.has('might')).toBe(false) // Spinach already counts as owned through the stage
+    expect(withStage.has('health')).toBe(false) // Hollow Heart likewise
+    expect(labels(withStage, 'speed')).toContain('→ Thousand Edge') // Bracer is the passive id `speed`
+
+    const excluded = fitsFor(partial, { excludeStage: true })
+    expect(labels(excluded, 'might')).toContain('→ Hellfire')
+    expect(labels(excluded, 'health')).toContain('→ Bloody Tear')
+    expect(labels(excluded, 'speed')).toContain('→ Thousand Edge')
+    // Stages are excluded from fits entirely, even stages that spawn missing ingredients.
+    expect(fitItemsForTab(excluded, index, 'stages').size).toBe(0)
+
+    // With no stage chosen yet, the stages tab normally suggests stages that provide the missing item;
+    // excluding the stage removes those suggestions as well.
+    const normal = fitsFor({ weapons: ['firewand'] })
+    expect(fitItemsForTab(normal, index, 'stages').size).toBeGreaterThan(0)
+    const withoutStages = fitsFor({ weapons: ['firewand'] }, { excludeStage: true })
+    expect(fitItemsForTab(withoutStages, index, 'stages').size).toBe(0)
+    expect(labels(withoutStages, 'might')).toContain('→ Hellfire')
   })
 
   it('does not suggest items that are already owned or fixed', () => {

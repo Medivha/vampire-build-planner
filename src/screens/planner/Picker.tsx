@@ -61,6 +61,8 @@ export function Picker() {
   const { index, build, evaluation, settings, pickerTab, setPickerTab, act } = useApp()
   const [query, setQuery] = useState('')
   const [fitsOn, setFitsOn] = useState(false)
+  /* Fits-view option: ignore the selected stage and its free pickups (and hide stage suggestions). */
+  const [excludeStage, setExcludeStage] = useState(false)
   const inputRef = useRef<HTMLInputElement>(null)
   const scrollRef = useRef<HTMLDivElement>(null)
 
@@ -76,7 +78,7 @@ export function Picker() {
     if (scrollRef.current) scrollRef.current.scrollTop = 0
   }, [pickerTab, query, fitsOn])
 
-  const fits = useMemo(() => (fitsOn ? computeFits(index, build, evaluation) : null), [fitsOn, index, build, evaluation])
+  const fits = useMemo(() => (fitsOn ? computeFits(index, build, evaluation, { excludeStage }) : null), [fitsOn, index, build, evaluation, excludeStage])
   const fitsPerTab = useMemo(() => {
     if (!fits) return null
     const out = {} as Record<PickerTab, Set<string>>
@@ -344,8 +346,22 @@ export function Picker() {
         <div className="fit-guide">
           <Icon name="sparkles" size={14} />
           <p>
-            <b>Only showing items that fit your build.</b> Tiles are grouped by how they help and every tile says why below its name — hover it for the full reason. The numbers on the tabs count what fits in each category.
+            <b>Only showing items that fit your build.</b>{' '}
+            {excludeStage
+              ? 'Stages and their free pickups are excluded — the selected stage does not count as owned and stages are not suggested.'
+              : 'Tiles are grouped by how they help and every tile says why below its name — hover it for the full reason.'}{' '}
+            The numbers on the tabs count what fits in each category.
           </p>
+          <button
+            type="button"
+            className={`fit-exclude ${excludeStage ? 'is-active' : ''}`}
+            aria-pressed={excludeStage}
+            onClick={() => setExcludeStage((v) => !v)}
+            title="Ignore the selected stage and the free items you pick up there when working out what fits"
+          >
+            <Icon name={excludeStage ? 'check' : 'map'} size={13} />
+            <span>Exclude stage</span>
+          </button>
         </div>
       ) : null}
 
@@ -363,23 +379,38 @@ export function Picker() {
           </div>
         ) : shownCount === 0 ? (
           <div className="pick-empty">
-            <p>
-              {fits
-                ? `Nothing in ${TABS.find((t) => t.id === pickerTab)?.label.toLowerCase()} fits your build${query ? ` for “${query}”` : ''} yet.${tabCounts[pickerTab] > 0 ? '' : ' Try another tab — the numbers show what fits where.'}`
-                : `No ${TABS.find((t) => t.id === pickerTab)?.label.toLowerCase()} match${query ? ` “${query}”` : ''}.`}
-            </p>
-            <div className="pick-empty-actions">
-              {query ? (
-                <button type="button" className="btn btn-ghost btn-sm" onClick={() => setQuery('')}>
-                  Clear search
-                </button>
-              ) : null}
-              {fits ? (
-                <button type="button" className="btn btn-ghost btn-sm" onClick={() => setFitsOn(false)}>
-                  Show everything
-                </button>
-              ) : null}
-            </div>
+            {fits && excludeStage && pickerTab === 'stages' ? (
+              <>
+                <p>
+                  <b>Stages are excluded.</b> “Exclude stage” is on, so stages and the free items you pick up there are left out of “Fits my build”.
+                </p>
+                <div className="pick-empty-actions">
+                  <button type="button" className="btn btn-ghost btn-sm" onClick={() => setExcludeStage(false)}>
+                    Include stages
+                  </button>
+                </div>
+              </>
+            ) : (
+              <>
+                <p>
+                  {fits
+                    ? `Nothing in ${TABS.find((t) => t.id === pickerTab)?.label.toLowerCase()} fits your build${query ? ` for “${query}”` : ''} yet.${tabCounts[pickerTab] > 0 ? '' : ' Try another tab — the numbers show what fits where.'}`
+                    : `No ${TABS.find((t) => t.id === pickerTab)?.label.toLowerCase()} match${query ? ` “${query}”` : ''}.`}
+                </p>
+                <div className="pick-empty-actions">
+                  {query ? (
+                    <button type="button" className="btn btn-ghost btn-sm" onClick={() => setQuery('')}>
+                      Clear search
+                    </button>
+                  ) : null}
+                  {fits ? (
+                    <button type="button" className="btn btn-ghost btn-sm" onClick={() => setFitsOn(false)}>
+                      Show everything
+                    </button>
+                  ) : null}
+                </div>
+              </>
+            )}
           </div>
         ) : (
           body

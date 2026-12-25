@@ -672,6 +672,36 @@ await step('Arcanas off removes picks (built-in Arcanas stay) and the hint expla
   assert.equal(await count(limitsPage, '.arcana-grid .aslot:not(.is-builtin)'), 3, 'picks return after switching Arcanas back on')
 })
 
+await step('"Fits my build" can exclude the stage and the free items you get there', async () => {
+  const fitsStagePage = await newPage('#c=antonio&w=firewand,knife&s=forest')
+  await clickText(fitsStagePage, '.filter-toggle', 'Fits my build')
+  await clickText(fitsStagePage, '.picker-tab', 'Passives')
+  const before = await text(fitsStagePage, '.tile-name')
+  assert.ok(before.includes('Bracer'), `before: ${before.join(', ')}`)
+  assert.ok(!before.includes('Spinach') && !before.includes('Hollow Heart'), `Mad Forest pickups should count as owned first: ${before.join(', ')}`)
+
+  await clickText(fitsStagePage, '.fit-exclude', 'Exclude stage')
+  await sleep(250)
+  assert.equal(await fitsStagePage.$eval('.fit-exclude', (el) => el.getAttribute('aria-pressed')), 'true')
+  assert.match((await text(fitsStagePage, '.fit-guide'))[0], /Stages and their free pickups are excluded/)
+  const after = await text(fitsStagePage, '.tile-name')
+  for (const name of ['Spinach', 'Hollow Heart', 'Bracer']) assert.ok(after.includes(name), `after excluding the stage: ${after.join(', ')} — missing ${name}`)
+  const captions = await text(fitsStagePage, '.tile-why')
+  assert.ok(captions.some((c) => c.includes('Hellfire')), `captions: ${captions.join(' | ')}`)
+  assert.ok(captions.some((c) => c.includes('Bloody Tear')), `captions: ${captions.join(' | ')}`)
+
+  // The Stages tab is excluded too: 0 count and an explanatory message with a way back.
+  const stageCount = await fitsStagePage.evaluate(() => [...document.querySelectorAll('.picker-tab')].find((b) => b.textContent.includes('Stages'))?.querySelector('.picker-tab-count')?.textContent)
+  assert.equal(stageCount, '0')
+  await clickText(fitsStagePage, '.picker-tab', 'Stages')
+  assert.match((await text(fitsStagePage, '.pick-empty'))[0], /Stages are excluded/)
+  await clickText(fitsStagePage, '.pick-empty .btn-ghost', 'Include stages')
+  await sleep(250)
+  assert.equal(await fitsStagePage.$eval('.fit-exclude', (el) => el.getAttribute('aria-pressed')), 'false')
+  assert.doesNotMatch((await text(fitsStagePage, '.pick-empty'))[0] ?? '', /Stages are excluded/)
+  await fitsStagePage.close()
+})
+
 await step('Engineer Gino shows a 9-slot passive bar with a +3 badge and an explanation', async () => {
   await clickText(limitsPage, '.bp-foot .btn-ghost', 'Clear build')
   await clickText(limitsPage, '.picker-tab', 'Characters')
