@@ -234,10 +234,14 @@ function StrategyCard({ entry, onLoad }: { entry: StrategyEntry; onLoad: () => v
         rel="noreferrer noopener"
         title={`Open the guide${strategy.guide.section ? ` — ${strategy.guide.section}` : ''}`}
       >
-        <Icon name="external" size={12} />
-        <span className="strategy-guide-label">Guide</span>
-        <span className="strategy-guide-title">{strategy.guide.title}</span>
-        {strategy.guide.author ? <span className="strategy-guide-author">by {strategy.guide.author}</span> : null}
+        <span className="strategy-guide-icon" aria-hidden="true">
+          <Icon name="external" size={13} />
+        </span>
+        <span className="strategy-guide-text">
+          <span className="strategy-guide-title">{strategy.guide.title}</span>
+          <span className="strategy-guide-meta">Guide{strategy.guide.author ? ` · by ${strategy.guide.author}` : ''}</span>
+        </span>
+        <span className="strategy-guide-go">Open</span>
       </a>
 
       <footer className="strategy-foot">
