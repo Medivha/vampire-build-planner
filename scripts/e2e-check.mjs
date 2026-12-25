@@ -394,46 +394,122 @@ await step('turning DLC off hides its items, turning all on restores them', asyn
 console.log('\nFlow 4 — community strategies')
 await step('strategy screen lists the cards and every card is verified', async () => {
   await clickText(page, '.topnav-btn', 'Strategies')
-  assert.equal(await count(page, '.strategy-card'), 26)
+  assert.equal(await count(page, '.strategy-card'), 22)
   const checks = await text(page, '.strategy-check')
-  assert.equal(checks.length, 26)
+  assert.equal(checks.length, 22)
   assert.ok(checks.every((c) => /items verified/.test(c)), `unverified: ${checks.filter((c) => !/verified/.test(c)).join(' | ')}`)
 })
 
-await step('expanding “How to play” shows steps and sources', async () => {
+await step('every card links to exactly one guide and shows the run modes the guide asks for', async () => {
+  // One guide link per card — no pile of wiki sources.
+  assert.equal(await count(page, '.strategy-guide'), 22)
+  assert.equal(await count(page, '.strategy-sources'), 0)
+  const badLinks = await page.evaluate(() =>
+    [...document.querySelectorAll('.strategy-guide')].map((a) => a.getAttribute('href') ?? '').filter((href) => !/^https:\/\//.test(href)),
+  )
+  assert.deepEqual(badLinks, [])
+
+  const bionessCard = await page.evaluate(() => {
+    const card = [...document.querySelectorAll('.strategy-card')].find((el) => el.querySelector('.strategy-title')?.textContent.includes('Divine Bloodline Build'))
+    return {
+      guide: card?.querySelector('.strategy-guide')?.getAttribute('href'),
+      guideText: card?.querySelector('.strategy-guide')?.textContent?.replace(/\s+/g, ' ').trim(),
+      links: card?.querySelectorAll('a').length,
+      modes: [...(card?.querySelectorAll('.mode-chip') ?? [])].map((el) => el.textContent.trim()),
+    }
+  })
+  assert.equal(bionessCard.guide, 'https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140')
+  assert.match(bionessCard.guideText ?? '', /Ultimate End Game Build Guide.*Bioness/)
+  assert.equal(bionessCard.links, 1, 'only the guide link is an anchor')
+  assert.deepEqual(bionessCard.modes, ['Hyper ON', 'Hurry OFF', 'Arcanas ON', 'Inverse ON', 'Endless optional', 'Limit Break ON'])
+
+  const afkMods = await page.evaluate(() => {
+    const card = [...document.querySelectorAll('.strategy-card')].find((el) => el.querySelector('.strategy-title')?.textContent.includes('AFK Gold Farm') && el.textContent.includes('Queen Sigma'))
+    return [...(card?.querySelectorAll('.mode-chip') ?? [])].map((el) => el.textContent.trim())
+  })
+  assert.ok(afkMods.includes('Max weapons 3'), `AFK modes: ${afkMods.join(', ')}`)
+  assert.ok(afkMods.includes('Hurry optional'), `AFK modes: ${afkMods.join(', ')}`)
+
+  const beginnerModes = await page.evaluate(() => {
+    const card = [...document.querySelectorAll('.strategy-card')].find((el) => el.querySelector('.strategy-title')?.textContent.includes('The AoE Survivor'))
+    return [...(card?.querySelectorAll('.mode-chip') ?? [])].map((el) => el.textContent.trim())
+  })
+  assert.deepEqual(beginnerModes, ['Standard run'])
+})
+
+await step('expanding “How to play” shows steps, guide section and planner notes', async () => {
   await clickText(page, '.strategy-card .strategy-steps-toggle', 'How to play')
   const list = await count(page, '.strategy-steps-body ol li')
   assert.ok(list >= 3, `steps: ${list}`)
-  assert.ok((await count(page, '.strategy-sources a')) >= 3)
+  assert.ok((await count(page, '.strategy-planner-notes p')) >= 1, 'planner notes explain adaptations')
+  assert.match((await text(page, '.strategy-srcnote'))[0], /From the guide’s “Core Builds - Powerful/)
+  assert.equal(await count(page, '.strategy-steps-body a'), 0, 'no extra links inside the steps')
 })
 
 await step('loading a union-heavy strategy fills the planner with all its final weapons ready', async () => {
-  await clickInCard(page, '.strategy-card', 'Castlevania Union Chains', '.btn-gold')
+  await clickText(page, '.topnav-btn', 'Strategies')
+  await clickInCard(page, '.strategy-card', 'Wandering the Jet Black Build', '.btn-gold')
   assert.equal(await count(page, '.planner'), 1)
   const slots = await slotNames(page)
-  for (const name of ['Arch Angle', 'Vjaya Sisters', 'Venus Crescent']) assert.ok(slots.includes(name), `slots: ${slots.join(', ')} — missing ${name}`)
+  for (const name of ['Muramasa', 'Festive Winds', 'Fuwalafuwaloo', 'Sanctuary', 'Soul Steal', 'Greatest Jubilee']) assert.ok(slots.includes(name), `slots: ${slots.join(', ')} — missing ${name}`)
   const ready = await readyNames(page)
-  assert.ok(ready.includes('Arch Angle') && ready.includes('Vjaya Sisters') && ready.includes('Venus Crescent'), `ready: ${ready.join(', ')}`)
+  assert.ok(ready.includes('Fuwalafuwaloo'), `ready: ${ready.join(', ')}`)
+  assert.equal(await count(page, '.wslot-empty'), 0, 'all six weapon slots are filled')
   assert.ok((await passiveNames(page)).length <= 6)
   assert.match((await text(page, '.bp-count'))[0], /6\s*\/\s*6/)
+  // The guide's run-set-up was applied where the planner models it.
+  assert.match((await text(page, '.run-hint'))[0], /Inverse Mode: the Merchant sells one extra Arcana/)
+  const onChips = await text(page, '.run-chip.is-on')
+  assert.ok(onChips.includes('Inverse Mode'), `on chips: ${onChips.join(', ')}`)
+  const toast = (await text(page, '.toast')).join(' ')
+  assert.match(toast, /Also set in game: Hyper ON · Hurry OFF · Limit Break ON/)
   await page.screenshot({ path: path.join(outDir, 'e2e-04-strategy-loaded.png') })
 })
 
-await step('loading a base-game beginner strategy works end to end', async () => {
+await step('loading an AFK gold-farm strategy applies its weapon cap, Inverse, Endless and all six Arcanas', async () => {
   await clickText(page, '.topnav-btn', 'Strategies')
-  await clickText(page, '.chip-filter', 'Evolution rush')
-  assert.ok((await count(page, '.strategy-card')) >= 1)
-  await clickInCard(page, '.strategy-card', 'Full-House Evolution Kit', '.btn-gold')
-  await sleep(300)
+  await typeInto(page, '.screen-tools input', 'Part 1')
+  const cards = await count(page, '.strategy-card')
+  assert.equal(cards, 1, `search “Part 1” should leave one card, got ${cards}`)
+  await clickInCard(page, '.strategy-card', 'Queen Sigma', '.btn-gold')
+  assert.match((await text(page, '.run-state'))[0], /Modified/)
+  const selectValue = await page.$eval('.run-section .run-select', (el) => el.value)
+  assert.equal(selectValue, '3', 'max weapons set to 3')
+  const onChips = await text(page, '.run-chip.is-on')
+  assert.ok(onChips.includes('Inverse Mode') && onChips.includes('Endless'), `on chips: ${onChips.join(', ')}`)
+  assert.match((await text(page, '.run-hint'))[0], /Mindbender cap: at most 3 weapons/)
+  assert.equal(await count(page, '.aslot:not(.is-builtin):not(.aslot-empty)'), 6, 'six Arcana picks loaded')
+  assert.equal(await count(page, '.weapon-grid .wslot:not(.wslot-empty)'), 3, 'capped at 3 weapons')
+  assert.deepEqual((await slotNames(page)).slice(0, 1), ['Victory Sword'])
+  assert.match((await text(page, '.toast')).join(' '), /Also set in game: Hyper ON · Hurry optional · Limit Break ON/)
+})
+
+await step('loading a base-game beginner strategy works end to end as a standard run', async () => {
+  await clickText(page, '.topnav-btn', 'Strategies')
+  await typeInto(page, '.screen-tools input', '')
+  await clickText(page, '.chip-filter', 'Beginner')
+  assert.ok((await count(page, '.strategy-card')) >= 3)
+  await clickInCard(page, '.strategy-card', 'The AoE Survivor', '.btn-gold')
+  await sleep(250)
   const ready = await readyNames(page)
-  assert.equal(ready.length, 6, `ready: ${ready.join(', ')}`)
-  assert.match((await text(page, '.char-name'))[0], /Suor Clerici/)
-  assert.equal((await text(page, '.aslot:not(.aslot-empty) .aslot-name')).length, 3)
+  for (const name of ['La Borra', 'Unholy Vespers', 'Thunder Loop']) assert.ok(ready.includes(name), `ready: ${ready.join(', ')}`)
+  assert.equal(ready.length, 3, `ready: ${ready.join(', ')}`)
+  assert.match((await text(page, '.run-state'))[0], /Default/)
+  assert.deepEqual(await text(page, '.run-chip.is-on'), [])
+  assert.equal(await count(page, '.aslot:not(.is-builtin):not(.aslot-empty)'), 0)
+  // The guide is Rogue Ranker's beginner guide, linked once on the card.
+  await clickText(page, '.topnav-btn', 'Strategies')
+  const href = await page.evaluate(() => {
+    const card = [...document.querySelectorAll('.strategy-card')].find((el) => el.querySelector('.strategy-title')?.textContent.includes('The AoE Survivor'))
+    return card?.querySelector('.strategy-guide')?.getAttribute('href')
+  })
+  assert.equal(href, 'https://rogueranker.com/vampire-survivors-guide/')
 })
 
 await step('the “Only my DLC” filter respects the DLC toggles', async () => {
   await clickText(page, '.topnav-btn', 'Strategies')
   await clickText(page, '.chip-filter', 'All')
+  await typeInto(page, '.screen-tools input', '')
   await clickText(page, '.dlc-btn', 'DLC')
   await sleep(250)
   const popoverButtons = await text(page, '.popover .btn-sm')
@@ -443,7 +519,7 @@ await step('the “Only my DLC” filter respects the DLC toggles', async () => 
   await sleep(200)
   await clickText(page, '.filter-toggle', 'Only my DLC')
   const cards = await count(page, '.strategy-card')
-  assert.ok(cards >= 3 && cards < 26, `only-DLC strategies: ${cards}`)
+  assert.ok(cards >= 3 && cards < 22, `only-DLC strategies: ${cards}`)
   await clickText(page, '.filter-toggle', 'Only my DLC')
   await clickText(page, '.dlc-btn', 'DLC')
   await sleep(200)

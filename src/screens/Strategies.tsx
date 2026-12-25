@@ -9,7 +9,7 @@ import { Icon } from '../components/icons'
 import { evaluate } from '../lib/engine'
 import { clampBuild } from '../lib/actions'
 import { buildDlcs } from '../lib/share'
-import { categoryMeta, strategyToBuild } from '../lib/strategies'
+import { categoryMeta, strategyModeChips, strategyOffPlannerModes, strategyToBuild } from '../lib/strategies'
 import { isDlcEnabled } from '../lib/storage'
 import type { DatasetIndex } from '../lib/dataset'
 import type { BuildState, DlcId, Item, Strategy } from '../lib/types'
@@ -85,6 +85,7 @@ function StrategyCard({ entry, onLoad }: { entry: StrategyEntry; onLoad: () => v
   const stage = strategy.stageId ? index.byId.get(strategy.stageId) : undefined
   const blockedDlcs = dlcs.filter((dlc) => !isDlcEnabled(settings, dlc))
   const [opened, setOpened] = useState(false)
+  const modeChips = strategyModeChips(strategy.modes)
 
   const handleLoad = () => {
     if (blockedDlcs.length > 0) {
@@ -145,6 +146,23 @@ function StrategyCard({ entry, onLoad }: { entry: StrategyEntry; onLoad: () => v
         </div>
       ) : null}
 
+      <div className="strategy-modes" aria-label="Run modes">
+        <span className="strategy-modes-label">Run modes</span>
+        <span className="mode-chips">
+          {modeChips.length === 0 ? (
+            <span className="mode-chip mode-default" title="The guide lists no special stage modes for this build.">
+              Standard run
+            </span>
+          ) : (
+            modeChips.map((chip) => (
+              <span key={chip.key} className={`mode-chip mode-${chip.state}`} title={chip.detail}>
+                {chip.label}
+              </span>
+            ))
+          )}
+        </span>
+      </div>
+
       <div className="kit">
         <div className="kit-group">
           <div className="kit-label">
@@ -195,20 +213,32 @@ function StrategyCard({ entry, onLoad }: { entry: StrategyEntry; onLoad: () => v
                 <li key={i}>{step}</li>
               ))}
             </ol>
-            {strategy.sources.length > 0 || strategy.sourceNotes ? (
-              <div className="strategy-sources">
-                {strategy.sources.map((source) => (
-                  <a key={source.url} href={source.url} target="_blank" rel="noreferrer noopener">
-                    <Icon name="external" size={11} />
-                    {source.title}
-                  </a>
+            {strategy.guide.section ? <p className="strategy-srcnote">From the guide’s “{strategy.guide.section}” section.</p> : null}
+            {strategy.plannerNotes?.length ? (
+              <div className="strategy-planner-notes">
+                {strategy.plannerNotes.map((note, i) => (
+                  <p key={i}>
+                    <b>Planner note:</b> {note}
+                  </p>
                 ))}
               </div>
             ) : null}
-            {strategy.sourceNotes ? <p className="strategy-srcnote">{strategy.sourceNotes}</p> : null}
           </div>
         ) : null}
       </div>
+
+      <a
+        className="strategy-guide"
+        href={strategy.guide.url}
+        target="_blank"
+        rel="noreferrer noopener"
+        title={`Open the guide${strategy.guide.section ? ` — ${strategy.guide.section}` : ''}`}
+      >
+        <Icon name="external" size={12} />
+        <span className="strategy-guide-label">Guide</span>
+        <span className="strategy-guide-title">{strategy.guide.title}</span>
+        {strategy.guide.author ? <span className="strategy-guide-author">by {strategy.guide.author}</span> : null}
+      </a>
 
       <footer className="strategy-foot">
         <span className={`strategy-check ${missing.length === 0 ? 'is-ok' : 'is-warn'}`} title={missing.length === 0 ? 'Every listed item is produced by the resolved build in the planner engine.' : `Not satisfied: ${missing.join(', ')}`}>
@@ -248,8 +278,11 @@ export function Strategies() {
         s.title,
         s.tagline,
         s.whyItWorks,
+        s.guide.title,
+        s.guide.author ?? '',
         s.characterId ? index.byId.get(s.characterId)?.name ?? '' : '',
         s.stageId ? index.byId.get(s.stageId)?.name ?? '' : '',
+        ...strategyModeChips(s.modes).map((chip) => chip.label),
         ...s.weapons.map((w) => index.byId.get(w.id)?.name ?? ''),
         ...s.passives.map((p) => index.byId.get(p.id)?.name ?? ''),
         ...s.arcanas.map((a) => index.byId.get(a)?.name ?? ''),
@@ -273,7 +306,7 @@ export function Strategies() {
         <div className="screen-title">
           <h1>Community strategies</h1>
           <p>
-            Curated builds from wiki guides, Steam guides and community write-ups — every recipe re-checked against patch {index.data.meta.patch}. Load one and the planner resolves all ingredients for you.
+            Real builds from real guides — each card links to the single guide it comes from, lists the run modes that guide asks for (Hyper, Hurry, Inverse, Endless, Limit Break…) and applies the ones the planner can set when you load it. Recipes are verified against patch {index.data.meta.patch}.
           </p>
         </div>
         <div className="screen-tools">
@@ -318,11 +351,15 @@ export function Strategies() {
         ) : (
           <div className="strategy-grid">
             {filtered.map((entry) => (
-              <StrategyCard key={entry.strategy.id} entry={entry} onLoad={() => loadBuild(entry.build, `“${entry.strategy.title}”`)} />
+              <StrategyCard
+                key={entry.strategy.id}
+                entry={entry}
+                onLoad={() => loadBuild(entry.build, `“${entry.strategy.title}”`, strategyOffPlannerModes(entry.strategy.modes))}
+              />
             ))}
           </div>
         )}
-        <p className="screen-footnote">Sources are linked inside each card’s “How to play” section. Something out of date? Recipes are verified against the wiki’s Evolution page.</p>
+        <p className="screen-footnote">Each card links to the one guide its build comes from. Recipes are verified against the wiki’s Evolution page; “Planner note” lines explain anywhere the planner had to adapt the guide’s list.</p>
       </div>
     </div>
   )

@@ -116,6 +116,32 @@ export interface StrategySource {
   url: string
 }
 
+/** Stage-select / run setting as the guide states it. */
+export type ModeSetting = 'on' | 'off' | 'optional'
+
+/** Run set-up a strategy expects. Keys the planner models are applied when loading the build. */
+export interface StrategyModes {
+  hyper?: ModeSetting
+  hurry?: ModeSetting
+  arcanas?: ModeSetting
+  inverse?: ModeSetting
+  endless?: ModeSetting
+  limitBreak?: ModeSetting
+  /** Co-op / Party Mode party size. */
+  players?: 2 | 3 | 4
+  /** Mindbender max-weapons setting (1-6). */
+  weaponLimit?: number
+}
+
+/** The single guide a strategy comes from. */
+export interface StrategyGuide {
+  title: string
+  author?: string
+  url: string
+  /** Section or build name inside the guide. */
+  section?: string
+}
+
 export interface Strategy {
   id: string
   title: string
@@ -125,13 +151,17 @@ export interface Strategy {
   requiresDlc: DlcId[]
   characterId?: string
   stageId?: string
+  /** Run modes / set-up listed by the guide. */
+  modes?: StrategyModes
   weapons: StrategyWeapon[]
   passives: StrategyWeapon[]
   arcanas: string[]
   whyItWorks: string
   howToPlay: string[]
-  sources: StrategySource[]
-  sourceNotes?: string
+  /** Exactly one source: the guide itself. */
+  guide: StrategyGuide
+  /** Honest notes when the planner has to adapt the guide's list (e.g. a consumed passive). */
+  plannerNotes?: string[]
 }
 
 export interface Dataset {

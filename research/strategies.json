@@ -1,1446 +1,903 @@
 {
-  "researchedAt": "2026-12-24",
+  "researchedAt": "2026-12-25",
   "gamePatch": "1.17",
   "strategies": [
     {
-      "id": "full-evolution-kit-base-game",
-      "title": "Full-House Evolution Kit (No DLC)",
-      "tagline": "Six classic evolutions powered by the exact passives they need — no DLC required.",
-      "category": "evolution-rush",
-      "difficulty": "beginner",
-      "requiresDlc": [
-        "none"
-      ],
-      "character": "Suor Clerici",
-      "stage": "Inlaid Library",
+      "id": "silent-old-sanctuary-build",
+      "title": "Silent Old Sanctuary Build",
+      "tagline": "Three or fewer weapons and a Paranormal Scan: empty slots become Might and Cooldown.",
+      "category": "arcana-combo",
+      "difficulty": "intermediate",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Powerful: Silent Old Sanctuary Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
       "weapons": [
-        {
-          "name": "La Borra",
-          "note": "Santa Water (max level) + Attractorb. Suor Clerici starts with Santa Water."
-        },
-        {
-          "name": "Thunder Loop",
-          "note": "Lightning Ring (max level) + Duplicator"
-        },
-        {
-          "name": "Death Spiral",
-          "note": "Axe (max level) + Candelabrador"
-        },
-        {
-          "name": "Heaven Sword",
-          "note": "Cross (max level) + Clover"
-        },
-        {
-          "name": "Hellfire",
-          "note": "Fire Wand (max level) + Spinach"
-        },
-        {
-          "name": "Holy Wand",
-          "note": "Magic Wand (max level) + Empty Tome"
-        }
+        { "name": "Paranormal Scan", "note": "Guide main weapon: Lifesign Scan (max) + Mini Ghost (max). Provides healing and additional stats." },
+        { "name": "Sword Brothers", "note": "Optional weapon: provides invincibility and can reach 100% uptime when using 3 or fewer weapons." }
       ],
       "passives": [
-        {
-          "name": "Attractorb",
-          "note": "Catalyst for La Borra; also raises pickup range"
-        },
-        {
-          "name": "Duplicator",
-          "note": "Catalyst for Thunder Loop; extra projectiles for every weapon"
-        },
-        {
-          "name": "Candelabrador",
-          "note": "Catalyst for Death Spiral; +Area"
-        },
-        {
-          "name": "Clover",
-          "note": "Catalyst for Heaven Sword; +Luck"
-        },
-        {
-          "name": "Spinach",
-          "note": "Catalyst for Hellfire; +Might"
-        },
-        {
-          "name": "Empty Tome",
-          "note": "Catalyst for Holy Wand; -Cooldown"
-        }
+        { "name": "Empty Tome", "note": "Guide: should always be taken." },
+        { "name": "Torrona's Box", "note": "Guide main passive, selected in this order when not needed for evolutions." },
+        { "name": "Duplicator", "note": "Guide main passive." },
+        { "name": "Candelabrador", "note": "Guide main passive." },
+        { "name": "Spinach", "note": "Guide main passive." },
+        { "name": "Mini Ghost", "note": "Required at max level to evolve Lifesign Scan into Paranormal Scan; consumed by the evolution, which frees the slot for Crown (the guide's 6th passive)." }
       ],
-      "arcanas": [
-        "XIII - Wicked Season",
-        "XVI - Slash",
-        "XVIII - Boogaloo of Illusions"
-      ],
-      "whyItWorks": "Every passive in the six-slot kit is the evolution catalyst for one of the six weapons, so nothing is wasted. Once a base weapon is max level and its passive is held, the next eligible boss chest turns it into an evolved weapon in the same slot. The result is Bioness's no-DLC core: La Borra zones that follow you and grow, Thunder Loop's double strikes, Death Spiral and Heaven Sword as late-game carry, plus Hellfire and Holy Wand as extra evolved firepower.",
+      "arcanas": ["XX - Silent Old Sanctuary", "XIII - Wicked Season", "I - Sapphire Mist"],
+      "whyItWorks": "Silent Old Sanctuary is the guide's low-weapon-count build: your starting weapon plus Paranormal Scan, with Gorgeous Moon, Troll Bomb and Sword Brothers as the optional weapons. Wicked Season should always be taken, and Boogaloo of Illusions, Sapphire Mist and/or Hail from the Future can be added to any build. The guide notes Sword Brothers gives invincibility and can reach 100% uptime at three or fewer weapons, while the six main passives are Empty Tome, Torrona's Box, Duplicator, Candelabrador, Spinach and Crown.",
       "howToPlay": [
-        "Start as Suor Clerici (Santa Water; +0.5 HP/s and bonus Max Health) in Inlaid Library, the smoother beginner stage recommended by Rogue Ranker.",
-        "Level one weapon at a time: a max-level weapon beats several level-1 picks, and an evolution only happens when the base weapon is max level with its passive already in your inventory.",
-        "Draft in pairs: Santa Water + Attractorb, Lightning Ring + Duplicator, Axe + Candelabrador, Cross + Clover, Fire Wand + Spinach, Magic Wand + Empty Tome.",
-        "Hold chests until the weapon you want to evolve is max level. Bosses from 10:00 onward drop evolving chests and each chest evolves only one weapon — the 20:00 chest in Inlaid Library can evolve several at once.",
-        "If you already have Arcanas, the three listed are optional upgrades: Slash and Boogaloo are Bioness's no-DLC pick, and Wicked Season ramps Growth, Luck, Greed and Curse."
+        "Main weapons: your character's starting weapon and Paranormal Scan. Optional weapons: Gorgeous Moon, Troll Bomb and Sword Brothers — the guide advises generally avoiding too many weapons.",
+        "Take Silent Old Sanctuary (XX) first, Wicked Season (XIII) second, and one of Boogaloo of Illusions, Sapphire Mist or Hail from the Future third.",
+        "Draft Lifesign Scan and Mini Ghost at max level to evolve Paranormal Scan. In game Mini Ghost is consumed by the evolution, which frees its slot for Crown.",
+        "The main passives, in the guide's order: Empty Tome, Torrona's Box, Duplicator, Candelabrador, Spinach, Crown.",
+        "Sword Brothers is the optional pick that reaches 100% invincibility uptime at three or fewer weapons; Gorgeous Moon makes experience collection and AFK leveling easier, and Troll Bomb triggers through Limit Breaking."
       ],
-      "sources": [
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "(Vampire Survivors Guide): Tips, Builds, and Progression for New Players",
-          "url": "https://rogueranker.com/vampire-survivors-guide/"
-        },
-        {
-          "title": "Tips for Absolute Beginners: How to Break the First Ceiling",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3378280655"
-        },
-        {
-          "title": "Evolution",
-          "url": "https://vampire.survivors.wiki/w/Evolution"
-        }
-      ],
-      "sourceNotes": "Bioness lists these six as the 'Non-DLC Early Game Build' (Main Weapons: La Borra, Thunder Loop, Death Spiral, Heaven Sword; Optional Weapons: Hellfire, Holy Wand; its native passives are those six catalysts). The Wicked Season/Slash/Boogaloo trio comes from Bioness's no-DLC Slash build; Suor Clerici and Inlaid Library are our beginner-friendly picks (Rogue Ranker recommends Inlaid Library and maxing one weapon at a time; The Last Roman explains maxed weapon + passive + chest). Chest rules follow the wiki Evolution page: 10:00+ bosses, one evolution per chest, and Inlaid Library's 20:00 chest can evolve several. Special case: the first chest in Mad Forest (1:00 Glowing Bat) can also evolve a weapon."
+      "plannerNotes": [
+        "The guide's six main passives are Empty Tome, Torrona's Box, Duplicator, Candelabrador, Spinach and Crown. Paranormal Scan also needs Mini Ghost at max level, which the game consumes on evolution, so the planner lists Mini Ghost in place of Crown.",
+        "The guide names the starting weapon rather than a specific character, so no character is locked in."
+      ]
     },
     {
-      "id": "time-stop-and-shield",
-      "title": "Time Stop & Shield: Infinite Corridor + Crimson Shroud",
-      "tagline": "Freeze time, halve boss health and cap every hit at 10 damage with the classic ring duo.",
+      "id": "divine-bloodline-build",
+      "title": "Divine Bloodline Build",
+      "tagline": "Legionnaire or Mazo Familiar turns Armor and missing Health into flat damage while Max Health snowballs.",
+      "category": "endgame-combo",
+      "difficulty": "advanced",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Powerful: Divine Bloodline Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
+      "weapons": [
+        { "name": "Legionnaire", "note": "Guide main weapon — pick one of Legionnaire, Dark Iron Shield or Mazo Familiar. Eskizzibur (max) + Armor (max)." },
+        { "name": "Muramasa", "note": "Optional weapon: retaliates and boosts Divine Bloodline's effect. Night Sword (max) + Stone Mask (max)." },
+        { "name": "NO FUTURE", "note": "Optional weapon: retaliates and boosts Divine Bloodline's effect. Runetracer (max) + Armor." },
+        { "name": "Crimson Shroud", "note": "Optional weapon: retaliates and boosts Divine Bloodline's effect. Laurel (max) + Metaglio Left (max) + Metaglio Right (max)." },
+        { "name": "Victory Sword", "note": "Optional weapon: retaliates and boosts Divine Bloodline's effect." }
+      ],
+      "passives": [
+        { "name": "Empty Tome", "note": "Guide main passive." },
+        { "name": "Armor", "note": "Guide main passive; evolver for Legionnaire and NO FUTURE." },
+        { "name": "Hollow Heart", "note": "Guide main passive — grab it as late as possible." },
+        { "name": "Metaglio Left", "note": "Guide main passive — grab it as late as possible; evolver for Crimson Shroud." },
+        { "name": "Metaglio Right", "note": "Required at max level for Crimson Shroud." },
+        { "name": "Stone Mask", "note": "Required at max level for Muramasa." }
+      ],
+      "arcanas": ["IX - Divine Bloodline", "XIII - Wicked Season", "XVIII - Boogaloo of Illusions"],
+      "whyItWorks": "The guide calls Divine Bloodline one of the most powerful builds: it rapidly scales Max Health and provides flat weapon damage per missing Health. It needs Legionnaire (Tides of the Foscari), Dark Iron Shield (Ode to Castlevania) or the base-game Mazo Familiar to be really good — only one is needed, with Legionnaire rated best, Dark Iron Shield close behind, and Mazo Familiar the choice if you lack those DLCs. Muramasa, NO FUTURE, Crimson Shroud and Victory Sword also retaliate and boost Divine Bloodline's effect, though less strongly.",
+      "howToPlay": [
+        "Pick one main weapon: Legionnaire first, Dark Iron Shield close behind, or Mazo Familiar if you lack the DLCs.",
+        "Take Divine Bloodline (IX) first, Wicked Season (XIII) second, and Boogaloo of Illusions or Sapphire Mist third.",
+        "Main passives: Empty Tome, Armor, Hollow Heart and Metaglio Left. The guide says to grab Hollow Heart and Metaglio Left as late as possible to get the most benefit.",
+        "Add optional retaliators: Muramasa, NO FUTURE, Crimson Shroud and Victory Sword — they retaliate and boost Divine Bloodline's effect.",
+        "The guide notes Dominus Agony, Dominus Hatred, Dominus Anger and Power of Sire can be used to keep Health down and trigger retaliation for Dark Iron Shield and Mazo Familiar."
+      ],
+      "plannerNotes": [
+        "Loads Legionnaire as the main weapon with the optional retaliators Muramasa, NO FUTURE, Crimson Shroud and Victory Sword. Swap Legionnaire for Dark Iron Shield or Mazo Familiar if that fits your DLC."
+      ]
+    },
+    {
+      "id": "crystal-cries-build",
+      "title": "Crystal Cries Build",
+      "tagline": "Freeze the screen, collect Crystallized Souls and snowball Growth, Max Health and Recovery.",
+      "category": "arcana-combo",
+      "difficulty": "intermediate",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Powerful: Crystal Cries Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
+      "weapons": [
+        { "name": "Infinite Corridor", "note": "Guide main weapon: Clock Lancet (max) + Silver Ring (max) + Gold Ring (max)." },
+        { "name": "Celestial Voulge", "note": "Guide main weapon: Glass Fandango (max) + Wings (max)." },
+        { "name": "Time Warp", "note": "Guide main weapon: Prism Lass (max) + Wings (max) + Weapon Power-Up (free pickup). At least one of the three main weapons is required." },
+        { "name": "NO FUTURE", "note": "Optional Jail of Crystal weapon: Runetracer (max) + Armor (max)." },
+        { "name": "Tri-Bracelet", "note": "Optional Jail of Crystal weapon: Bracelet → Bi-Bracelet → Tri-Bracelet." },
+        { "name": "Greatest Jubilee", "note": "Optional weapon: can increase the chance for the Orologion pickup to appear." }
+      ],
+      "passives": [
+        { "name": "Empty Tome", "note": "Guide main passive." },
+        { "name": "Wings", "note": "Guide main passive; needed for Time Warp and Celestial Voulge." },
+        { "name": "Silver Ring", "note": "Guide main passive; needed for Infinite Corridor." },
+        { "name": "Gold Ring", "note": "Guide main passive; needed for Infinite Corridor." },
+        { "name": "Clover", "note": "Guide main passive; raises the chance to freeze and to find Orologions." },
+        { "name": "Armor", "note": "Required for NO FUTURE." }
+      ],
+      "arcanas": ["XIII - Wicked Season", "XII - Crystal Cries", "XVIII - Boogaloo of Illusions", "XIV - Jail of Crystal"],
+      "whyItWorks": "The guide says Crystal Cries rapidly scales Growth, Max Health and Recovery, making you level extremely fast while becoming hard to kill — as long as you freeze as many enemies as possible and collect the Crystallized Souls that drop when frozen enemies are killed. Time Warp, Celestial Voulge and Clock Lancet/Infinite Corridor are its best freeze weapons and at least one is required. NO FUTURE, Tri-Bracelet, Pronto Beam, Cocytus and Luminaire are the optional Jail of Crystal weapons, and Greatest Jubilee can increase the chance for an Orologion pickup to appear.",
+      "howToPlay": [
+        "Take Wicked Season (XIII) first, Crystal Cries (XII) second, then Boogaloo of Illusions (or Sapphire Mist / Hail from the Future) and Jail of Crystal.",
+        "Build at least one main freeze weapon: Time Warp, Celestial Voulge or Infinite Corridor. Time Warp needs Prism Lass and Wings plus a Weapon Power-Up; Celestial Voulge needs Glass Fandango and Wings; Infinite Corridor needs Clock Lancet, Silver Ring and Gold Ring at max.",
+        "Main passives: Empty Tome, Wings, Silver Ring, Gold Ring, Clover. Clover raises freeze chance and Orologion finds.",
+        "Add NO FUTURE, Tri-Bracelet (or Pronto Beam, Cocytus, Luminaire) and Greatest Jubilee as slots allow.",
+        "If you cannot freeze many enemies when starting, the guide says you will rely on Crystal Cries' low-health screen-wide freeze to get started; Hail from the Future can spawn more Orologions while leveling."
+      ],
+      "plannerNotes": [
+        "The guide lists no character or stage; the build is stage agnostic.",
+        "Time Warp's recipe also consumes a Weapon Power-Up, which the planner lists as a free pickup (no passive slot)."
+      ]
+    },
+    {
+      "id": "out-of-bounds-build",
+      "title": "Out of Bounds Build",
+      "tagline": "Freeze enemies and let Out of Bounds explosions scale with survival time.",
+      "category": "arcana-combo",
+      "difficulty": "intermediate",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Good: Out of Bounds Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
+      "weapons": [
+        { "name": "Time Warp", "note": "Guide main weapon: Prism Lass (max) + Wings (max) + Weapon Power-Up (free pickup). At least one of the three main weapons is required." },
+        { "name": "Celestial Voulge", "note": "Guide main weapon: Glass Fandango (max) + Wings (max)." },
+        { "name": "Infinite Corridor", "note": "Guide main weapon: Clock Lancet (max) + Silver Ring (max) + Gold Ring (max)." },
+        { "name": "NO FUTURE", "note": "Optional Jail of Crystal weapon: Runetracer (max) + Armor (max)." },
+        { "name": "Tri-Bracelet", "note": "Optional Jail of Crystal weapon: Bracelet → Bi-Bracelet → Tri-Bracelet." },
+        { "name": "Greatest Jubilee", "note": "Optional weapon: can increase the chance for the Orologion pickup to appear." }
+      ],
+      "passives": [
+        { "name": "Empty Tome", "note": "Guide main passive." },
+        { "name": "Wings", "note": "Guide main passive; needed for Time Warp and Celestial Voulge." },
+        { "name": "Silver Ring", "note": "Guide main passive; needed for Infinite Corridor." },
+        { "name": "Gold Ring", "note": "Guide main passive; needed for Infinite Corridor." },
+        { "name": "Clover", "note": "Guide main passive; raises freeze chance and Orologion finds." },
+        { "name": "Armor", "note": "Required for NO FUTURE." }
+      ],
+      "arcanas": ["XIII - Wicked Season", "XII - Out of Bounds", "XIV - Jail of Crystal"],
+      "whyItWorks": "The guide says Out of Bounds uses the freeze mechanic to create explosions, and its damage increases with the time survived in the run (+2 damage every minute). Because few weapons freeze by default, the guide recommends taking both Jail of Crystal and Out of Bounds. Time Warp, Celestial Voulge and Clock Lancet/Infinite Corridor are the best freeze weapons and at least one is required; J'Odore and Icebrand can also freeze, and Greatest Jubilee can increase the chance for an Orologion pickup to appear.",
+      "howToPlay": [
+        "Take Wicked Season (XIII) first, Out of Bounds (XII) second and Jail of Crystal (XIV) third — the guide recommends Out of Bounds and Jail of Crystal together. Crystal Cries or Boogaloo of Illusions are alternative third picks.",
+        "Build at least one main freeze weapon: Time Warp, Celestial Voulge or Infinite Corridor.",
+        "Main passives: Empty Tome, Wings, Silver Ring, Gold Ring and Clover. Wings is needed for Time Warp and Celestial Voulge; the Rings are needed for Infinite Corridor; Clover raises freeze chance and Orologion finds.",
+        "Add NO FUTURE, Tri-Bracelet, Pronto Beam, Cocytus or Luminaire for Jail of Crystal, plus J'Odore, Icebrand or Greatest Jubilee as optional extras.",
+        "The guide notes Out of Bounds is especially good for Endless runs because its damage grows with survival time."
+      ],
+      "plannerNotes": [
+        "Loads Time Warp, Celestial Voulge, Infinite Corridor, NO FUTURE, Tri-Bracelet and Greatest Jubilee with the passives they require.",
+        "Time Warp's recipe also consumes a Weapon Power-Up, which the planner lists as a free pickup (no passive slot)."
+      ]
+    },
+    {
+      "id": "wandering-the-jet-black-build",
+      "title": "Wandering the Jet Black Build",
+      "tagline": "Muramasa's self-damage and a pile of healing weapons feed infinite-scaling Jet Black explosions.",
+      "category": "endgame-combo",
+      "difficulty": "advanced",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Powerful: Wandering the Jet Black Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
+      "weapons": [
+        { "name": "Muramasa", "note": "Guide main weapon: Night Sword (max) + Stone Mask (max); provides self-damage for the build." },
+        { "name": "Festive Winds", "note": "Optional weapon (healing): Silver Wind (max) + Pummarola (max)." },
+        { "name": "Fuwalafuwaloo", "note": "Optional weapon (healing): Vento Sacro (max) + Bloody Tear (Whip max + Hollow Heart)." },
+        { "name": "Sanctuary", "note": "Optional weapon (healing): Refectio (max) + Clover (max)." },
+        { "name": "Soul Steal", "note": "Optional weapon (healing)." },
+        { "name": "Greatest Jubilee", "note": "Optional weapon (utility)." }
+      ],
+      "passives": [
+        { "name": "Empty Tome", "note": "Guide main passive." },
+        { "name": "Stone Mask", "note": "Guide main passive (called Gold Mask in the guide); needed for Muramasa." },
+        { "name": "Attractorb", "note": "Guide main passive; increases the explosion area." },
+        { "name": "Pummarola", "note": "Required at max level for Festive Winds." },
+        { "name": "Hollow Heart", "note": "Required for Bloody Tear, which unions into Fuwalafuwaloo." },
+        { "name": "Clover", "note": "Required at max level for Sanctuary." }
+      ],
+      "arcanas": ["XIII - Wicked Season", "XXI - Wandering the Jet Black", "I - Sapphire Mist"],
+      "whyItWorks": "The guide calls Wandering the Jet Black the highest damage potential of any Arcana because it can scale infinitely with the amount of Health healed. It needs self-damage from Muramasa (Legacy of the Moonspell) or the Dominus weapons from Ode to Castlevania, and Sapphire Mist lets weapons trigger their healing multiple times. Festive Winds, Fuwalafuwaloo, Sanctuary, Soul Eater, Soul Steal, Greatest Jubilee and Celestial Dusting are its optional weapons in rough order of effectiveness; Empty Tome, Gold Mask (Stone Mask) and Attractorb are the main passives.",
+      "howToPlay": [
+        "Take Wicked Season (XIII) first, Wandering the Jet Black (XXI) second and Sapphire Mist (I) third — Sarabande of Healing is also a decent fourth-Arcana choice according to the guide.",
+        "Draft a self-damage weapon: Muramasa (Night Sword + Stone Mask at max) or the Dominus Agony / Power of the Sire line.",
+        "Add healing weapons in the guide's rough order: Festive Winds, Fuwalafuwaloo, Sanctuary, Soul Eater, Soul Steal, Greatest Jubilee, Celestial Dusting.",
+        "Main passives: Empty Tome, Gold Mask (Stone Mask) and Attractorb. Attractorb increases the explosion area.",
+        "The guide says the build cannot work without self-damaging weapons, and that Paranormal Scan is also a strong main-weapon option for its healing and extra stats."
+      ],
+      "plannerNotes": [
+        "The guide's 'Gold Mask' is listed as Stone Mask in the planner (the item was renamed).",
+        "Loads Muramasa with Festive Winds, Fuwalafuwaloo, Sanctuary, Soul Steal and Greatest Jubilee. The guide also allows Dominus Agony / Power of the Sire and Paranormal Scan."
+      ]
+    },
+    {
+      "id": "slash-critical-hit-build",
+      "title": "Slash Critical Hit Build",
+      "tagline": "Slash and Luck turn a flexible weapon list into critical-hit damage.",
       "category": "endgame-combo",
       "difficulty": "intermediate",
-      "requiresDlc": [
-        "none"
-      ],
-      "character": "Pasqualina Belpaese",
-      "stage": "Cappella Magna",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Good: Slash Critical Hit Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
       "weapons": [
-        {
-          "name": "Infinite Corridor",
-          "note": "Clock Lancet (max level) + Silver Ring (max level) + Gold Ring (max level)"
-        },
-        {
-          "name": "Crimson Shroud",
-          "note": "Laurel (max level) + Metaglio Left (max level) + Metaglio Right (max level)"
-        },
-        {
-          "name": "Gorgeous Moon",
-          "note": "Pentagram (max level) + Crown"
-        },
-        {
-          "name": "Mannajja",
-          "note": "Song of Mana (max level) + Skull O'Maniac"
-        },
-        {
-          "name": "Victory Sword",
-          "note": "Standalone base-game sword; no passive needed (skip Torrona's Box at max level unless you want the Sole Solution gift)"
-        },
-        {
-          "name": "Runetracer",
-          "note": "Pasqualina's starter, kept unevolved on purpose; pierces and ricochets"
-        }
+        { "name": "Seraphic Cry", "note": "Guide main weapon: Santa Javelin (max) + Clover (max)." },
+        { "name": "Legionnaire", "note": "Optional Slash weapon: Eskizzibur (max) + Armor (max)." },
+        { "name": "Muramasa", "note": "Optional Slash weapon: Night Sword (max) + Stone Mask (max)." },
+        { "name": "Death Spiral", "note": "Optional Slash weapon: Axe (max) + Candelabrador (max)." },
+        { "name": "Heaven Sword", "note": "Optional Slash weapon: Cross (max) + Clover (max)." },
+        { "name": "Millionaire", "note": "Optional Slash weapon: Flash Arrow (max) + Bracer (max)." }
       ],
       "passives": [
-        {
-          "name": "Silver Ring",
-          "note": "Must be max level — required for Infinite Corridor"
-        },
-        {
-          "name": "Gold Ring",
-          "note": "Must be max level — required for Infinite Corridor"
-        },
-        {
-          "name": "Metaglio Left",
-          "note": "Must be max level — required for Crimson Shroud"
-        },
-        {
-          "name": "Metaglio Right",
-          "note": "Must be max level — required for Crimson Shroud"
-        },
-        {
-          "name": "Crown",
-          "note": "Required for Gorgeous Moon"
-        },
-        {
-          "name": "Skull O'Maniac",
-          "note": "Required for Mannajja"
-        }
+        { "name": "Empty Tome", "note": "Guide: should always be taken." },
+        { "name": "Candelabrador", "note": "Guide main passive; evolver for Death Spiral." },
+        { "name": "Clover", "note": "Guide main passive; great for critical hit builds; evolver for Seraphic Cry and Heaven Sword." },
+        { "name": "Armor", "note": "Required at max level for Legionnaire." },
+        { "name": "Stone Mask", "note": "Required at max level for Muramasa." },
+        { "name": "Bracer", "note": "Required at max level for Millionaire." }
       ],
-      "arcanas": [
-        "XII - Out of Bounds",
-        "XXI - Blood Astronomia",
-        "XIII - Wicked Season"
-      ],
-      "whyItWorks": "Infinite Corridor sweeps a freezing beam in 12 directions and, after one full rotation, halves the health of every enemy on screen — bosses included. Out of Bounds turns every frozen enemy into an explosion whose damage grows the longer you survive (+2 per minute). Crimson Shroud caps all incoming damage at 10 and answers hits with retaliatory bursts. Gorgeous Moon erases enemies and hoovers up XP, Mannajja permanently slows, Blood Astronomia adds damaging zones from Gorgeous Moon and Mannajja plus a Magnet zone, and Wicked Season keeps scaling.",
+      "arcanas": ["XIII - Wicked Season", "XVI - Slash", "VII - Iron Blue Will"],
+      "whyItWorks": "The guide says this build focuses on Slash to produce massive weapon damage: critical hit chance is based on Luck and can eventually reach 100% with enough of it. Wicked Season should always be taken, Slash is the main damage multiplier, and Iron Blue Will is for builds with multiple weapons that benefit from it (otherwise pick Boogaloo of Illusions). Seraphic Cry is the main weapon and the weapons and passives are extremely flexible.",
       "howToPlay": [
-        "Pasqualina starts with Runetracer; draft Clock Lancet + Silver Ring + Gold Ring and Laurel + Metaglio Left + Metaglio Right. The four ring/metaglio items normally only appear after the Yellow Sign is found.",
-        "All six requirements are strict: Clock Lancet and Laurel must be max level AND all four ring items must be at max level before the chest, or Infinite Corridor and Crimson Shroud will not form.",
-        "Cappella Magna is the friendliest stage for this: every treasure chest can evolve a weapon, not just 10:00+ bosses.",
-        "Take Out of Bounds first, Blood Astronomia second and Wicked Season third; Wicked Season only grants its per-level bonuses from the moment it is picked.",
-        "Stay close to bosses so the Corridor beam rotates over them; use Gorgeous Moon between boss spawns and let the Shroud's charges absorb mistakes."
+        "Take Wicked Season (XIII) first, Slash (XVI) second and Iron Blue Will (VII) third — it fits this list of multiple weapons; Boogaloo of Illusions is the guide's substitute.",
+        "Main weapon: Seraphic Cry (Santa Javelin + Clover at max). Clover is also a great passive for critical hit builds.",
+        "Main passives in the guide's order: Empty Tome, Candelabrador, Clover (when not needed for evolutions).",
+        "Fill the remaining weapon slots from the guide's optional list, roughly in order of power: Legionnaire, Muramasa, Death Spiral, Heaven Sword, Millionaire.",
+        "Luck is the scaling stat for critical hits; the guide notes critical hit chance can eventually reach 100% with enough Luck."
       ],
-      "sources": [
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "Infinite Corridor",
-          "url": "https://vampire.survivors.wiki/w/Infinite_Corridor"
-        },
-        {
-          "title": "Crimson Shroud",
-          "url": "https://vampire.survivors.wiki/w/Crimson_Shroud"
-        },
-        {
-          "title": "Out of Bounds (XII)",
-          "url": "https://vampire.survivors.wiki/w/Out_of_Bounds_(XII)"
-        },
-        {
-          "title": "Blood Astronomia (XXI)",
-          "url": "https://vampire.survivors.wiki/w/Blood_Astronomia_(XXI)"
-        },
-        {
-          "title": "Evolution",
-          "url": "https://vampire.survivors.wiki/w/Evolution"
-        }
-      ],
-      "sourceNotes": "Adapted from Bioness's no-DLC 'Freezing Blood' build (Arcana: Out of Bounds + Blood Astronomia; Main Weapons: Infinite Corridor, Celestial Voulge, Gorgeous Moon, Mannajja; Optional: Photonstorm, Thunder Loop; hinted passives Empty Tome, Wings, Silver Ring, Gold Ring, Clover). Per the wiki Blood Astronomia page, evolving Clock Lancet or Laurel removes their Blood weapon zones, so here Gorgeous Moon and Mannajja carry that Arcana and the passives are dedicated to the two ring evolutions. Celestial Voulge was dropped for Crimson Shroud because the wiki treats Infinite Corridor + Crimson Shroud (or Laurel) as the classic boss-killer pair; Wicked Season is Bioness's universal first pick."
+      "plannerNotes": [
+        "Loads Seraphic Cry, Legionnaire, Muramasa, Death Spiral, Heaven Sword and Millionaire with the passives they require. The guide's optional list continues with Rune Sword, Spirit Tornado Tip, Vampire Killer, Melio Confodere, Fuwalafuwaloo, Hydrostormer Tip, Crissaegrim Tip, Cross Crasher Tip, Impostongue, Aurablaster Tip, Mormegil Tip, Thousand Knives, Victory Sword and Daybreaker Tip."
+      ]
     },
     {
-      "id": "divine-bloodline-armor-engine",
-      "title": "Divine Bloodline Armor Engine",
-      "tagline": "Turn Armor and missing health into uncapped flat damage while your Max Health snowballs.",
-      "category": "survival",
-      "difficulty": "advanced",
-      "requiresDlc": [
-        "foscari",
-        "moonspell"
-      ],
-      "character": "Maruto Cuts",
-      "stage": "Mt.Moonspell",
-      "weapons": [
-        {
-          "name": "Legionnaire",
-          "note": "Eskizzibur (max level) + Armor (max level). Maruto Cuts starts with Eskizzibur."
-        },
-        {
-          "name": "Muramasa",
-          "note": "Night Sword (max level) + Stone Mask (max level); Night Sword and Stone Mask are stage pickups on Mt.Moonspell"
-        },
-        {
-          "name": "NO FUTURE",
-          "note": "Runetracer (max level) + Armor"
-        },
-        {
-          "name": "Crimson Shroud",
-          "note": "Laurel (max level) + Metaglio Left (max level) + Metaglio Right (max level)"
-        },
-        {
-          "name": "Mazo Familiar",
-          "note": "Pako Batiliar (max level) + Hollow Heart (max level); base game (1.9.0)"
-        },
-        {
-          "name": "Victory Sword",
-          "note": "Standalone base-game sword; retaliates when hit"
-        }
-      ],
-      "passives": [
-        {
-          "name": "Armor",
-          "note": "Must be max level — evolver for Legionnaire and NO FUTURE; adds flat Divine Bloodline damage and boosts retaliatory damage"
-        },
-        {
-          "name": "Stone Mask",
-          "note": "Must be max level — evolver for Muramasa"
-        },
-        {
-          "name": "Hollow Heart",
-          "note": "Must be max level — evolver for Mazo Familiar; take it late (see tips)"
-        },
-        {
-          "name": "Metaglio Left",
-          "note": "Must be max level — evolver for Crimson Shroud; take it late (see tips)"
-        },
-        {
-          "name": "Metaglio Right",
-          "note": "Must be max level — evolver for Crimson Shroud"
-        },
-        {
-          "name": "Empty Tome",
-          "note": "More activations for every weapon"
-        }
-      ],
-      "arcanas": [
-        "IX - Divine Bloodline",
-        "XIII - Wicked Season",
-        "XVIII - Boogaloo of Illusions"
-      ],
-      "whyItWorks": "Divine Bloodline (IX) makes Armor offensive: listed weapons gain +5 flat damage per Armor (up to +250), enemies touching you take 10 damage per Armor, and every weapon gains +0.1 flat damage per missing HP with no cap. Kills with retaliatory damage add +0.5 Max Health, and Legionnaire's clones, NO FUTURE's explosions, Muramasa's retaliation, Crimson Shroud's bursts and Mazo Familiar's bats all count as retaliatory. Mazo Familiar also scales its damage and Amount with Max Health, and Boogaloo widens Legionnaire's clone ring across the screen.",
-      "howToPlay": [
-        "Start as Maruto Cuts (Eskizzibur). Max Eskizzibur and Armor, then open a chest for Legionnaire; its clones deal retaliatory damage, so every clone kill feeds Divine Bloodline.",
-        "Pick IX - Divine Bloodline first and stay damaged on purpose: skip Floor Chicken and avoid healing weapons or passives, because the per-missing-HP damage bonus is uncapped.",
-        "Take Hollow Heart and Metaglio Left late: Bioness and the wiki note their Max Health bonuses do not apply to Max Health gained afterwards, so grab them as late as possible.",
-        "Muramasa drains up to 4 HP per activation and can drop small healing hearts, keeping you partly damaged; NO FUTURE's retaliatory explosions gain +10% from every point of Armor.",
-        "On Mt.Moonspell you can pick up Night Sword and Stone Mask as stage items to finish Muramasa in one run; finish Crimson Shroud (Metaglio pair) and Mazo Familiar (Hollow Heart max) as slots allow."
-      ],
-      "sources": [
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "Divine Bloodline (IX)",
-          "url": "https://vampire.survivors.wiki/w/Divine_Bloodline_(IX)"
-        },
-        {
-          "title": "Legionnaire",
-          "url": "https://vampire.survivors.wiki/w/Legionnaire"
-        },
-        {
-          "title": "Mazo Familiar",
-          "url": "https://vampire.survivors.wiki/w/Mazo_Familiar"
-        },
-        {
-          "title": "Muramasa",
-          "url": "https://vampire.survivors.wiki/w/Muramasa"
-        },
-        {
-          "title": "NO FUTURE",
-          "url": "https://vampire.survivors.wiki/w/NO_FUTURE"
-        },
-        {
-          "title": "Evolution",
-          "url": "https://vampire.survivors.wiki/w/Evolution"
-        }
-      ],
-      "sourceNotes": "From Bioness's 'Divine Bloodline Build' (Main Arcana: Divine Bloodline, Wicked Season, Boogaloo of Illusions/Sapphire Mist; Main Weapon: Legionnaire, Dark Iron Shield or Mazo Familiar; Optional Weapons: Muramasa, NO FUTURE, Crimson Shroud, Victory Sword, Dominus trio, Power of Sire; Main Passives: Empty Tome, Armor, Hollow Heart, Metaglio Left). Bioness wrote 'Gold Mask' where the Muramasa recipe needs Stone Mask; we list the passives needed by Muramasa (Stone Mask max) and Crimson Shroud (Metaglio Right max), and pick the base-game Mazo Familiar as the second retaliation engine. Mechanics are from the wiki Divine Bloodline (IX), Legionnaire, Mazo Familiar, NO FUTURE, Muramasa and Evolution pages; unchanged in 1.17."
-    },
-    {
-      "id": "silent-old-sanctuary-stat-stacker",
-      "title": "Silent Old Sanctuary Stat-Stacker",
-      "tagline": "Three weapons, three empty slots, and a scanner that turns level-ups into stats.",
+      "id": "heart-of-fire-build",
+      "title": "Heart of Fire Build",
+      "tagline": "Explosions everywhere: Heart of Fire turns projectile hits into area damage and retaliation.",
       "category": "arcana-combo",
       "difficulty": "intermediate",
-      "requiresDlc": [
-        "emergency-meeting",
-        "ode-to-castlevania"
-      ],
-      "character": "Leda",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Good: Heart of Fire Build"
+      },
+      "character": null,
       "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
       "weapons": [
-        {
-          "name": "Holy Wand",
-          "note": "Leda starts with it; otherwise Magic Wand (max level) + Empty Tome"
-        },
-        {
-          "name": "Paranormal Scan",
-          "note": "Lifesign Scan (max level) + Mini Ghost (max level); the Mini Ghost is consumed by the evolution"
-        },
-        {
-          "name": "Sword Brothers",
-          "note": "Standalone Ode to Castlevania weapon; 5 seconds of invulnerability per cast"
-        }
+        { "name": "Greatest Jubilee", "note": "Optional weapon (first in the guide's tier-ordered list)." },
+        { "name": "Luminaire", "note": "Optional weapon: Prismatic Missile (max) + Crown (max)." },
+        { "name": "Hellfire", "note": "Optional weapon: Fire Wand (max) + Spinach (max)." },
+        { "name": "Ashes of Muspell", "note": "Optional weapon: Flames of Misspell (max) + Torrona's Box (max)." },
+        { "name": "The RPG", "note": "Optional weapon: Hand Grenade (max) + Candelabrador (max)." },
+        { "name": "Salamender", "note": "Optional weapon: Raging Fire (max) + Spinach (max)." }
       ],
       "passives": [
-        {
-          "name": "Empty Tome",
-          "note": "Top priority — cooldown reduction for every weapon"
-        },
-        {
-          "name": "Torrona's Box",
-          "note": "All-round weapon stats"
-        },
-        {
-          "name": "Duplicator",
-          "note": "Extra projectiles"
-        },
-        {
-          "name": "Candelabrador",
-          "note": "Area"
-        },
-        {
-          "name": "Spinach",
-          "note": "Might"
-        },
-        {
-          "name": "Mini Ghost",
-          "note": "Required at max level to evolve Lifesign Scan into Paranormal Scan; the Mini Ghost is consumed by the evolution, which frees the slot for Crown."
-        }
+        { "name": "Empty Tome", "note": "Guide: should always be taken." },
+        { "name": "Crown", "note": "Required at max level for Luminaire." },
+        { "name": "Spinach", "note": "Required at max level for Hellfire and Salamender." },
+        { "name": "Torrona's Box", "note": "Required at max level for Ashes of Muspell." },
+        { "name": "Candelabrador", "note": "Required at max level for The RPG." },
+        { "name": "Duplicator", "note": "From the guide's universal passive priority (Empty Tome, Torrona's Box, Duplicator, Candelabrador, Spinach, Crown)." }
       ],
-      "arcanas": [
-        "XX - Silent Old Sanctuary",
-        "XIII - Wicked Season",
-        "I - Sapphire Mist"
-      ],
-      "whyItWorks": "Silent Old Sanctuary grants +3 Reroll, Skip and Banish, plus +20% Might and -8% Cooldown for every EMPTY weapon slot (max +100% Might / -40% Cooldown). With only three weapons that is +60% Might and -24% Cooldown on top of Leda's own +100% Might. Paranormal Scan repeatedly heals and grants a permanent random stat boost — including +4% Might, -3% Cooldown, +0.2 Amount and +0.2 Revival — and Bioness calls its stat growth effectively infinite. Sword Brothers hands out 5-second invulnerability windows that Bioness says can reach permanent uptime at three or fewer weapons, and Sapphire Mist doubles those casts.",
+      "arcanas": ["XIII - Wicked Season", "XIX - Heart of Fire", "I - Sapphire Mist"],
+      "whyItWorks": "The guide says Heart of Fire deals a lot of area damage through the explosions it produces and adds a defensive component through retaliation. Wicked Season should always be taken; Sapphire Mist is usually a better choice with Heart of Fire than Boogaloo, and Gemini can add several weapons that benefit (Vandalier and Phieraggi only when used with Gemini). There is no main weapon — weapons that benefit from Heart of Fire are often weak without it, so there is no single one to build around.",
       "howToPlay": [
-        "Play Leda (found at the bottom of Gallo Tower): she starts with Holy Wand and has +100% Might, +10% Area, -10% Cooldown and +5 Armor.",
-        "Take XX - Silent Old Sanctuary as the first Arcana, then use its +3 Rerolls, Skips and Banishes to keep the weapon count at three or fewer — never fill an empty weapon slot.",
-        "Draft Lifesign Scan and Mini Ghost, level both to max and open a chest for Paranormal Scan; add Sword Brothers as the third and final weapon.",
-        "Fill the six passive slots with Empty Tome, Torrona's Box, Duplicator, Candelabrador, Spinach and Mini Ghost (roughly that priority). Mini Ghost is consumed when Paranormal Scan evolves, freeing its slot for Crown.",
-        "Take Wicked Season second and Sapphire Mist third; stand in crowds — between invulnerability, Armor and constant scans you are extremely hard to kill."
+        "Take Wicked Season (XIII) first, Heart of Fire (XIX) second and Sapphire Mist (I) third (Boogaloo of Illusions or Gemini are the guide's alternatives).",
+        "Build any combination from the guide's optional weapons: Greatest Jubilee, Luminaire, Valkyrie Turner, Tri-Bracelet, The RPG, Salamender, Multistage Missile, Ashes of Muspell, Aurablaster Tip, Prototype C, Prototype A, Prototype B, Hellfire, Svarog Statue and Aura Blast. Fire-L3GS is the one it excludes.",
+        "The guide's only locked passive is Empty Tome; the rest go to the evolution passives of the weapons you chose.",
+        "Gemini adds several weapons and improves a few affected by Heart of Fire — the guide names Vandalier and Phieraggi as Gemini-only options."
       ],
-      "sources": [
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "Silent Old Sanctuary (XX)",
-          "url": "https://vampire.survivors.wiki/w/Silent_Old_Sanctuary_(XX)"
-        },
-        {
-          "title": "Paranormal Scan",
-          "url": "https://vampire.survivors.wiki/w/Paranormal_Scan"
-        },
-        {
-          "title": "Sword Brothers",
-          "url": "https://vampire.survivors.wiki/w/Sword_Brothers"
-        },
-        {
-          "title": "Leda",
-          "url": "https://vampire.survivors.wiki/w/Leda"
-        },
-        {
-          "title": "Sapphire Mist (I)",
-          "url": "https://vampire.survivors.wiki/w/Sapphire_Mist_(I)"
-        }
-      ],
-      "sourceNotes": "Built from Bioness's 'Silent Old Sanctuary Build' (Main Arcana: Silent Old Sanctuary, Wicked Season, Boogaloo of Illusions/Sapphire Mist/Hail from the Future; Main Weapons: Starting Weapon, Paranormal Scan; Optional Weapons: Gorgeous Moon, Troll Bomb, Sword Brothers; Main Passives: Empty Tome, Torrona's Box, Duplicator, Candelabrador, Spinach, Crown). We chose Leda (Holy Wand starter) as the starting-weapon carrier and kept exactly three weapons so Sword Brothers stays near-permanent and three weapon slots remain empty. Bioness wrote this on 1.13.1; the SOS, Paranormal Scan, Sword Brothers and Leda pages show nothing that changes these numbers in 1.17. Darkanas such as Sapphire Mist require the Darkasso relic from Room 1665. Planner note: the passive list shows Mini Ghost (not Crown) among the six because Paranormal Scan cannot evolve without it; Mini Ghost is consumed on evolution, so Crown takes its slot right after."
+      "plannerNotes": [
+        "Loads Greatest Jubilee, Luminaire, Hellfire, Ashes of Muspell, The RPG and Salamender — one valid choice from the guide's optional list — with the passives they require plus Empty Tome and Duplicator."
+      ]
     },
     {
-      "id": "wandering-the-jet-black-hurt-heal-explode",
-      "title": "Wandering the Jet Black: Hurt, Heal, Explode",
-      "tagline": "Self-damage and overhealing become orbiting bombs that scale with every point restored.",
-      "category": "glass-cannon",
-      "difficulty": "advanced",
-      "requiresDlc": [
-        "moonspell",
-        "ode-to-castlevania"
-      ],
-      "character": "Miang Moonspell",
-      "stage": null,
-      "weapons": [
-        {
-          "name": "Muramasa",
-          "note": "Night Sword (max level) + Stone Mask (max level)"
-        },
-        {
-          "name": "Fuwalafuwaloo",
-          "note": "Union of Vento Sacro (max level) + Bloody Tear; Bloody Tear = Whip (max level) + Hollow Heart"
-        },
-        {
-          "name": "Sanctuary",
-          "note": "Refectio (max level) + Clover (max level)"
-        },
-        {
-          "name": "Soul Steal",
-          "note": "Standalone Ode to Castlevania weapon; kills can drop healing hearts"
-        },
-        {
-          "name": "Festive Winds",
-          "note": "Silver Wind (max level) + Pummarola (max level); Miang starts with Silver Wind"
-        },
-        {
-          "name": "Greatest Jubilee",
-          "note": "Standalone base-game weapon; spawns light sources"
-        }
-      ],
-      "passives": [
-        {
-          "name": "Stone Mask",
-          "note": "Must be max level — evolver for Muramasa"
-        },
-        {
-          "name": "Pummarola",
-          "note": "Must be max level — evolver for Festive Winds"
-        },
-        {
-          "name": "Clover",
-          "note": "Must be max level — evolver for Sanctuary"
-        },
-        {
-          "name": "Hollow Heart",
-          "note": "Evolver for Bloody Tear (Whip)"
-        },
-        {
-          "name": "Empty Tome",
-          "note": "More activations, so more draining and more healing"
-        },
-        {
-          "name": "Attractorb",
-          "note": "Raises Magnet: bigger and more damaging Jet Black explosions"
-        }
-      ],
-      "arcanas": [
-        "XIII - Wicked Season",
-        "XXI - Wandering the Jet Black",
-        "I - Sapphire Mist"
-      ],
-      "whyItWorks": "Wandering the Jet Black spawns orbiting crimson bombs whenever you lose HP or heal at least 3.3 HP; they explode for a value multiplied by Magnet and grown by accumulated damage taken and healing received (after early thresholds, roughly +1 damage per 100 healed). Muramasa drains up to 4 HP per swing and drops small healing hearts, while Festive Winds, Fuwalafuwaloo, Sanctuary and Soul Steal keep the heals flowing — and Miang's Recovery multiplies all healing while overhealing slightly raises Max Health. Sapphire Mist doubles activations, Attractorb makes each explosion larger, and Wicked Season scales everything.",
-      "howToPlay": [
-        "Play Miang Moonspell (starts with Silver Wind). Take Wicked Season first, Wandering the Jet Black second, Sapphire Mist third (Sarabande of Healing is a fine alternative third).",
-        "Build the self-damage engine first: Muramasa, from Night Sword + Stone Mask at max level.",
-        "Build the healing side: Silver Wind + Pummarola (max) for Festive Winds; Whip + Hollow Heart for Bloody Tear, then Bloody Tear + Vento Sacro (max) for Fuwalafuwaloo; Refectio + Clover (max) for Sanctuary; add Soul Steal.",
-        "Keep Attractorb and Empty Tome: Magnet increases both explosion area and damage, and Empty Tome keeps Muramasa draining and everything else firing.",
-        "Stay inside the horde — enemy hits are another damage source for the bombs. Do not build around avoiding damage or staying at full health."
-      ],
-      "sources": [
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "Wandering the Jet Black (XXI)",
-          "url": "https://vampire.survivors.wiki/w/Wandering_the_Jet_Black_(XXI)"
-        },
-        {
-          "title": "Muramasa",
-          "url": "https://vampire.survivors.wiki/w/Muramasa"
-        },
-        {
-          "title": "Festive Winds",
-          "url": "https://vampire.survivors.wiki/w/Festive_Winds"
-        },
-        {
-          "title": "Fuwalafuwaloo",
-          "url": "https://vampire.survivors.wiki/w/Fuwalafuwaloo"
-        },
-        {
-          "title": "Sanctuary",
-          "url": "https://vampire.survivors.wiki/w/Sanctuary"
-        },
-        {
-          "title": "Soul Steal",
-          "url": "https://vampire.survivors.wiki/w/Soul_Steal"
-        }
-      ],
-      "sourceNotes": "From Bioness's 'Wandering the Jet Black Build' (Main Arcana: Wicked Season, Wandering the Jet Black, Sapphire Mist; Main Weapon: Muramasa, Dominus Agony or Power of the Sire, Paranormal Scan; Optional Weapons: Festive Winds, Fuwalafuwaloo, Sanctuary, Soul Eater, Soul Steal, Greatest Jubilee, Celestial Dusting; Main Passives: Empty Tome, [Stone] Mask, Attractorb). We dropped Paranormal Scan so the six passive slots can hold the evolver passives (Pummarola max, Clover max, Hollow Heart) and picked Miang as the starter carrier. Mechanics are from the wiki Wandering the Jet Black (XXI), Muramasa, Festive Winds, Fuwalafuwaloo, Sanctuary, Soul Steal and Evolution pages. The Darkasso relic (Room 1665) is needed to unlock Darkanas."
-    },
-    {
-      "id": "gemini-heart-of-fire",
-      "title": "Gemini × Heart of Fire: The Free Counterparts Squad",
-      "tagline": "Free invisible twin weapons plus exploding projectiles, using base-game tools only.",
-      "category": "arcana-combo",
-      "difficulty": "intermediate",
-      "requiresDlc": [
-        "none"
-      ],
-      "character": "Pugnala Provola",
-      "stage": null,
-      "weapons": [
-        {
-          "name": "Phieraggi",
-          "note": "Union of Phiera Der Tuphello (max level) + Eight The Sparrow (max level) + Tiragisú; Pugnala starts with both guns"
-        },
-        {
-          "name": "Vandalier",
-          "note": "Union of Peachone (max level) + Ebony Wings (max level)"
-        },
-        {
-          "name": "Gatti Amari",
-          "note": "Kept unevolved on purpose — do NOT take Stone Mask"
-        },
-        {
-          "name": "Seraphic Cry",
-          "note": "Santa Javelin (max level) + Clover (max level)"
-        },
-        {
-          "name": "Photonstorm",
-          "note": "Phas3r (max level) + Empty Tome (max level)"
-        },
-        {
-          "name": "Greatest Jubilee",
-          "note": "Standalone; its light sources become Heart of Fire bombs"
-        }
-      ],
-      "passives": [
-        {
-          "name": "Tiragisú",
-          "note": "Required for the Phieraggi union"
-        },
-        {
-          "name": "Clover",
-          "note": "Must be max level — evolver for Seraphic Cry"
-        },
-        {
-          "name": "Empty Tome",
-          "note": "Must be max level — evolver for Photonstorm"
-        },
-        {
-          "name": "Spinach",
-          "note": "Might for every projectile and explosion"
-        },
-        {
-          "name": "Duplicator",
-          "note": "Extra projectiles for the guns and birds"
-        },
-        {
-          "name": "Candelabrador",
-          "note": "Area for the whole screen"
-        }
-      ],
-      "arcanas": [
-        "I - Gemini",
-        "XIX - Heart of Fire",
-        "XIII - Wicked Season"
-      ],
-      "whyItWorks": "Gemini adds a free counterpart to listed weapons that levels alongside them and never takes a weapon slot — here Zhar Ptytsia (Ebony Wings' twin), Red Muscle and Twice Upon a Time (Phieraggi's side), and Flock Destroyer (the cat swarm). Heart of Fire makes every affected projectile explode on impact for 50% of its base damage, so the guns, the birds and Flock Destroyer rain explosions. Keeping Gatti Amari unevolved preserves Flock Destroyer, and Vandalier and Phieraggi each collapse two weapons into one slot so the whole list fits in six slots.",
-      "howToPlay": [
-        "Play Pugnala Provola (starts with Phiera Der Tuphello and Eight The Sparrow). Take I - Gemini first so counterparts exist while weapons level, Heart of Fire second, Wicked Season third.",
-        "Draft Peachone, Ebony Wings and Tiragisú; max all four starting weapons, then open chests to unite Vandalier and Phieraggi. Uniting early frees two weapon slots.",
-        "Pick up Gatti Amari afterwards and never take Stone Mask: with Gatti Amari maxed and Stone Mask in your inventory, a chest would force Vicious Hunger and you would lose the Flock Destroyer swarm.",
-        "Fill the remaining slots with Santa Javelin + Clover (max) for Seraphic Cry, Phas3r + Empty Tome (max) for Photonstorm, and Greatest Jubilee.",
-        "Fight near light sources: Heart of Fire detonates them when destroyed, and it also fires a retaliatory explosion whenever you are hit."
-      ],
-      "sources": [
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "Gemini (I)",
-          "url": "https://vampire.survivors.wiki/w/Gemini_(I)"
-        },
-        {
-          "title": "Heart of Fire (XIX)",
-          "url": "https://vampire.survivors.wiki/w/Heart_of_Fire_(XIX)"
-        },
-        {
-          "title": "Evolution",
-          "url": "https://vampire.survivors.wiki/w/Evolution"
-        },
-        {
-          "title": "Seraphic Cry",
-          "url": "https://vampire.survivors.wiki/w/Seraphic_Cry"
-        }
-      ],
-      "sourceNotes": "Taken almost verbatim from Bioness's 'Non-DLC Gemini Fire Build' (Main Arcana: Gemini, Heart of Fire; Main Weapons: Seraphic Cry, Gatti Amari, Vandalier, Phieraggi, Greatest Jubilee; Optional Weapon: Photonstorm; Duplicator, Empty Tome, Spellbinder and Candelabrador named as key passives, plus 'do not evolve Gatti Amari' and 'unite Vandalier and Phieraggi early'). We added the specific evolution passives (Tiragisú, Clover max, Empty Tome max) and recommended Pugnala so the starter guns are part of the final six. Counterpart behaviour is from the wiki Gemini (I) page; explosion damage from the Heart of Fire (XIX) page. Unchanged in 1.17."
-    },
-    {
-      "id": "twilight-requiem-curse-engine",
-      "title": "Twilight Requiem Curse Engine",
-      "tagline": "Stack Curse until every expiring projectile detonates for boss-melting damage.",
+      "id": "twilight-requiem-build",
+      "title": "Twilight Requiem Build",
+      "tagline": "Stack Curse and let expiring projectiles explode for the build's damage.",
       "category": "curse-farming",
       "difficulty": "advanced",
-      "requiresDlc": [
-        "ode-to-castlevania"
-      ],
-      "character": "Mortaccio",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Good: Twilight Requiem Build"
+      },
+      "character": null,
       "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
       "weapons": [
-        {
-          "name": "Seraphic Cry",
-          "note": "Santa Javelin (max level) + Clover (max level)"
-        },
-        {
-          "name": "Nightmare",
-          "note": "Hex (max level) + Skull O'Maniac (max level)"
-        },
-        {
-          "name": "Sanctuary",
-          "note": "Refectio (max level) + Clover (max level)"
-        },
-        {
-          "name": "Thunder Loop",
-          "note": "Lightning Ring (max level) + Duplicator"
-        },
-        {
-          "name": "Bone",
-          "note": "Mortaccio's starter; a Twilight Requiem weapon"
-        },
-        {
-          "name": "Celestial Dusting",
-          "note": "A Twilight Requiem weapon"
-        }
+        { "name": "Seraphic Cry", "note": "Guide main weapon: Santa Javelin (max) + Clover (max)." },
+        { "name": "Nightmare", "note": "Guide main weapon: Hex (max) + Skull O'Maniac (max); provides a large amount of Curse." },
+        { "name": "Sanctuary", "note": "Optional weapon: Refectio (max) + Clover (max)." },
+        { "name": "Thunder Loop", "note": "Optional weapon: Lightning Ring (max) + Duplicator." },
+        { "name": "Bone", "note": "Optional weapon listed by the guide." },
+        { "name": "Celestial Dusting", "note": "Optional weapon listed by the guide." }
       ],
       "passives": [
-        {
-          "name": "Clover",
-          "note": "Must be max level — evolver for Seraphic Cry and Sanctuary; its Luck also feeds Seraphic Cry's damage"
-        },
-        {
-          "name": "Skull O'Maniac",
-          "note": "Must be max level — evolver for Nightmare; increases Curse"
-        },
-        {
-          "name": "Empty Tome",
-          "note": "Cooldown reduction"
-        },
-        {
-          "name": "Duplicator",
-          "note": "Evolver for Thunder Loop; more projectiles means more explosions"
-        },
-        {
-          "name": "Torrona's Box",
-          "note": "Weapon stats and a large amount of Curse"
-        },
-        {
-          "name": "Gold Ring",
-          "note": "Curse; Metaglio Right is an equivalent substitute"
-        }
+        { "name": "Clover", "note": "Required at max level for Seraphic Cry and Sanctuary." },
+        { "name": "Skull O'Maniac", "note": "Required at max level for Nightmare; adds Curse." },
+        { "name": "Empty Tome", "note": "Guide main passive: should always be taken." },
+        { "name": "Duplicator", "note": "Guide main passive; more projectiles means more explosions; evolver for Thunder Loop." },
+        { "name": "Torrona's Box", "note": "Guide main passive; adds stats and Curse." },
+        { "name": "Gold Ring", "note": "Guide main passive; adds Curse (Metaglio Right is the equivalent substitute)." }
       ],
-      "arcanas": [
-        "XIII - Wicked Season",
-        "II - Twilight Requiem",
-        "XVIII - Boogaloo of Illusions"
-      ],
-      "whyItWorks": "Twilight Requiem makes listed weapons' projectiles explode horizontally when they expire; the base 10 damage is boosted by Might and, above all, Curse — Bioness measures roughly +10 to +13.5 explosion damage per +100% Curse. Wicked Season grants +0.5% Curse per level and doubles Curse periodically, Torrona's Box, Gold Ring and Skull O'Maniac add more, and each Nightmare plague ball grants +100% Curse while you stand in it. Seraphic Cry scales its own damage up to 11x with Luck, so Clover and Wicked Season's Luck cycles feed both weapons.",
+      "arcanas": ["XIII - Wicked Season", "II - Twilight Requiem", "XVIII - Boogaloo of Illusions"],
+      "whyItWorks": "The guide says Twilight Requiem has infinite scaling with Curse: every +100% Curse increases its explosion damage by around 10–13.5. Characters that gain Curse per level and the Wicked Season Arcana synergize with it. Seraphic Cry deals massive damage as the main weapon and Nightmare provides a large amount of Curse. The guide advises focusing on high-damage, high-projectile weapons and avoiding Duration, because Twilight Requiem triggers when projectiles expire.",
       "howToPlay": [
-        "Take Wicked Season first (it only grants its per-level bonuses from the moment it is taken), Twilight Requiem second and Boogaloo of Illusions third — Bioness says Twilight Requiem should be taken second or third so it arrives as Curse starts stacking.",
-        "Pick Curse sources early: Torrona's Box, Gold Ring (or Metaglio Right from stage items) and Skull O'Maniac maxed for Nightmare. Expect faster, tougher enemies — that is the trade.",
-        "Build Seraphic Cry (Santa Javelin + Clover max) and Nightmare (Hex + Skull O'Maniac max); step into Nightmare's green plague balls to stack +100% Curse each.",
-        "Add Thunder Loop, Sanctuary (shares the maxed Clover), Bone and Celestial Dusting — every one of them triggers Twilight Requiem explosions.",
-        "Avoid Duration passives and weapons such as Spellbinder or Unholy Vespers: Twilight Requiem triggers when projectiles expire, so shorter-lived projectiles explode more often."
+        "Take Wicked Season (XIII) first and Twilight Requiem (II) second or third — the guide says taking it second or third lets Curse scale first. Boogaloo of Illusions or Sapphire Mist is the other damage multiplier (only one is needed).",
+        "Main weapons: Seraphic Cry (Santa Javelin + Clover max) and Nightmare (Hex + Skull O'Maniac max).",
+        "Main passives: Empty Tome, Duplicator, Torrona's Box, Gold Ring and Metaglio Right (Curse). The guide also says Skull O'Maniac can be chosen if it works for your build or is a stage item — it is mandatory for Nightmare.",
+        "Optional weapons, roughly in the guide's order of power: Sanctuary, Vampire Killer, Luminaire, Tri-Bracelet, Pronto Beam, Festive Winds, Thunder Loop, Bone, Celestial Dusting, Unholy Vespers.",
+        "Avoid Spellbinder and anything else with high Duration — Twilight Requiem triggers when projectiles expire, so shorter-lived projectiles explode more often."
       ],
-      "sources": [
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "Twilight Requiem (II)",
-          "url": "https://vampire.survivors.wiki/w/Twilight_Requiem_(II)"
-        },
-        {
-          "title": "Nightmare",
-          "url": "https://vampire.survivors.wiki/w/Nightmare"
-        },
-        {
-          "title": "Seraphic Cry",
-          "url": "https://vampire.survivors.wiki/w/Seraphic_Cry"
-        },
-        {
-          "title": "Wicked Season (XIII)",
-          "url": "https://vampire.survivors.wiki/w/Wicked_Season_(XIII)"
-        }
-      ],
-      "sourceNotes": "From Bioness's 'Twilight Requiem Build' (Main Arcana: Wicked Season, Boogaloo of Illusions/Sapphire Mist, Twilight Requiem; Main Weapons: Seraphic Cry, Nightmare; Optional Weapons: Sanctuary, Vampire Killer, Luminaire, Tri-Bracelet, Pronto Beam, Festive Winds, Thunder Loop, Bone, Celestial Dusting, Unholy Vespers; Main Passives: Empty Tome, Duplicator, Torrona's Box, Gold Ring, Metaglio Right). We added Clover and Skull O'Maniac — both mandatory at max level for Seraphic Cry and Nightmare — in place of Metaglio Right, which is an equivalent Curse stick to Gold Ring. Numbers are from the wiki Twilight Requiem (II), Nightmare, Seraphic Cry and Wicked Season (XIII) pages. Bioness's guide is from 1.13.1; the Ode to Castlevania pieces predate it and nothing relevant changed in 1.17."
+      "plannerNotes": [
+        "The planner loads Clover and Skull O'Maniac (required for Seraphic Cry and Nightmare) in place of Metaglio Right, which the guide treats as an equivalent Curse stick to Gold Ring. The loaded passives are Clover, Skull O'Maniac, Empty Tome, Duplicator, Torrona's Box and Gold Ring."
+      ]
     },
     {
-      "id": "queen-sigma-gold-farm",
-      "title": "Queen Sigma Gold Farm (No DLC)",
-      "tagline": "Gold Fever, light sources and level-up coin bags: the base-game AFK money printer.",
-      "category": "gold-farming",
-      "difficulty": "intermediate",
-      "requiresDlc": [
-        "none"
-      ],
-      "character": "Queen Sigma",
-      "stage": "Cappella Magna",
+      "id": "non-dlc-early-game-build",
+      "title": "Non-DLC Early Game Build",
+      "tagline": "Six classic evolutions and the exact passives they need — before Arcanas are unlocked.",
+      "category": "beginner",
+      "difficulty": "beginner",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Basic and Universal: Non-DLC Early Game Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hurry": "off", "arcanas": "off" },
       "weapons": [
-        {
-          "name": "Victory Sword",
-          "note": "Queen Sigma's starter; keep the Sole Solution gift sealed"
-        },
-        {
-          "name": "Greatest Jubilee",
-          "note": "Spawns light sources, which drop extra gold and pickups"
-        },
-        {
-          "name": "Crimson Shroud",
-          "note": "Laurel + Metaglio Left (max level) + Metaglio Right (max level); the Metaglio pair are collected as extra stage items on Cappella Magna"
-        }
+        { "name": "La Borra", "note": "Main weapon: Santa Water (max) + Attractorb (max)." },
+        { "name": "Thunder Loop", "note": "Main weapon: Lightning Ring (max) + Duplicator (max)." },
+        { "name": "Death Spiral", "note": "Main weapon: Axe (max) + Candelabrador (max)." },
+        { "name": "Heaven Sword", "note": "Main weapon: Cross (max) + Clover (max)." },
+        { "name": "Hellfire", "note": "Optional weapon: Fire Wand (max) + Spinach (max)." },
+        { "name": "Holy Wand", "note": "Optional weapon: Magic Wand (max) + Empty Tome (max)." }
       ],
       "passives": [
-        {
-          "name": "Empty Tome",
-          "note": "Cooldown reduction"
-        },
-        {
-          "name": "Candelabrador",
-          "note": "Area"
-        },
-        {
-          "name": "Attractorb",
-          "note": "Pickup range; collects stage items and coins"
-        },
-        {
-          "name": "Crown",
-          "note": "Growth, so faster level-ups and more Big Coin Bags"
-        },
-        {
-          "name": "Torrona's Box",
-          "note": "Stats"
-        },
-        {
-          "name": "Stone Mask",
-          "note": "Greed"
-        }
+        { "name": "Attractorb", "note": "Required for La Borra." },
+        { "name": "Duplicator", "note": "Required for Thunder Loop." },
+        { "name": "Candelabrador", "note": "Required for Death Spiral." },
+        { "name": "Clover", "note": "Required for Heaven Sword." },
+        { "name": "Spinach", "note": "Required for Hellfire." },
+        { "name": "Empty Tome", "note": "Required for Holy Wand." }
       ],
-      "arcanas": [
-        "XIII - Wicked Season",
-        "XV - Disco of Gold",
-        "XX - Silent Old Sanctuary"
-      ],
-      "whyItWorks": "The loop is Gold Fever plus level-up payouts. Wicked Season accelerates levelling (Growth) and doubles Greed; Disco of Gold turns coin bags into Gold Fever and every coin into healing; Greatest Jubilee keeps spawning light sources that drop gold and pickups; and once every weapon and passive is maxed, level-ups start handing out Big Coin Bags. Silent Old Sanctuary is the third pick: with only three weapons it still gives +60% Might and -24% Cooldown, and Queen Sigma needs no Golden Eggs to start farming.",
+      "arcanas": [],
+      "whyItWorks": "The guide describes this as its basic non-DLC build for the earliest parts of the game, before Arcanas are unlocked: La Borra, Thunder Loop, Death Spiral and Heaven Sword are strong even without Arcanas, and Hellfire and Holy Wand are optional additions that work with the same passive items. Every passive in the six-item set is the catalyst for one of the six weapons, so nothing is wasted.",
       "howToPlay": [
-        "Pick Queen Sigma on Cappella Magna with Hyper, Arcana, Inverse (for the extra Merchant Arcana) and Endless enabled, and Limit Break turned OFF.",
-        "Seal Sole Solution; Bioness also advises sealing the other pickups except Floor Chicken.",
-        "Take XIII - Wicked Season, then XV - Disco of Gold, then XX - Silent Old Sanctuary, and stay at three weapons so SOS keeps its empty-slot bonus.",
-        "Collect Metaglio Left and Metaglio Right at max level (stage items, so they do not use the six passive slots) to evolve Laurel into Crimson Shroud.",
-        "Draft Empty Tome, Candelabrador, Attractorb, Crown, Torrona's Box and Stone Mask, then move as little as possible and let level-ups pay out. Bioness recommends banking gold and restarting every 15-30 minutes once you are buying Golden Eggs."
+        "Main weapons: La Borra (Santa Water + Attractorb), Thunder Loop (Lightning Ring + Duplicator), Death Spiral (Axe + Candelabrador) and Heaven Sword (Cross + Clover).",
+        "Optional weapons: Hellfire (Fire Wand + Spinach) and Holy Wand (Magic Wand + Empty Tome) — the guide includes them because they work with the passive items.",
+        "Fill the passive slots with Attractorb, Duplicator, Candelabrador, Clover, Spinach and Empty Tome, each paired with its weapon.",
+        "No Arcana is needed: the guide says this build is solely for the earliest part of the game, before Arcanas are unlocked."
       ],
-      "sources": [
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "Guide:Gold farming",
-          "url": "https://vampire.survivors.wiki/w/Guide:Gold_farming"
-        },
-        {
-          "title": "The ultimate AFK gold farming guide",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2927997156"
-        },
-        {
-          "title": "Disco of Gold (XV)",
-          "url": "https://vampire.survivors.wiki/w/Disco_of_Gold_(XV)"
-        }
-      ],
-      "sourceNotes": "Bioness's 'Gold Farm Guide - No DLC' lists the Queen Sigma Gold Farm Build (Stage: Cappella Magna; modifiers Hyper, Arcanas, Inverse, Endless, Limit Break OFF; Arcana: Wicked Season + Disco of Gold + Silent Old Sanctuary (3rd); Weapons: Greatest Jubilee + Crimson Shroud; Passives: Empty Tome, Candelabrador, Attractorb, Crown, Torrona's Box, Stone Mask) and says to switch to Trouser once he has about 5,000 Golden Eggs. We add Victory Sword because it is Queen Sigma's starter and counts toward the three occupied weapon slots. The wiki gold-farming guide describes the same Queen Sigma opening and ranks Sammy above Trouser; Amplify's guide gives a low-egg setup (Dairy Plant, Greatest Jubilee from Candybox, Wicked Season + Disco of Gold). Current as of 1.17 for the base-game route."
+      "plannerNotes": [
+        "The guide lists no character or stage for this build.",
+        "Arcanas are set to OFF to match the guide's 'before Arcanas are unlocked' framing; the build uses none."
+      ]
     },
     {
-      "id": "jaws-of-a-golden-sky-gold-immortal",
-      "title": "Jaws of a Golden Sky: Amberborne's Gold Immortal",
-      "tagline": "1.17's gold Darkana turns invulnerability and Luck into a flood of coins and healing.",
-      "category": "gold-farming",
-      "difficulty": "intermediate",
-      "requiresDlc": [
-        "ante-chamber"
-      ],
-      "character": "Amberborne",
-      "stage": "Biggus Discus",
+      "id": "non-dlc-slash-build",
+      "title": "Non-DLC Slash Build",
+      "tagline": "Seraphic Cry, Death Spiral and Heaven Sword with Slash and Boogaloo — no DLC.",
+      "category": "evolution-rush",
+      "difficulty": "beginner",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Basic and Universal: Non-DLC Slash Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
       "weapons": [
-        {
-          "name": "Hammer-Dah",
-          "note": "Mart-Hello (max level) + Parm Aegis (max level); Amberborne starts with Mart-Hello"
-        },
-        {
-          "name": "Gorgeous Moon",
-          "note": "Pentagram (max level) + Crown"
-        },
-        {
-          "name": "Vandalier",
-          "note": "Union of Peachone (max level) + Ebony Wings (max level)"
-        },
-        {
-          "name": "Phieraggi",
-          "note": "Union of Phiera Der Tuphello (max level) + Eight The Sparrow (max level) + Tiragisú"
-        },
-        {
-          "name": "Kyra-Stones",
-          "note": "Magi-Stone + Karoma's Mana (Ante Chamber); both are on Jaws of a Golden Sky's weapon list"
-        },
-        {
-          "name": "Greatest Jubilee",
-          "note": "Standalone; on the Jaws of a Golden Sky weapon list"
-        }
+        { "name": "Seraphic Cry", "note": "Main weapon: Santa Javelin (max) + Clover (max)." },
+        { "name": "Death Spiral", "note": "Main weapon: Axe (max) + Candelabrador (max)." },
+        { "name": "Heaven Sword", "note": "Main weapon: Cross (max) + Clover (max)." },
+        { "name": "Photonstorm", "note": "Optional neutral weapon: Phas3r (max) + Empty Tome (max)." },
+        { "name": "Infinite Corridor", "note": "Optional neutral weapon: Clock Lancet (max) + Silver Ring (max) + Gold Ring (max)." },
+        { "name": "Gorgeous Moon", "note": "Optional neutral weapon: Pentagram (max) + Crown (max)." }
       ],
       "passives": [
-        {
-          "name": "Parm Aegis",
-          "note": "Must be max level — evolver for Hammer-Dah; +50 ms invulnerability after taking damage per level"
-        },
-        {
-          "name": "Crown",
-          "note": "Required for Gorgeous Moon"
-        },
-        {
-          "name": "Tiragisú",
-          "note": "Required for the Phieraggi union"
-        },
-        {
-          "name": "Karoma's Mana",
-          "note": "Required for Kyra-Stones; +10% Fever per level (max +50%) — Fever multiplies Might under Jaws"
-        },
-        {
-          "name": "Clover",
-          "note": "Luck feeds Jaws of a Golden Sky's gold-conversion chance"
-        },
-        {
-          "name": "Amimic Apollo",
-          "note": "Gift from Biggus Discus (does not use a passive slot); level 3 makes you invulnerable during Gold Fevers"
-        }
+        { "name": "Clover", "note": "Required at max level for Seraphic Cry and Heaven Sword; also feeds Slash." },
+        { "name": "Candelabrador", "note": "Required at max level for Death Spiral." },
+        { "name": "Empty Tome", "note": "Required at max level for Photonstorm." },
+        { "name": "Silver Ring", "note": "Required at max level for Infinite Corridor." },
+        { "name": "Gold Ring", "note": "Required at max level for Infinite Corridor." },
+        { "name": "Crown", "note": "Required at max level for Gorgeous Moon." }
       ],
-      "arcanas": [
-        "XIV - Jaws of a Golden Sky",
-        "XV - Disco of Gold",
-        "XIII - Wicked Season"
-      ],
-      "whyItWorks": "New in 1.17, Jaws of a Golden Sky (XIV) gives a Luck-based chance to turn enemies into gold coins when they are killed by a list that includes Hammer-Dah, Gorgeous Moon, Vandalier, Phieraggi, Kyra-Stones and Greatest Jubilee — and when an invulnerable character simply touches them. Fever multiplies Might. Karoma's Mana and Amimic Apollo keep you invulnerable (Parm Aegis stretches post-hit invulnerability), every coin heals through Disco of Gold, and the wiki notes that the Jaws + Disco of Gold pairing makes the player essentially immortal.",
+      "arcanas": ["XVIII - Boogaloo of Illusions", "XVI - Slash"],
+      "whyItWorks": "The guide's non-DLC Slash build takes the strongest non-DLC Slash weapons — Seraphic Cry, Death Spiral and Heaven Sword — as its main weapons. Boogaloo of Illusions needs levels to get really strong, while Slash needs extra Luck (from Clover or Wicked Season) to be worth using. Photonstorm, Infinite Corridor and Gorgeous Moon are neutral weapons added because they are strong on their own.",
       "howToPlay": [
-        "Unlock Amberborne by surviving 20 minutes in Biggus Discus; unlock Jaws of a Golden Sky (XIV) by remaining invulnerable for 30 seconds with her after obtaining the Darkasso.",
-        "Take XIV - Jaws of a Golden Sky first, XV - Disco of Gold second, XIII - Wicked Season third; stack Luck with Clover and Wicked Season because the conversion roll is Luck-based.",
-        "Max Mart-Hello and Parm Aegis (max), then open a 10:00+ chest for Hammer-Dah, whose Luck effects trigger far more often while invulnerable. Mart-Hello and Parm Aegis are also stage items in Biggus Discus (south of spawn; nearest Yeetene Plaza).",
-        "Build the listed gold-makers: Gorgeous Moon, Vandalier, Phieraggi, Kyra-Stones (Magi-Stone + Karoma's Mana) and Greatest Jubilee. Max Karoma's Mana for Fever, since Fever multiplies Might.",
-        "Defeat Chest'Ello in the Biggus Discus Battle Arena for Amimic; once it reaches level 3 it unlocks Amimic Apollo in level-ups, whose level 3 makes you invulnerable during Gold Fevers. Walk into enemies while invulnerable to turn them into coins, which Disco of Gold converts to HP."
+        "Main weapons: Seraphic Cry (Santa Javelin + Clover max), Death Spiral (Axe + Candelabrador) and Heaven Sword (Cross + Clover). The guide says these should always be used in a full non-DLC Slash build.",
+        "Optional neutral weapons: Photonstorm (Phas3r + Empty Tome), Infinite Corridor (Clock Lancet + Silver Ring max + Gold Ring max) and Gorgeous Moon (Pentagram + Crown).",
+        "Arcana: Boogaloo of Illusions and Slash. The guide says Boogaloo needs levels to get really strong, while Slash needs additional Luck from Clover or Wicked Seasons.",
+        "Passives go to the evolution requirements: Clover, Candelabrador, Empty Tome, Silver Ring, Gold Ring and Crown."
       ],
-      "sources": [
-        {
-          "title": "Jaws of a Golden Sky (XIV)",
-          "url": "https://vampire.survivors.wiki/w/Jaws_of_a_Golden_Sky_(XIV)"
-        },
-        {
-          "title": "Amberborne",
-          "url": "https://vampire.survivors.wiki/w/Amberborne"
-        },
-        {
-          "title": "Hammer-Dah",
-          "url": "https://vampire.survivors.wiki/w/Hammer-Dah"
-        },
-        {
-          "title": "Biggus Discus",
-          "url": "https://vampire.survivors.wiki/w/Biggus_Discus"
-        },
-        {
-          "title": "Amimic Apollo",
-          "url": "https://vampire.survivors.wiki/w/Amimic_Apollo"
-        },
-        {
-          "title": "Fever",
-          "url": "https://vampire.survivors.wiki/w/Fever"
-        },
-        {
-          "title": "Disco of Gold (XV)",
-          "url": "https://vampire.survivors.wiki/w/Disco_of_Gold_(XV)"
-        }
-      ],
-      "sourceNotes": "Our own 1.17 build (patch released 15 December 2026, so no established community meta exists yet). Sourced from the wiki pages Jaws of a Golden Sky (XIV) (effect, affected-weapon list, unlock, tips about Disco of Gold and Amimic Apollo), Amberborne, Mart-Hello, Hammer-Dah, Biggus Discus, Fever, Amimic Apollo and Disco of Gold (XV). Kyra-Stones' recipe is from the Evolution page (Ante Chamber, free DLC, 1.14). Which of the listed weapons and stage setup is strongest is reasoned recommendation rather than tested consensus."
+      "plannerNotes": [
+        "The guide's baseline modes (Hyper, Inverse, Limit Break; Hurry off) are applied. The section itself names only the two Arcana listed here."
+      ]
     },
     {
-      "id": "everything-to-lose-kill-engine",
-      "title": "Everything to Lose: Kill-Count Gold Engine",
-      "tagline": "1.17's anti-gold Darkana turns every coin into a crit projectile and pays out per kill.",
-      "category": "gold-farming",
-      "difficulty": "intermediate",
-      "requiresDlc": [
-        "foscari"
-      ],
-      "character": "Big Trouser",
-      "stage": "Moongolow",
-      "weapons": [
-        {
-          "name": "Gorgeous Moon",
-          "note": "Pentagram (max level) + Crown"
-        },
-        {
-          "name": "La Borra",
-          "note": "Santa Water (max level) + Attractorb"
-        },
-        {
-          "name": "Death Spiral",
-          "note": "Axe (max level) + Candelabrador"
-        },
-        {
-          "name": "Thunder Loop",
-          "note": "Lightning Ring (max level) + Duplicator"
-        },
-        {
-          "name": "Unholy Vespers",
-          "note": "King Bible (max level) + Spellbinder"
-        },
-        {
-          "name": "Phieraggi",
-          "note": "Union of Phiera Der Tuphello (max level) + Eight The Sparrow (max level) + Tiragisú"
-        }
-      ],
-      "passives": [
-        {
-          "name": "Crown",
-          "note": "Evolver for Gorgeous Moon; Growth"
-        },
-        {
-          "name": "Attractorb",
-          "note": "Evolver for La Borra"
-        },
-        {
-          "name": "Candelabrador",
-          "note": "Evolver for Death Spiral"
-        },
-        {
-          "name": "Duplicator",
-          "note": "Evolver for Thunder Loop"
-        },
-        {
-          "name": "Spellbinder",
-          "note": "Evolver for Unholy Vespers"
-        },
-        {
-          "name": "Tiragisú",
-          "note": "Required for the Phieraggi union"
-        }
-      ],
-      "arcanas": [
-        "XV - Everything to Lose",
-        "XIII - Wicked Season",
-        "I - Sapphire Mist"
-      ],
-      "whyItWorks": "Everything to Lose (XV) is the 1.17 Darkana that halts all gold gain and instead turns gold coins into exploding projectiles that can deal gold-count-based critical damage. At the end of the run, your kill count raises the stage's gold multiplier. That makes this a pure throughput build: six automatic screen-wide weapons (Gorgeous Moon erase-and-vacuum, La Borra trailing pools, Death Spiral, Thunder Loop double strikes, Unholy Vespers orbit and Phieraggi) sharing one evolver passive each. Wicked Season doubles Growth, Greed and Curse periodically, Big Trouser adds +1% Greed per level, and Sapphire Mist simply makes everything fire twice.",
-      "howToPlay": [
-        "Unlock XV - Everything to Lose by finding the Haunted Treasury in Inverse Moongolow (east side, near the Karoma's Mana stage item) after obtaining the Darkasso, and raiding it for 1,000,000 coins.",
-        "Play Big Trouser (Tides of the Foscari): use his starting Candybox to pick one of the six base weapons, and take XV - Everything to Lose as the first Arcana.",
-        "Do not build around healing from gold: Disco of Gold has nothing to heal from while gold gain is halted. Treat coins as ammunition and stack kills instead.",
-        "Evolve in order of impact: Gorgeous Moon (Pentagram + Crown), La Borra (Santa Water + Attractorb), Death Spiral (Axe + Candelabrador), Thunder Loop (Lightning Ring + Duplicator), Unholy Vespers (King Bible + Spellbinder), Phieraggi (Phiera Der Tuphello + Eight The Sparrow + Tiragisú).",
-        "Take Wicked Season second and Sapphire Mist third; stay alive and keep clearing, because every kill nudges the end-of-run multiplier higher."
-      ],
-      "sources": [
-        {
-          "title": "Everything to Lose (XV)",
-          "url": "https://vampire.survivors.wiki/w/Everything_to_Lose_(XV)"
-        },
-        {
-          "title": "Candybox",
-          "url": "https://vampire.survivors.wiki/w/Candybox"
-        },
-        {
-          "title": "Gorgeous Moon",
-          "url": "https://vampire.survivors.wiki/w/Gorgeous_Moon"
-        },
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        },
-        {
-          "title": "Sapphire Mist (I)",
-          "url": "https://vampire.survivors.wiki/w/Sapphire_Mist_(I)"
-        }
-      ],
-      "sourceNotes": "Our own 1.17 build. The wiki page Everything to Lose (XV) is a stub, so only its stated effects are sourced: gold gain is halted, gold coins become exploding projectiles that can deal gold-count-based critical damage, and kills raise the stage gold multiplier at the end of the run; its unlock condition (Haunted Treasury in Inverse Moongolow, 1,000,000 coins, Darkasso required) is from the same page. How Greed interacts with coin damage and the exact multiplier per kill are not yet documented, so the Big Trouser/Greed emphasis is reasoned recommendation, not established meta. The weapon skeleton follows Bioness's universal no-requirement core (Gorgeous Moon, La Borra, Death Spiral, Thunder Loop, Unholy Vespers) plus Phieraggi."
-    },
-    {
-      "id": "colorful-wall-bouncy-cannone",
-      "title": "Colorful Wall: Cannone Ladonna's Bounce House",
-      "tagline": "1.17's bouncy Darkana makes every ricochet duplicate, re-roll and ricochet again.",
+      "id": "non-dlc-gemini-fire-build",
+      "title": "Non-DLC Gemini Fire Build",
+      "tagline": "Gemini counterparts plus Heart of Fire explosions — and do not evolve Gatti Amari.",
       "category": "arcana-combo",
       "difficulty": "intermediate",
-      "requiresDlc": [
-        "none"
-      ],
-      "character": "Cannone Ladonna",
-      "stage": "Biggus Discus",
-      "weapons": [
-        {
-          "name": "Carnagon Heart",
-          "note": "Garneton (max level) + Spinach (max level); Cannone Ladonna starts with Garneton"
-        },
-        {
-          "name": "Hammer-Dah",
-          "note": "Mart-Hello (max level) + Parm Aegis (max level); Mart-Hello is a Biggus Discus stage item"
-        },
-        {
-          "name": "NO FUTURE",
-          "note": "Runetracer (max level) + Armor"
-        },
-        {
-          "name": "Death Spiral",
-          "note": "Axe (max level) + Candelabrador"
-        },
-        {
-          "name": "Carréllo",
-          "note": "Standalone bouncy cart; on both Iron Blue Will and Waltz of Pearls lists"
-        },
-        {
-          "name": "Celestial Dusting",
-          "note": "Standalone bouncy flowers"
-        }
-      ],
-      "passives": [
-        {
-          "name": "Spinach",
-          "note": "Must be max level — evolver for Carnagon Heart"
-        },
-        {
-          "name": "Parm Aegis",
-          "note": "Must be max level — evolver for Hammer-Dah; longer invulnerability after hits"
-        },
-        {
-          "name": "Armor",
-          "note": "Evolver for NO FUTURE"
-        },
-        {
-          "name": "Candelabrador",
-          "note": "Evolver for Death Spiral"
-        },
-        {
-          "name": "Clover",
-          "note": "Luck for Colorful Wall's duplicate and Bouncy rolls"
-        },
-        {
-          "name": "Empty Tome",
-          "note": "Cooldown reduction"
-        }
-      ],
-      "arcanas": [
-        "VII - Colorful Wall",
-        "VII - Iron Blue Will",
-        "XIII - Wicked Season"
-      ],
-      "whyItWorks": "Colorful Wall (VII), new in 1.17, makes listed bouncy weapons gain an extra bounce or Duration, a Luck-based chance to duplicate after bouncing, and a Luck-based chance to turn enemies they hit Bouncy — and Bouncy enemies knock into others and damage them. Carnagon Heart and Hammer-Dah are on its native list; it also covers Iron Blue Will's weapons while you hold that Arcana, so Death Spiral, Carréllo and NO FUTURE join in. Iron Blue Will adds up to 3 bounces plus pass-through and wall-ignoring (Carréllo gets 3 extra off-screen bounces), and Carnagon Heart explodes every time a cannonball hits.",
-      "howToPlay": [
-        "Unlock Cannone Ladonna by evolving Garneton (defeat 1,999 self-destructing enemies such as Sig.ra Rossi to unlock Garneton first). Max Garneton + Spinach (max) and open a chest for Carnagon Heart.",
-        "Take VII - Colorful Wall first, VII - Iron Blue Will second and XIII - Wicked Season third; draft Clover early since the duplicate and Bouncy rolls are Luck-based.",
-        "Play Biggus Discus: Mart-Hello waits south of spawn in the Shopping District and Parm Aegis sits in the nearest Yeetene Plaza, while Spinach, Clover and Armor can be bought there — enough to finish Hammer-Dah and NO FUTURE.",
-        "Draft Axe + Candelabrador for Death Spiral, plus Carréllo and Celestial Dusting; keep moving so Carréllo and Death Spiral ricochets stay on screen.",
-        "After the first clear, the two yellow buttons by the central tent in Biggus Discus make you Bouncy yourself; Hyper mode adds +10% Luck and +50% Gold."
-      ],
-      "sources": [
-        {
-          "title": "Colorful Wall (VII)",
-          "url": "https://vampire.survivors.wiki/w/Colorful_Wall_(VII)"
-        },
-        {
-          "title": "Iron Blue Will (VII)",
-          "url": "https://vampire.survivors.wiki/w/Iron_Blue_Will_(VII)"
-        },
-        {
-          "title": "Carnagon Heart",
-          "url": "https://vampire.survivors.wiki/w/Carnagon_Heart"
-        },
-        {
-          "title": "Hammer-Dah",
-          "url": "https://vampire.survivors.wiki/w/Hammer-Dah"
-        },
-        {
-          "title": "Garneton",
-          "url": "https://vampire.survivors.wiki/w/Garneton"
-        },
-        {
-          "title": "Cannone Ladonna",
-          "url": "https://vampire.survivors.wiki/w/Cannone_Ladonna"
-        },
-        {
-          "title": "Biggus Discus",
-          "url": "https://vampire.survivors.wiki/w/Biggus_Discus"
-        }
-      ],
-      "sourceNotes": "Our own 1.17 build. Sources: wiki pages Colorful Wall (VII) (effect, affected list, unlock by dealing 1,000,000 damage with Cannone Ladonna's timed explosions), Iron Blue Will (VII), Carnagon Heart, Hammer-Dah, Garneton, Cannone Ladonna and Biggus Discus. The Colorful Wall + Iron Blue Will overlap is stated on the Colorful Wall page; the Luck scaling of the duplicate/Bouncy rolls follows the affected weapon pages (Hammer-Dah, Carnagon Heart). Biggus Discus stage items and purchases are from its page. No established community list exists yet for this two-week-old Darkana."
-    },
-    {
-      "id": "spellstrom-time-warp-dlc-showcase",
-      "title": "SpellStrom & Time Warp: Foscari × Operation Guns",
-      "tagline": "A three-weapon union, a 1% instakill ouroboros and freezing rings — DLC firepower.",
-      "category": "dlc-showcase",
-      "difficulty": "advanced",
-      "requiresDlc": [
-        "foscari",
-        "operation-guns"
-      ],
-      "character": "Eleanor Uziron",
-      "stage": "Abyss Foscari",
-      "weapons": [
-        {
-          "name": "SpellStrom",
-          "note": "Union of SpellString (level 6) + SpellStream (level 6) + SpellStrike (level 6); Eleanor starts with SpellString and receives SpellStream at level 10 and SpellStrike at level 20"
-        },
-        {
-          "name": "Ophion",
-          "note": "Shadow Servant (max level) + Skull O'Maniac (max level)"
-        },
-        {
-          "name": "Luminaire",
-          "note": "Prismatic Missile (max level) + Crown (max level)"
-        },
-        {
-          "name": "Millionaire",
-          "note": "Flash Arrow (max level) + Bracer (max level)"
-        },
-        {
-          "name": "Legionnaire",
-          "note": "Eskizzibur (max level) + Armor (max level)"
-        },
-        {
-          "name": "Time Warp",
-          "note": "Prism Lass (max level) + Weapon Power-Up + Wings (max level); the Weapon Power-Up is consumed on evolution"
-        }
-      ],
-      "passives": [
-        {
-          "name": "Skull O'Maniac",
-          "note": "Must be max level — evolver for Ophion"
-        },
-        {
-          "name": "Crown",
-          "note": "Must be max level — evolver for Luminaire"
-        },
-        {
-          "name": "Bracer",
-          "note": "Must be max level — evolver for Millionaire"
-        },
-        {
-          "name": "Armor",
-          "note": "Must be max level — evolver for Legionnaire"
-        },
-        {
-          "name": "Wings",
-          "note": "Must be max level — evolver for Time Warp (see sourceNotes)"
-        },
-        {
-          "name": "Weapon Power-Up",
-          "note": "Required for Time Warp; consumed by the evolution, which frees the slot for Spinach afterwards."
-        }
-      ],
-      "arcanas": [
-        "XIII - Wicked Season",
-        "XVI - Slash",
-        "XVIII - Boogaloo of Illusions"
-      ],
-      "whyItWorks": "This is the Foscari and Operation Guns toolkit at full power. SpellStrom merges SpellString, SpellStream and SpellStrike — each at level 6 — into one slot while keeping all three effects plus gravity wells and a Singularity crash whose damage grows every trigger. Ophion adds Luck-based 1% instant kills per hit and Bioness calls it the most powerful damaging weapon in the game. Luminaire, Millionaire and Legionnaire add beams, piercing arrows and retaliatory clone waves, and Time Warp wraps you in large rings that freeze, slow or DeFang. Slash lets Legionnaire crit for 4x, while Wicked Season and Boogaloo keep scaling Might, Luck and Area.",
-      "howToPlay": [
-        "Play Eleanor Uziron (coffin in Lake Foscari): she starts with SpellString and automatically receives SpellStream at level 10 and SpellStrike at level 20. Get all three to level 6, then open a chest to unite SpellStrom — it frees two weapon slots and unlocks Maruto Cuts.",
-        "Take Wicked Season first, Slash second (before Legionnaire and Millionaire come online) and Boogaloo of Illusions third.",
-        "On Abyss Foscari, Shadow Servant, Prismatic Missile, Skull O'Maniac and Crown are stage pickups, so the Ophion + Luminaire pair can be assembled in one run; both evolutions need their passive at max level.",
-        "Finish Millionaire (Flash Arrow + Bracer max), Legionnaire (Eskizzibur + Armor max) and Time Warp (Prism Lass + Wings max, plus a Weapon Power-Up from Operation Guns that is consumed by the evolution).",
-        "Keep moving — Legionnaire's clones travel in your movement direction — while Time Warp rings, Luminaire beams and Ophion orbs do the work."
-      ],
-      "sources": [
-        {
-          "title": "SpellStrom",
-          "url": "https://vampire.survivors.wiki/w/SpellStrom"
-        },
-        {
-          "title": "Ophion",
-          "url": "https://vampire.survivors.wiki/w/Ophion"
-        },
-        {
-          "title": "Time Warp",
-          "url": "https://vampire.survivors.wiki/w/Time_Warp"
-        },
-        {
-          "title": "Legionnaire",
-          "url": "https://vampire.survivors.wiki/w/Legionnaire"
-        },
-        {
-          "title": "Millionaire",
-          "url": "https://vampire.survivors.wiki/w/Millionaire"
-        },
-        {
-          "title": "Luminaire",
-          "url": "https://vampire.survivors.wiki/w/Luminaire"
-        },
-        {
-          "title": "Eleanor Uziron",
-          "url": "https://vampire.survivors.wiki/w/Eleanor_Uziron"
-        },
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        }
-      ],
-      "sourceNotes": "Our own composition built from Bioness's Foscari notes (SpellStrom among the best content; Ophion called the most powerful damaging weapon in the game; Luminaire, Millionaire and Legionnaire rated strong; and the Quick Start tips placing Shadow Servant, Prismatic Missile, Crown and Skull O'Maniac on Abyss Foscari and Prism Lass + Wings + Weapon Power-Up on Neo Galuga), plus the wiki pages SpellStrom, Ophion, Time Warp, Legionnaire, Millionaire, Luminaire, Eleanor Uziron and Evolution. The Evolution table does not print 'max level' on the Operation Guns rows, but its mechanics section says most post-1.0/DLC evolutions expect the related passives fully leveled, so Wings (max level) is listed; the Weapon Power-Up is definitely consumed. Slash's 4x Legionnaire crits are from the Legionnaire page. Planner note: the passive list shows Weapon Power-Up (needed to evolve Time Warp) in place of Spinach; the Weapon Power-Up is consumed on evolution, freeing its slot for Spinach right after."
-    },
-    {
-      "id": "castlevania-union-chains",
-      "title": "Castlevania Union Chains: Arch Angle, Vjaya Sisters & Venus Crescent",
-      "tagline": "Three Castlevania unions fold six maxed weapons into three slots and heal to full.",
-      "category": "dlc-showcase",
-      "difficulty": "advanced",
-      "requiresDlc": [
-        "ode-to-castlevania"
-      ],
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Basic and Universal: Non-DLC Gemini Fire Build"
+      },
       "character": null,
-      "stage": "Ode to Castlevania",
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
       "weapons": [
-        {
-          "name": "Arch Angle",
-          "note": "Union of Grand Cross (max level) + Heaven Sword (max level); Heaven Sword = Cross (max level) + Clover"
-        },
-        {
-          "name": "Vjaya Sisters",
-          "note": "Union of Sword Brothers (max level) + Thunder Loop (max level); Thunder Loop = Lightning Ring (max level) + Duplicator"
-        },
-        {
-          "name": "Venus Crescent",
-          "note": "Union of Summon Spirit Tornado (max level) + Gorgeous Moon (max level); Gorgeous Moon = Pentagram (max level) + Crown"
-        },
-        {
-          "name": "Sanctuary",
-          "note": "Refectio (max level) + Clover (max level)"
-        },
-        {
-          "name": "Troll Bomb",
-          "note": "Standalone Ode to Castlevania weapon"
-        },
-        {
-          "name": "Soul Steal",
-          "note": "Standalone Ode to Castlevania weapon; kills can drop healing hearts"
-        }
+        { "name": "Seraphic Cry", "note": "Main weapon: Santa Javelin (max) + Clover (max)." },
+        { "name": "Gatti Amari", "note": "Main weapon — keep unevolved on purpose (do not take Stone Mask). Its Flock Destroyer Gemini counterpart is just as powerful." },
+        { "name": "Vandalier", "note": "Main weapon: union of Peachone (max) + Ebony Wings (max); Gemini adds the Zhar Ptytsia counterpart." },
+        { "name": "Phieraggi", "note": "Main weapon: union of Phiera Der Tuphello (max) + Eight The Sparrow (max) + Tiragisú; Gemini adds the Red Muscle counterpart." },
+        { "name": "Greatest Jubilee", "note": "Main weapon: can increase item pickup spawns to enhance Gatti Amari / Flock Destroyer and Heart of Fire." },
+        { "name": "Photonstorm", "note": "Optional weapon: Phas3r (max) + Empty Tome (max)." }
       ],
       "passives": [
-        {
-          "name": "Clover",
-          "note": "Must be max level — evolver for Heaven Sword and again for Sanctuary"
-        },
-        {
-          "name": "Duplicator",
-          "note": "Evolver for Thunder Loop"
-        },
-        {
-          "name": "Crown",
-          "note": "Evolver for Gorgeous Moon"
-        },
-        {
-          "name": "Empty Tome",
-          "note": "Cooldown reduction"
-        },
-        {
-          "name": "Spinach",
-          "note": "Might"
-        },
-        {
-          "name": "Candelabrador",
-          "note": "Area"
-        }
+        { "name": "Tiragisú", "note": "Required for the Phieraggi union." },
+        { "name": "Clover", "note": "Required at max level for Seraphic Cry." },
+        { "name": "Empty Tome", "note": "Required at max level for Photonstorm; first in the guide's universal passive priority." },
+        { "name": "Duplicator", "note": "From the guide's universal passive priority." },
+        { "name": "Candelabrador", "note": "From the guide's universal passive priority." },
+        { "name": "Spinach", "note": "From the guide's universal passive priority." }
       ],
-      "arcanas": [
-        "XIII - Wicked Season",
-        "XVI - Slash",
-        "XVIII - Boogaloo of Illusions"
-      ],
-      "whyItWorks": "Each union is a chain: evolve a base weapon first, max its Castlevania partner, then open another chest to unite them — and every union reclaims a weapon slot. Arch Angle keeps Heaven Sword's crosses, which pulse the central Grand Cross beam for 1.3x damage whenever they cross it. Vjaya Sisters turns Thunder Loop's lightning into planted swords that each grant 0.3 seconds of invulnerability on landing and again when they explode. Venus Crescent upgrades Gorgeous Moon into a multi-phase screen wipe that turns enemies into XP and hoovers up every gem. Sanctuary fully heals and instantly purges everything on screen when charged, while Soul Steal and Troll Bomb add healing and raw area damage.",
+      "arcanas": ["I - Gemini", "XIX - Heart of Fire"],
+      "whyItWorks": "The guide says Heart of Fire is underwhelming on its own without DLC, but paired with several Gemini weapons it becomes a good synergy. Do not evolve Gatti Amari — its base form is extremely powerful, and its Flock Destroyer counterpart is just as strong. Unite Vandalier and Phieraggi early to free weapon slots later for Greatest Jubilee and optional Photonstorm. Gemini adds the counterparts for Vandalier, Phieraggi and Gatti Amari, giving Heart of Fire more explosions.",
       "howToPlay": [
-        "Unlock the pieces through the Master Librarian: Grand Cross, Sword Brothers, Summon Spirit Tornado, Refectio, Troll Bomb and Soul Steal are unlocked by purchasing them from the Master Librarian at least once — the Ode to Castlevania stage is the place to do it.",
-        "Chain 1: Cross + Clover (max) for Heaven Sword, max Grand Cross, then a chest for Arch Angle.",
-        "Chain 2: Lightning Ring + Duplicator for Thunder Loop, max Sword Brothers, then a chest for Vjaya Sisters. Chain 3: Pentagram + Crown for Gorgeous Moon, max Summon Spirit Tornado, then a chest for Venus Crescent.",
-        "Every union needs BOTH weapons at max level and consumes both into one slot, and each chest forms at most one evolution or union — do not open chests until the pair is ready.",
-        "Add Sanctuary (Refectio + Clover max) for full heals and screen clears, then Troll Bomb and Soul Steal; take Slash for stronger Arch Angle criticals and Boogaloo for wider beams."
+        "Arcana: Gemini (I) and Heart of Fire (XIX).",
+        "Main weapons: Seraphic Cry, Gatti Amari, Vandalier, Phieraggi and Greatest Jubilee. Optional: Photonstorm.",
+        "Do not evolve Gatti Amari — keep Stone Mask away from it, because its base form is the point of the build.",
+        "Unite Vandalier (Peachone + Ebony Wings) and Phieraggi (Phiera Der Tuphello + Eight The Sparrow + Tiragisú) early to free weapon slots for Greatest Jubilee and Photonstorm.",
+        "Greatest Jubilee is a rarer weapon: if you have Seals, block other weapons or pick it from a Candybox."
       ],
-      "sources": [
-        {
-          "title": "Evolution",
-          "url": "https://vampire.survivors.wiki/w/Evolution"
-        },
-        {
-          "title": "Arch Angle",
-          "url": "https://vampire.survivors.wiki/w/Arch_Angle"
-        },
-        {
-          "title": "Vjaya Sisters",
-          "url": "https://vampire.survivors.wiki/w/Vjaya_Sisters"
-        },
-        {
-          "title": "Venus Crescent",
-          "url": "https://vampire.survivors.wiki/w/Venus_Crescent"
-        },
-        {
-          "title": "Sanctuary",
-          "url": "https://vampire.survivors.wiki/w/Sanctuary"
-        },
-        {
-          "title": "Slash (XVI)",
-          "url": "https://vampire.survivors.wiki/w/Slash_(XVI)"
-        },
-        {
-          "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140"
-        }
-      ],
-      "sourceNotes": "Our own composition from the wiki Evolution page's Ode to Castlevania union table and the pages Arch Angle, Vjaya Sisters, Venus Crescent, Sanctuary, Slash (XVI), Troll Bomb and Soul Steal. Bioness's 1.13.1 guide (written after Ode to Castlevania) calls Troll Bomb, Soul Steal and the Castlevania library weapons extremely powerful and lists Castlevania union pieces among the top Slash weapons. Character is left open because any starter can be built around these six slots. Recipes were cross-checked against the 1.17-era Evolution wikitext."
+      "plannerNotes": [
+        "Recipes add the required passives Clover (Seraphic Cry), Tiragisú (Phieraggi) and Empty Tome (Photonstorm). Duplicator, Candelabrador and Spinach fill the remaining slots from the guide's universal passive priority.",
+        "The guide names no character. Pugnala starts with Phiera Der Tuphello and Eight The Sparrow, two of Phieraggi's pieces, if you want a fitting starter."
+      ]
     },
     {
-      "id": "ante-chamber-royal-flush",
-      "title": "Ante Chamber Royal Flush: The Whole Table Evolves",
-      "tagline": "One slot-free passive evolves four card-shark weapons, and Royal Flush fires the rest",
-      "category": "dlc-showcase",
-      "difficulty": "intermediate",
-      "requiresDlc": [
-        "ante-chamber"
-      ],
-      "character": "Canio",
-      "stage": "Ante Chamber",
+      "id": "non-dlc-freezing-blood-build",
+      "title": "Non-DLC Freezing Blood Build",
+      "tagline": "Out of Bounds and Blood Astronomia turn Infinite Corridor, Celestial Voulge, Gorgeous Moon and Mannajja into zone control.",
+      "category": "endgame-combo",
+      "difficulty": "advanced",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Core Builds - Basic and Universal: Non-DLC Freezing Blood Build"
+      },
+      "character": null,
+      "stage": null,
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "optional", "limitBreak": "on" },
       "weapons": [
-        {
-          "name": "Royal Flush",
-          "note": "Fibonacci Spritz (max level, level 9) + Outer Saboteur (max level, level 9); Canio starts with Fibonacci Spritz"
-        },
-        {
-          "name": "Cavendish",
-          "note": "Gros Michel (max level) + Outer Saboteur (max level)"
-        },
-        {
-          "name": "NaneInferno",
-          "note": "Infernolatro (max level) + Outer Saboteur (max level)"
-        },
-        {
-          "name": "Negative Space",
-          "note": "Celestial Booster (max level) + Outer Saboteur (max level)"
-        },
-        {
-          "name": "Death Spiral",
-          "note": "Axe (max level) + Candelabrador"
-        },
-        {
-          "name": "Thunder Loop",
-          "note": "Lightning Ring (max level) + Duplicator"
-        }
+        { "name": "Infinite Corridor", "note": "Main weapon: Clock Lancet (max) + Silver Ring (max) + Gold Ring (max)." },
+        { "name": "Celestial Voulge", "note": "Main weapon: Glass Fandango (max) + Wings (max)." },
+        { "name": "Gorgeous Moon", "note": "Main weapon: Pentagram (max) + Crown (max)." },
+        { "name": "Mannajja", "note": "Main weapon: Song Of Mana (max) + Skull O'Maniac (max)." },
+        { "name": "Thunder Loop", "note": "Optional neutral weapon: Lightning Ring (max) + Duplicator (max)." }
       ],
       "passives": [
-        {
-          "name": "Outer Saboteur",
-          "note": "Must be level 9 (max) for every Ante Chamber evolution; it does not take a passive slot"
-        },
-        {
-          "name": "Empty Tome",
-          "note": "Cooldown reduction"
-        },
-        {
-          "name": "Spinach",
-          "note": "Might"
-        },
-        {
-          "name": "Candelabrador",
-          "note": "Evolver for Death Spiral"
-        },
-        {
-          "name": "Duplicator",
-          "note": "Evolver for Thunder Loop"
-        },
-        {
-          "name": "Clover",
-          "note": "Luck — Royal Flush's forced-activation chance rises by one tenth of your Luck bonus"
-        }
+        { "name": "Silver Ring", "note": "Required at max level for Infinite Corridor." },
+        { "name": "Gold Ring", "note": "Required at max level for Infinite Corridor." },
+        { "name": "Wings", "note": "Required at max level for Celestial Voulge." },
+        { "name": "Crown", "note": "Required at max level for Gorgeous Moon." },
+        { "name": "Skull O'Maniac", "note": "Required at max level for Mannajja." },
+        { "name": "Duplicator", "note": "Required at max level for Thunder Loop (take Empty Tome instead if you swap it for Photonstorm)." }
+      ],
+      "arcanas": ["XII - Out of Bounds", "XXI - Blood Astronomia"],
+      "whyItWorks": "The guide says this build uses Out of Bounds and Blood Astronomia to deal additional damage: all of its weapons are strong on their own but are enhanced by both Arcana. Infinite Corridor and Celestial Voulge hit large numbers of enemies, while Gorgeous Moon and Mannajja are strong on their own and benefit from Blood Astronomia's damaging fields. Photonstorm and Thunder Loop are optional neutral weapons added because they are strong on their own.",
+      "howToPlay": [
+        "Take Out of Bounds (XII) and Blood Astronomia (XXI) — the guide says both are needed to make this work.",
+        "Main weapons: Infinite Corridor (Clock Lancet + Silver Ring + Gold Ring), Celestial Voulge (Glass Fandango + Wings), Gorgeous Moon (Pentagram + Crown) and Mannajja (Song Of Mana + Skull O'Maniac).",
+        "Optional neutral weapons: Photonstorm (Phas3r + Empty Tome) and Thunder Loop (Lightning Ring + Duplicator).",
+        "Passive slots go to the evolution requirements: Silver Ring, Gold Ring, Wings, Crown, Skull O'Maniac, and either Duplicator (Thunder Loop) or Empty Tome (Photonstorm)."
+      ],
+      "plannerNotes": [
+        "The planner loads the four main weapons plus Thunder Loop. Swap Thunder Loop for Photonstorm (and Duplicator for Empty Tome) if you prefer the other optional weapon."
+      ]
+    },
+    {
+      "id": "gold-farm-queen-sigma-no-dlc",
+      "title": "Queen Sigma Gold Farm (No DLC)",
+      "tagline": "Wicked Season, Disco of Gold and Greatest Jubilee on Cappella Magna — the no-DLC gold start.",
+      "category": "gold-farming",
+      "difficulty": "intermediate",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Gold Farm Guide - No DLC: Queen Sigma Gold Farm Build"
+      },
+      "character": "Queen Sigma",
+      "stage": "Cappella Magna",
+      "modes": { "hyper": "on", "arcanas": "on", "inverse": "on", "endless": "on", "limitBreak": "off" },
+      "weapons": [
+        { "name": "Greatest Jubilee", "note": "Generates light sources, which drop gold." },
+        { "name": "Crimson Shroud", "note": "Laurel (max) + Metaglio Left (max) + Metaglio Right (max); used for defense." }
+      ],
+      "passives": [
+        { "name": "Empty Tome", "note": "Passive item listed by the guide." },
+        { "name": "Candelabrador", "note": "Passive item listed by the guide." },
+        { "name": "Attractorb", "note": "Passive item listed by the guide." },
+        { "name": "Crown", "note": "Passive item listed by the guide." },
+        { "name": "Torrona's Box", "note": "Passive item listed by the guide." },
+        { "name": "Stone Mask", "note": "Passive item listed by the guide." }
+      ],
+      "arcanas": ["XIII - Wicked Season", "XV - Disco of Gold", "XX - Silent Old Sanctuary"],
+      "whyItWorks": "The guide's no-DLC gold route starts with Queen Sigma on Cappella Magna and switches to Trouser once he has at least 5,000 Golden Eggs. Wicked Season is for fast leveling and Greed, Disco of Gold generates gold, Greatest Jubilee creates light sources that drop gold, and Crimson Shroud provides defense. Gold comes from level-ups through Gold Bags; the guide notes that while levels are queued you cannot open chests, and you are capped at around 2–4 levels per frame, so higher-refresh monitors generate gold faster.",
+      "howToPlay": [
+        "Stage: Cappella Magna. Modifiers: Hyper, Arcanas, Inverse, Endless — make sure Limit Break is OFF.",
+        "Arcana: Wicked Season (XIII) + Disco of Gold (XV) + Silent Old Sanctuary (XX, 3rd).",
+        "Weapons: Greatest Jubilee + Crimson Shroud (Laurel with Metaglio Left and Metaglio Right at max). Passives: Empty Tome, Candelabrador, Attractorb, Crown, Torrona's Box, Stone Mask.",
+        "Make sure Sole Solution is sealed; the guide also advises sealing all other pickups except Floor Chicken.",
+        "Use until you have at least 5,000 Golden Eggs on Trouser, then switch to Trouser. The guide's updated method: if unlocked, use Hidden Anathema with Santa Javelin/Seraphic Cry and Greatest Jubilee instead of Crimson Shroud."
+      ],
+      "plannerNotes": [
+        "Queen Sigma's starting weapon (Victory Sword) is locked in automatically and counts toward the weapon slots."
+      ]
+    },
+    {
+      "id": "gold-farm-trouser-mid-eggs",
+      "title": "Trouser Mid-Egg Gold Farm (150k–1B, No DLC)",
+      "tagline": "Sarabande of Healing turns Gold Fevers into damage while Greatest Jubilee prints light sources.",
+      "category": "gold-farming",
+      "difficulty": "advanced",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Gold Farm Guide - No DLC: 150,000-1,000,000,000 Golden Eggs (Trouser Mid Egg Build)"
+      },
+      "character": "Big Trouser",
+      "stage": "Cappella Magna",
+      "modes": { "hyper": "on", "arcanas": "on", "inverse": "on", "endless": "on", "limitBreak": "off" },
+      "weapons": [
+        { "name": "Greatest Jubilee", "note": "Still used to generate light sources." }
+      ],
+      "passives": [],
+      "arcanas": ["VI - Sarabande of Healing", "XV - Disco of Gold", "XIII - Wicked Season"],
+      "whyItWorks": "In the 150,000–1,000,000,000 Golden Egg range normal weapons no longer kill enemies, so the guide uses Sarabande of Healing as the damage source: Gold Fevers boost its damage while Greatest Jubilee still generates light sources. The guide recommends leaving runs after 15–30 minutes, buying Golden Eggs and starting again, because Golden Egg stats overtake sitting in one run.",
+      "howToPlay": [
+        "Requires at least 5,000 Golden Eggs on Trouser (the guide starts with Queen Sigma and switches once he has 5,000).",
+        "Stage: Cappella Magna. Modifiers: Hyper, Arcanas, Inverse, Endless — make sure Limit Break is OFF.",
+        "Arcana: Sarabande of Healing (VI) + Disco of Gold (XV) + Wicked Season (XIII, 3rd).",
+        "Weapon: Greatest Jubilee. Passives do not matter — Seal them all or toggle Random Level Up.",
+        "Even with Endless on, the guide says not to let the game run for hours: leave after 15–30 minutes, buy Golden Eggs and restart."
+      ],
+      "plannerNotes": [
+        "No passives are listed by the guide for this range; the planner loads an empty passive bar."
+      ]
+    },
+    {
+      "id": "gold-farm-trouser-high-eggs",
+      "title": "Trouser High-Egg Gold Farm (1B+, No DLC)",
+      "tagline": "Blood Astronomia and Wicked Season with one weapon on The Bone Zone.",
+      "category": "gold-farming",
+      "difficulty": "advanced",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Gold Farm Guide - No DLC: 1,000,000,000+ Golden Eggs (Trouser High Egg Build)"
+      },
+      "character": "Big Trouser",
+      "stage": "The Bone Zone",
+      "modes": { "hyper": "on", "arcanas": "on", "inverse": "on", "endless": "on", "limitBreak": "off" },
+      "weapons": [
+        { "name": "Laurel", "note": "Pick one of Laurel, Garlic or Pentagram — it does not matter. The planner loads Laurel." }
+      ],
+      "passives": [],
+      "arcanas": ["XXI - Blood Astronomia", "XIII - Wicked Season"],
+      "whyItWorks": "At 1,000,000,000+ Golden Eggs the guide says Gold Fevers are no longer worth pursuing and Blood Astronomia starts to out-damage Sarabande of Healing. It limits the build to a single weapon (Laurel, Garlic or Pentagram — any one works) on Bone Zone to reduce performance drops, since frame rates affect level-up speed.",
+      "howToPlay": [
+        "Stage: Bone Zone. Modifiers: Hyper, Arcanas, Inverse, Endless — make sure Limit Break is OFF.",
+        "Arcana: Blood Astronomia (XXI) + Wicked Season (XIII).",
+        "Weapon: Laurel, Garlic or Pentagram (pick one — it does not matter).",
+        "Passives do not matter — Seal them all or toggle Random Level Up.",
+        "As with the mid-egg build, the guide says to run for 15–30 minutes, buy Golden Eggs and restart."
+      ],
+      "plannerNotes": [
+        "No passives are listed by the guide for this range; the planner loads an empty passive bar."
+      ]
+    },
+    {
+      "id": "gold-farm-sammy",
+      "title": "Sammy Gold Farm (DLC, Higher Eggs)",
+      "tagline": "Vicious Hunger Limit Breaking on Moongolow with one weapon and Endless mode.",
+      "category": "gold-farming",
+      "difficulty": "advanced",
+      "guide": {
+        "title": "Ultimate End Game Build Guide [1.13.1 + DLC]",
+        "author": "Bioness",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221409140",
+        "section": "Gold Farm Guide - Sammy: Higher Egg Build"
+      },
+      "character": "Sammy",
+      "stage": "Moongolow",
+      "modes": { "hyper": "on", "arcanas": "on", "inverse": "on", "endless": "on", "limitBreak": "on", "weaponLimit": 1 },
+      "weapons": [
+        { "name": "Vicious Hunger", "note": "Gatti Amari (max) + Stone Mask (max). The guide says to limit weapons to 1; Greatest Jubilee is optional if you use 2 weapons (the guide suggests getting it from a Chest Candybox), and to drop it if you get a low framerate or are around E20 Golden Eggs." }
+      ],
+      "passives": [
+        { "name": "Stone Mask", "note": "Required at max level for Vicious Hunger. The guide says passives are a suggestion for 0 Eggs and do not matter at 10K+ Eggs." }
+      ],
+      "arcanas": ["XXI - Blood Astronomia", "XIII - Wicked Season"],
+      "whyItWorks": "The guide says Sammy significantly outperforms Trouser at all Golden Egg levels (the old advice otherwise is outdated since the 1.09 fix). Vicious Hunger excels at Limit Breaking, turning enemies into gold, healing and experience; with Disco of Gold + Wicked Season at lower Golden Egg levels, or Blood Astronomia + Wicked Season at higher levels, he becomes an endless money machine. Although Endless mode is enabled, the guide says not to let the game run for hours: leave after 15–30 minutes, buy Golden Eggs and start again.",
+      "howToPlay": [
+        "Stage: Moongolow (the guide calls it the best stage at 0 and extremely high Golden Eggs; next best is Abyss Foscari with the button pressed, then Polus Replica, Bat Country, Lake Foscari and Mt. Moonspell).",
+        "Modifiers: Hyper, Arcanas, Inverse, Endless, and Limit Break ON. Limit weapons to 1.",
+        "Weapon: Vicious Hunger. Greatest Jubilee is optional if you use two weapons (the guide suggests a Chest Candybox); drop it if you get a low framerate or are around E20 Golden Eggs.",
+        "Arcana: at lower Golden Egg levels use Disco of Gold + Wicked Season; at higher levels use Blood Astronomia + Wicked Season (the guide says the threshold is when Gold Fever stops working).",
+        "Passives are a suggestion at 0 Eggs and do not matter at 10K+ Eggs; Vicious Hunger itself needs Gatti Amari with Stone Mask at max."
+      ],
+      "plannerNotes": [
+        "The planner applies the guide's 1-weapon limit and loads Vicious Hunger (Gatti Amari + Stone Mask).",
+        "The guide's low-egg Arcana variant is Disco of Gold + Wicked Season instead of Blood Astronomia + Wicked Season."
+      ]
+    },
+    {
+      "id": "afk-gold-farm-queen-sigma",
+      "title": "AFK Gold Farm — Part 1: Queen Sigma",
+      "tagline": "The 3-weapon Dairy Plant trap-button run that funds the egg machine.",
+      "category": "gold-farming",
+      "difficulty": "intermediate",
+      "guide": {
+        "title": "The ultimate AFK gold farming guide",
+        "author": "Amplify",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2927997156",
+        "section": "Part 1: Obtaining the initial funding"
+      },
+      "character": "Queen Sigma",
+      "stage": "Dairy Plant",
+      "modes": { "hyper": "on", "hurry": "optional", "arcanas": "on", "inverse": "on", "endless": "on", "limitBreak": "on", "weaponLimit": 3 },
+      "weapons": [
+        { "name": "Greatest Jubilee", "note": "Picked from the Candybox. Spawns light sources that drop gold." },
+        { "name": "Crimson Shroud", "note": "Laurel (max) + Metaglio Left (max) + Metaglio Right (max). Laurel is the guide's extra weapon; collect the Metaglio pair as stage items to evolve it." }
+      ],
+      "passives": [
+        { "name": "Empty Tome", "note": "Passive listed by the guide." },
+        { "name": "Crown", "note": "Passive listed by the guide." },
+        { "name": "Stone Mask", "note": "Passive listed by the guide." },
+        { "name": "Skull O'Maniac", "note": "Passive listed by the guide." },
+        { "name": "Torrona's Box", "note": "Passive listed by the guide." },
+        { "name": "Duplicator", "note": "Passive listed by the guide." }
       ],
       "arcanas": [
         "XIII - Wicked Season",
-        "I - Sapphire Mist",
-        "XVIII - Boogaloo of Illusions"
+        "XV - Disco of Gold",
+        "XVIII - Boogaloo of Illusions",
+        "XX - Silent Old Sanctuary",
+        "VIII - Mad Groove",
+        "IX - Divine Bloodline"
       ],
-      "whyItWorks": "Royal Flush has a 55% chance to fire 1, 2, 3 or 5 other equipped weapons at once — multiplying your whole loadout's triggers — and that chance grows with Luck (+450% guarantees it). Sapphire Mist adds a chance for every weapon to fire twice, and the wiki's Royal Flush page says the pair compounds to roughly quadruple the number of triggers. Cavendish always crits, always explodes and doubles other weapons' base crit chance; NaneInferno's merging flame zones and Negative Space's always-on planets cover the screen; Death Spiral and Thunder Loop add cheap base-game area damage. One slot-free Outer Saboteur evolves all four Ante Chamber weapons.",
+      "whyItWorks": "Amplify's Part 1 gets the initial funding: Queen Sigma on Dairy Plant with the max weapon count set to 3, standing on one of the stage's trap buttons while the game runs AFK. Greatest Jubilee is picked from the Candybox and spawns light sources that drop gold; the guide says the setup earns 180m or more gold in about 3 hours.",
       "howToPlay": [
-        "Play Canio (starts with Fibonacci Spritz). Characters and weapons from Ante Chamber receive Outer Saboteur automatically; it occupies no passive slot, so level it to max (9).",
-        "Hold chests until Fibonacci Spritz is at its max level (9) to evolve Royal Flush; Outer Saboteur turns into Inner Saboteur but keeps evolving the other Ante Chamber weapons. The same maxed Outer Saboteur evolves Gros Michel into Cavendish, Infernolatro into NaneInferno and Celestial Booster into Negative Space.",
-        "Take Wicked Season first, Sapphire Mist second (Royal Flush + Sapphire Mist is the wiki's headline tip for this weapon), Boogaloo of Illusions third.",
-        "Draft Axe + Candelabrador for Death Spiral and Lightning Ring + Duplicator for Thunder Loop; add Empty Tome, Spinach and Clover, and favour Luck on items when you can.",
-        "Royal Flush can force at most five other weapons at a time, so avoid adding extra weapons via Candybox or Call of a Mad Moon; six is plenty."
+        "Requirements: Queen Sigma, Greatest Jubilee, 21,000 gold. Set the max weapons to 3, pick Queen Sigma and start Dairy Plant with every option enabled except Hurry mode.",
+        "Hurry mode: enable it if you will let the game run for 3 hours or less; disable it if you will leave it running for more than 3 hours.",
+        "Disable Damage Numbers and Flashing VFX in the menu — the guide says lag reduces gold per hour.",
+        "Go to the Merchant immediately and buy an extra Arcana and the Candybox. Pick Greatest Jubilee from the Candybox, take Laurel as the extra weapon, and take Empty Tome, Crown, Stone Mask, Skull O'Maniac, Torrona's Box and Duplicator as passives.",
+        "Arcana in order: Wicked Season, Disco of Gold, Boogaloo of Illusions, Silent Old Sanctuary, Mad Groove, Divine Bloodline.",
+        "Use SEAL PowerUps to disable Sole Solution and as many of the seven torch-drop items as you can, in order: Floor Chicken, Orologion, Nduja Fritta, Vacuum, Gilded Clover, Little Clover, Rosary. After maxing everything, banish Greatest Jubilee's 9th level, collect Metaglio Right and Metaglio Left to evolve Laurel, and pick Gorgeous Moon from the Super Candybox II Turbo you get from a chest.",
+        "Stand on one of the stage's trap buttons and go AFK."
       ],
-      "sources": [
-        {
-          "title": "Royal Flush",
-          "url": "https://vampire.survivors.wiki/w/Royal_Flush"
-        },
-        {
-          "title": "Fibonacci Spritz",
-          "url": "https://vampire.survivors.wiki/w/Fibonacci_Spritz"
-        },
-        {
-          "title": "Outer Saboteur",
-          "url": "https://vampire.survivors.wiki/w/Outer_Saboteur"
-        },
-        {
-          "title": "Cavendish",
-          "url": "https://vampire.survivors.wiki/w/Cavendish"
-        },
-        {
-          "title": "NaneInferno",
-          "url": "https://vampire.survivors.wiki/w/NaneInferno"
-        },
-        {
-          "title": "Negative Space",
-          "url": "https://vampire.survivors.wiki/w/Negative_Space"
-        },
-        {
-          "title": "Guide:Gold farming",
-          "url": "https://vampire.survivors.wiki/w/Guide:Gold_farming"
-        }
+      "plannerNotes": [
+        "With Queen Sigma and Inverse Mode the planner allows 6 Arcana picks, matching the guide's six-Arcana list.",
+        "The guide's Gorgeous Moon (from Super Candybox II Turbo) is a bonus beyond the max-3 weapon setting, so the planner does not include it in the 3 loaded weapons. The loaded weapons are Victory Sword (Sigma's locked starter), Greatest Jubilee and Crimson Shroud."
+      ]
+    },
+    {
+      "id": "afk-gold-farm-big-trouser",
+      "title": "AFK Gold Farm — Part 2: Big Trouser",
+      "tagline": "The long-haul Dairy Plant run: 3 weapons, 4 Arcana and a trap button.",
+      "category": "gold-farming",
+      "difficulty": "advanced",
+      "guide": {
+        "title": "The ultimate AFK gold farming guide",
+        "author": "Amplify",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2927997156",
+        "section": "Part 2: Creating your ultimate AFK gold farming character"
+      },
+      "character": "Big Trouser",
+      "stage": "Dairy Plant",
+      "modes": { "hyper": "on", "hurry": "optional", "arcanas": "on", "inverse": "on", "endless": "on", "limitBreak": "on", "weaponLimit": 3 },
+      "weapons": [
+        { "name": "Greatest Jubilee", "note": "The guide says to start with the Greatest Jubilee." },
+        { "name": "Crimson Shroud", "note": "Laurel (max) + Metaglio Left (max) + Metaglio Right (max). Laurel is an extra weapon; collect the Metaglio pair to evolve it." },
+        { "name": "Clock Lancet", "note": "The guide's second extra weapon." }
       ],
-      "sourceNotes": "Our own composition from the wiki pages Royal Flush (effects, 55% chance, Luck scaling, synergy with Sapphire Mist), Fibonacci Spritz (max level 9), Outer Saboteur (slot-free, max level 9, one item evolves all four Ante Chamber weapons), Cavendish, NaneInferno and Negative Space; the Guide:Gold farming page calls Royal Flush arguably the best weapon in the game. Ante Chamber is free DLC (v1.14, 28 October 2025) and nothing here changed in 1.17. The listing of Outer Saboteur among exactly six passives is deliberate: it is slot-free, so in game it leaves one of the six passive slots open."
+      "passives": [
+        { "name": "Spinach", "note": "Passive listed by the guide." },
+        { "name": "Crown", "note": "Passive listed by the guide." },
+        { "name": "Stone Mask", "note": "Passive listed by the guide." },
+        { "name": "Skull O'Maniac", "note": "Passive listed by the guide." },
+        { "name": "Torrona's Box", "note": "Passive listed by the guide." },
+        { "name": "Duplicator", "note": "Passive listed by the guide." }
+      ],
+      "arcanas": ["XIII - Wicked Season", "XV - Disco of Gold", "VIII - Mad Groove", "XX - Silent Old Sanctuary"],
+      "whyItWorks": "Amplify's Part 2 is the long AFK run with Big Trouser and at least 18,000 Golden Eggs: the same Dairy Plant trap-button setup with max weapons set to 3. Greatest Jubilee, Laurel (evolved with Metaglio Left/Right into Crimson Shroud) and Clock Lancet are the three weapons; the guide reports about 5 billion gold in about 7 hours, scaling as the game keeps running.",
+      "howToPlay": [
+        "Requires Big Trouser with 18,000 or more Golden Eggs. Start on Moongolow, go north to the Eggman and buy the maximum number of Golden Eggs you can; if you have more than 25,000, go south on Moongolow to remove Movement Speed eggs.",
+        "Set the max weapons to 3, pick Big Trouser and start Dairy Plant with every option enabled except Hurry mode. Hurry mode: enable it for runs of 3 hours or less; disable it for longer runs.",
+        "Disable Damage Numbers and Flashing VFX. SEAL the seven torch drops in order: Floor Chicken, Orologion, Nduja Fritta, Vacuum, Gilded Clover, Little Clover, Rosary.",
+        "Start with Greatest Jubilee. Buy the Merchant's extra Arcana and take Laurel and Clock Lancet as extra weapons. Passives: Spinach, Crown, Stone Mask, Skull O'Maniac, Torrona's Box, Duplicator.",
+        "Arcana in order: Wicked Season, Disco of Gold, Mad Groove, Silent Old Sanctuary. Banish Greatest Jubilee's 9th level once everything is maxed, collect Metaglio Right and Metaglio Left and evolve Laurel; pick Gorgeous Moon from the Super Candybox II Turbo.",
+        "Stand on a trap button and go AFK. The guide notes the game starts to lag once around 180 chests exist at once (a bit over 7 hours without Hurry), so pick up Treasure Chests at least once every 7 hours."
+      ],
+      "plannerNotes": [
+        "With Inverse Mode the planner allows 4 Arcana picks, matching the guide's four.",
+        "Gorgeous Moon is listed by the guide as a Super Candybox pick beyond the three-weapon setup and is not included in the loaded build."
+      ]
+    },
+    {
+      "id": "afk-gold-farm-il-molise",
+      "title": "AFK Gold Farm — Part 3: Il Molise (200k+ Eggs)",
+      "tagline": "Two weapons, two Arcana, an empty map and Limit Break on.",
+      "category": "gold-farming",
+      "difficulty": "advanced",
+      "guide": {
+        "title": "The ultimate AFK gold farming guide",
+        "author": "Amplify",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2927997156",
+        "section": "Part 3: This has gone too far already but we must go further still, for science!"
+      },
+      "character": "Big Trouser",
+      "stage": "Il Molise",
+      "modes": { "hyper": "on", "hurry": "off", "arcanas": "on", "inverse": "on", "endless": "on", "limitBreak": "off", "weaponLimit": 2 },
+      "weapons": [
+        { "name": "Greatest Jubilee", "note": "The guide says to start with the Greatest Jubilee." },
+        { "name": "Garlic", "note": "The guide's extra weapon." }
+      ],
+      "passives": [],
+      "arcanas": ["XIII - Wicked Season", "XV - Disco of Gold"],
+      "whyItWorks": "Amplify's Part 3 is for a Big Trouser with at least 200,000 Golden Eggs, where the earlier setups get bogged down by Curse and enemy spawns. Il Molise has no enemies, so the guide sets max weapons to 2, starts with Greatest Jubilee plus Garlic, takes only Wicked Season and Disco of Gold, and leaves Limit Break enabled and Hurry off.",
+      "howToPlay": [
+        "Requires at least 200,000 Golden Eggs on Big Trouser.",
+        "Set the max weapons to 2, pick Big Trouser and start Il Molise with every option enabled except Hurry Mode and Limit Break. Disable Damage Numbers and Flashing VFX.",
+        "SEAL Pummarola and the seven torch drops: Floor Chicken, Orologion, Nduja Fritta, Vacuum, Gilded Clover, Little Clover, Rosary.",
+        "Start with Greatest Jubilee and add Garlic as the extra weapon. Arcana in order: Wicked Season, Disco of Gold — no others.",
+        "Get the first 7 levels of Greatest Jubilee and banish the 8th; take or banish any passives you like (they are almost irrelevant). Ignore the Super Candybox II Turbo if offered.",
+        "Leave the game AFK wherever you like and watch the gold come in."
+      ],
+      "plannerNotes": [
+        "The guide lists no required passives for this build; the planner loads an empty passive bar."
+      ]
+    },
+    {
+      "id": "aoe-survivor-build",
+      "title": "The AoE Survivor",
+      "tagline": "Three auto-targeting weapons and three passives: the easiest first build to execute.",
+      "category": "beginner",
+      "difficulty": "beginner",
+      "guide": {
+        "title": "(Vampire Survivors Guide): Tips, Builds, and Progression for New Players",
+        "author": "Rogue Ranker Team",
+        "url": "https://rogueranker.com/vampire-survivors-guide/",
+        "section": "Build 1: The AoE Survivor (Best for Beginners)"
+      },
+      "character": null,
+      "stage": null,
+      "weapons": [
+        { "name": "La Borra", "note": "Santa Water (max) + Attractorb. Follows your character and keeps the area around you dangerous." },
+        { "name": "Unholy Vespers", "note": "King Bible (max) + Spellbinder. Acts as a rotating shield." },
+        { "name": "Thunder Loop", "note": "Lightning Ring (max) + Duplicator. Handles area-of-effect cleanup." }
+      ],
+      "passives": [
+        { "name": "Attractorb", "note": "Required for La Borra." },
+        { "name": "Spellbinder", "note": "Required for Unholy Vespers." },
+        { "name": "Duplicator", "note": "Required for Thunder Loop." }
+      ],
+      "arcanas": [],
+      "whyItWorks": "The guide calls this the easiest build to execute because all three weapons auto-target, so you only need to focus on movement. La Borra follows your character and keeps the area around you dangerous, Unholy Vespers acts as a rotating shield, and Thunder Loop handles area cleanup. It recommends weapons that can hit anywhere on the screen and hit multiple enemies at once.",
+      "howToPlay": [
+        "Weapons: Santa Water → La Borra (with Attractorb), King Bible → Unholy Vespers (with Spellbinder), Lightning Ring → Thunder Loop (with Duplicator).",
+        "Fill the three passive slots with Attractorb, Spellbinder and Duplicator — each is required for one of the evolutions.",
+        "Focus on movement and positioning; every weapon fires and targets on its own.",
+        "The guide recommends the Inlaid Library for beginners: it has a smoother difficulty curve and a Tome and Stone Mask on the floor that can be picked up as extra passives."
+      ],
+      "plannerNotes": [
+        "The guide gives no character, stage or Arcana for this build; the planner loads it as a standard run."
+      ]
+    },
+    {
+      "id": "runetracer-build",
+      "title": "The Runetracer Build",
+      "tagline": "Runetracer, Fire Wand and King Bible — a community-favorite DPS setup.",
+      "category": "beginner",
+      "difficulty": "beginner",
+      "guide": {
+        "title": "(Vampire Survivors Guide): Tips, Builds, and Progression for New Players",
+        "author": "Rogue Ranker Team",
+        "url": "https://rogueranker.com/vampire-survivors-guide/",
+        "section": "Build 2: The Runetracer Build (Community Favorite for DPS)"
+      },
+      "character": null,
+      "stage": null,
+      "weapons": [
+        { "name": "NO FUTURE", "note": "Runetracer (max) + Armor." },
+        { "name": "Hellfire", "note": "Fire Wand (max) + Spinach." },
+        { "name": "Unholy Vespers", "note": "King Bible (max) + Spellbinder." }
+      ],
+      "passives": [
+        { "name": "Armor", "note": "Required for NO FUTURE." },
+        { "name": "Spinach", "note": "Required for Hellfire." },
+        { "name": "Spellbinder", "note": "Required for Unholy Vespers." }
+      ],
+      "arcanas": [],
+      "whyItWorks": "The guide calls Runetracer a community favorite because it scales with almost every stat: Speed, Area, Damage and Duration all improve it, so incidental pickups that do not obviously help the build still make Runetracer stronger. Fire Wand and King Bible complete the setup as Hellfire and Unholy Vespers. The guide quotes a community summary: Runetracer does as much DPS as some upgraded weapons.",
+      "howToPlay": [
+        "Weapons: Runetracer → NO FUTURE (with Armor), Fire Wand → Hellfire (with Spinach), King Bible → Unholy Vespers (with Spellbinder).",
+        "Passives: Armor, Spinach and Spellbinder — each is required for one of the evolutions.",
+        "Let Runetracer carry the damage; it benefits from virtually every stat, including incidental pickups.",
+        "The guide recommends the Inlaid Library for beginners because it has a smoother difficulty curve and floor items that add passive capacity."
+      ],
+      "plannerNotes": [
+        "The guide gives no character, stage or Arcana for this build; the planner loads it as a standard run."
+      ]
+    },
+    {
+      "id": "vandalier-build",
+      "title": "The Vandalier Build",
+      "tagline": "Fuse Peachone and Ebony Wings into a constantly firing, slot-free union.",
+      "category": "beginner",
+      "difficulty": "intermediate",
+      "guide": {
+        "title": "(Vampire Survivors Guide): Tips, Builds, and Progression for New Players",
+        "author": "Rogue Ranker Team",
+        "url": "https://rogueranker.com/vampire-survivors-guide/",
+        "section": "Build 3: The Vandalier Build (Higher Skill Cap)"
+      },
+      "character": null,
+      "stage": null,
+      "weapons": [
+        { "name": "Vandalier", "note": "Union of Peachone (max) + Ebony Wings (max). Both birds are weak alone until they fuse; weapons 3–6 are your choice." }
+      ],
+      "passives": [
+        { "name": "Duplicator", "note": "Key passive — boosts Vandalier significantly after the fusion." },
+        { "name": "Empty Tome", "note": "Key passive — boosts Vandalier significantly after the fusion." },
+        { "name": "Spellbinder", "note": "Key passive — boosts Vandalier significantly after the fusion." },
+        { "name": "Candelabrador", "note": "Key passive — boosts Vandalier significantly after the fusion." }
+      ],
+      "arcanas": [],
+      "whyItWorks": "The guide says Vandalier is formed by leveling both Peachone and Ebony Wings to max and picking up a chest; once fused it frees a weapon slot and fires constantly around you. The downside is that both birds are weak individually until they fuse, which makes the early game rough. It is worth building toward once you are comfortable, but not ideal as a first-run plan.",
+      "howToPlay": [
+        "Draft Peachone and Ebony Wings and level both to max. Opening a chest fuses them into Vandalier and frees a weapon slot.",
+        "Commit to both birds or skip both — each is weak alone before the fusion.",
+        "Key passives: Duplicator, Empty Tome, Spellbinder and Candelabrador. The guide says all of them boost Vandalier significantly after the fusion.",
+        "Weapons 3–6 are your choice; the guide suggests filling the remaining slots with evolutions you like."
+      ],
+      "plannerNotes": [
+        "The guide leaves weapon slots 3–6 open, so only Vandalier is loaded. The guide gives no character, stage or Arcana; the planner loads it as a standard run."
+      ]
     }
   ]
 }

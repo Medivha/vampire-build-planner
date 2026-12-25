@@ -71,7 +71,7 @@ export interface AppContextValue {
   deleteSaved: (id: string) => void
   renameSaved: (id: string, name: string) => void
   loadSavedBuild: (id: string) => void
-  loadBuild: (build: BuildState, label?: string) => void
+  loadBuild: (build: BuildState, label?: string, note?: string) => void
   importBuilds: (entries: Array<{ name: string; build: unknown }>) => number
   exportPayload: () => ExportPayload
 }
@@ -220,12 +220,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
   )
 
   const loadBuild = useCallback(
-    (raw: BuildState, label?: string) => {
+    (raw: BuildState, label?: string, note?: string) => {
       const clean = clampBuild(index, sanitizeBuild(index, raw)).build
       commitBuild(clean)
       setCurrentSavedId(undefined)
       setScreen('planner')
-      pushToast(label ? `Loaded ${label}.` : 'Build loaded.', 'good')
+      pushToast(`${label ? `Loaded ${label}.` : 'Build loaded.'}${note ? ` ${note}` : ''}`, 'good')
     },
     [index, commitBuild, pushToast],
   )

@@ -3317,6 +3317,67 @@ h5 {
   image-rendering: auto;
   filter: none;
 }
+.strategy-modes {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.strategy-modes-label {
+  font-size: 9.2px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--gold);
+  padding-top: 4px;
+  flex: none;
+}
+.mode-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+.mode-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 21px;
+  padding: 0 7px;
+  border-radius: 99px;
+  font-size: 9.8px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--muted);
+  cursor: help;
+}
+.mode-chip.mode-on {
+  color: #bff2d0;
+  border-color: rgba(127, 227, 160, 0.45);
+  background: rgba(87, 201, 126, 0.14);
+}
+.mode-chip.mode-off {
+  color: #f0b7b7;
+  border-color: rgba(226, 110, 110, 0.4);
+  background: rgba(226, 110, 110, 0.1);
+}
+.mode-chip.mode-optional {
+  color: var(--gold-2);
+  border-color: rgba(231, 195, 104, 0.4);
+  background: rgba(231, 195, 104, 0.08);
+}
+.mode-chip.mode-set {
+  color: #cfe3ff;
+  border-color: rgba(120, 170, 255, 0.4);
+  background: rgba(120, 170, 255, 0.12);
+}
+.mode-chip.mode-default {
+  color: var(--dim);
+}
 .kit {
   display: flex;
   flex-direction: column;
@@ -3437,23 +3498,32 @@ h5 {
   color: var(--gold);
   font-weight: 700;
 }
-.strategy-sources {
+.strategy-guide {
   display: flex;
-  flex-wrap: wrap;
-  gap: 5px 12px;
-}
-.strategy-sources a {
-  display: inline-flex;
   align-items: center;
-  gap: 4px;
-  font-size: 10.7px;
+  gap: 5px;
+  flex-wrap: wrap;
+  font-size: 10.8px;
   color: var(--blue);
   text-decoration: none;
-  max-width: 100%;
+  line-height: 1.35;
 }
-.strategy-sources a:hover {
+.strategy-guide:hover {
   text-decoration: underline;
   color: #b5d8ff;
+}
+.strategy-guide-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.strategy-guide-title {
+  font-weight: 600;
+}
+.strategy-guide-author {
+  color: var(--muted);
 }
 .strategy-srcnote {
   margin: 0;
@@ -3461,6 +3531,24 @@ h5 {
   color: var(--dim);
   line-height: 1.5;
   font-style: italic;
+}
+.strategy-planner-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: rgba(231, 195, 104, 0.06);
+  border: 1px solid rgba(231, 195, 104, 0.16);
+}
+.strategy-planner-notes p {
+  margin: 0;
+  font-size: 10.6px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.strategy-planner-notes b {
+  color: var(--gold-2);
 }
 .strategy-foot {
   display: flex;

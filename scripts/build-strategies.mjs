@@ -1,6 +1,9 @@
 /* Converts research/strategies.json (community builds written with wiki display names)
  * into src/data/strategies.json using the ids of the built dataset.
  *
+ * Every strategy carries exactly one guide link (its `guide`) and the run modes the guide
+ * asks for (`modes`), so nothing on the Strategies screen is unsourced.
+ *
  * Run: node scripts/build-strategies.mjs
  */
 import fs from 'node:fs'
@@ -10,14 +13,7 @@ import { fileURLToPath } from 'node:url'
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8'))
 const dataset = readJson('src/data/dataset.json')
-/* The original 14 strategies plus the follow-up batch (12 more) when present. */
-const sourceFiles = ['research/strategies.json', 'research/strategies-extra.json'].filter((rel) => fs.existsSync(path.join(root, rel)))
-const batches = sourceFiles.map((rel) => readJson(rel))
-const source = {
-  researchedAt: batches[0]?.researchedAt,
-  gamePatch: batches[0]?.gamePatch,
-  strategies: batches.flatMap((batch) => batch.strategies ?? []),
-}
+const source = readJson('research/strategies.json')
 const aliases = readJson('data-src/name-aliases.json')
 
 const norm = (s) =>
@@ -30,7 +26,6 @@ const norm = (s) =>
 const byId = new Map(dataset.items.map((item) => [item.id, item]))
 const byKind = {}
 for (const item of dataset.items) (byKind[item.kind] ??= []).push(item)
-const isResultKind = (kind) => ['evolution', 'union', 'gift', 'morph'].includes(kind)
 
 const aliasesBy = {}
 for (const section of ['weapon', 'passive', 'character', 'arcana']) {
@@ -77,13 +72,38 @@ const resolveStage = (name, where) => {
   return id
 }
 
+const MODE_KEYS = ['hyper', 'hurry', 'arcanas', 'inverse', 'endless', 'limitBreak']
+const cleanModes = (raw, where) => {
+  if (!raw) return undefined
+  const out = {}
+  for (const key of MODE_KEYS) {
+    if (raw[key] === undefined) continue
+    if (!['on', 'off', 'optional'].includes(raw[key])) problems.push(`${where}: modes.${key} must be on/off/optional`)
+    else out[key] = raw[key]
+  }
+  if (raw.players !== undefined) {
+    if ([2, 3, 4].includes(raw.players)) out.players = raw.players
+    else problems.push(`${where}: modes.players must be 2, 3 or 4`)
+  }
+  if (raw.weaponLimit !== undefined) {
+    if (Number.isInteger(raw.weaponLimit) && raw.weaponLimit >= 1 && raw.weaponLimit <= 6) out.weaponLimit = raw.weaponLimit
+    else problems.push(`${where}: modes.weaponLimit must be 1-6`)
+  }
+  return Object.keys(out).length > 0 ? out : undefined
+}
+
 const strategies = []
 const seenIds = new Set()
 
-for (const raw of source.strategies) {
+for (const raw of source.strategies ?? []) {
   const where = `strategy ${raw.id}`
   if (seenIds.has(raw.id)) problems.push(`duplicate strategy id ${raw.id}`)
   seenIds.add(raw.id)
+
+  const guide = raw.guide
+  if (!guide || typeof guide.url !== 'string' || !/^https:\/\//.test(guide.url) || !guide.title) {
+    problems.push(`${where}: needs a single guide { title, url }`)
+  }
 
   const weapons = (raw.weapons ?? []).map((w) => ({ id: resolveWeapon(w.name, where), note: w.note || undefined }))
   const passives = (raw.passives ?? []).map((p) => ({ id: resolvePassive(p.name, where), note: p.note || undefined }))
@@ -95,16 +115,22 @@ for (const raw of source.strategies) {
     tagline: raw.tagline,
     category: raw.category,
     difficulty: raw.difficulty,
-    requiresDlc: [], // filled in by the strategies test / recompute below
+    requiresDlc: [],
     characterId: resolveCharacter(raw.character, where),
     stageId: resolveStage(raw.stage, where),
+    modes: cleanModes(raw.modes, where),
     weapons,
     passives,
     arcanas,
     whyItWorks: raw.whyItWorks,
     howToPlay: raw.howToPlay,
-    sources: raw.sources,
-    sourceNotes: raw.sourceNotes || undefined,
+    guide: {
+      title: guide?.title,
+      author: guide?.author || undefined,
+      url: guide?.url,
+      section: guide?.section || undefined,
+    },
+    plannerNotes: raw.plannerNotes?.length ? raw.plannerNotes : undefined,
   })
 }
 
@@ -145,27 +171,6 @@ for (const strategy of strategies) {
     if (dlc && dlc !== 'base') used.add(dlc)
   }
   strategy.requiresDlc = [...used]
-
-  /* Recomputing from real dependencies is the source of truth; note when research disagreed. */
-  const DLC_ALIASES = {
-    moonspell: 'moonspell',
-    foscari: 'foscari',
-    emergencymeeting: 'emergency',
-    emergency: 'emergency',
-    operationguns: 'operationguns',
-    odecaslevania: 'castlevania',
-    odecastlevania: 'castlevania',
-    castlevania: 'castlevania',
-    emeralddiorama: 'emerald',
-    emerald: 'emerald',
-    antechamber: 'antechamber',
-    legacyofthebloodmoon: 'bloodmoon',
-    bloodmoon: 'bloodmoon',
-  }
-  const declared = [...new Set((source.strategies.find((s) => s.id === strategy.id)?.requiresDlc ?? []).filter((d) => d !== 'none').map((d) => DLC_ALIASES[d.replace(/-/g, '').toLowerCase()] ?? d))]
-  const computed = [...strategy.requiresDlc]
-  const same = computed.length === declared.length && computed.every((d) => declared.includes(d))
-  if (!same) console.log(`  note: ${strategy.id}: requiresDlc recomputed as [${computed.join(', ') || 'none'}] (research said [${declared.join(', ') || 'none'}])`)
 }
 
 const out = {

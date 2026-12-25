@@ -1,6 +1,6 @@
 /* Helpers that turn a curated community strategy (final build) into a planner BuildState. */
 import type { DatasetIndex } from './dataset'
-import type { BuildState, DlcId, Strategy } from './types'
+import type { BuildState, DlcId, ModeSetting, Strategy, StrategyModes } from './types'
 
 export const CATEGORY_META: Record<string, { label: string; tone: string }> = {
   'evolution-rush': { label: 'Evolution rush', tone: 'gold' },
@@ -71,13 +71,67 @@ export function strategyToBuild(index: DatasetIndex, strategy: Strategy): BuildS
 
   const arcanas = strategy.arcanas.filter((id) => index.byId.get(id)?.kind === 'arcana')
 
-  return {
+  const modes = strategy.modes ?? {}
+  const build: BuildState = {
     characterId: strategy.characterId && index.byId.get(strategy.characterId)?.kind === 'character' ? strategy.characterId : undefined,
     stageId: strategy.stageId && index.byId.get(strategy.stageId)?.kind === 'stage' ? strategy.stageId : undefined,
     weapons,
     passives,
     arcanas,
   }
+  /* Apply the run set-up the guide asks for where the planner models it. */
+  if (modes.players && modes.players > 1) build.players = modes.players
+  if (modes.weaponLimit && modes.weaponLimit >= 1 && modes.weaponLimit <= 5) build.weaponLimit = modes.weaponLimit
+  if (modes.inverse === 'on') build.inverse = true
+  if (modes.endless === 'on' && build.inverse) build.endless = true
+  if (modes.arcanas === 'off') build.noArcanas = true
+  return build
+}
+
+export interface StrategyModeChip {
+  key: string
+  label: string
+  state: ModeSetting | 'set'
+  detail: string
+}
+
+const MODE_NAMES: Array<{ key: keyof Pick<StrategyModes, 'hyper' | 'hurry' | 'arcanas' | 'inverse' | 'endless' | 'limitBreak'>; name: string; detail: string }> = [
+  { key: 'hyper', name: 'Hyper', detail: 'Hyper Mode: faster player and enemies, extra gold and a Luck bonus.' },
+  { key: 'hurry', name: 'Hurry', detail: 'Hurry Mode: halves the time you spend in the stage.' },
+  { key: 'arcanas', name: 'Arcanas', detail: 'Arcanas enabled at stage select (Arcanas off = no picks, built-in Arcanas still work).' },
+  { key: 'inverse', name: 'Inverse', detail: 'Inverse Mode: the Merchant sells one extra Arcana for 20,000 gold.' },
+  { key: 'endless', name: 'Endless', detail: 'Endless Mode: the run does not stop at the time limit (with Inverse, the Merchant returns every 30-minute cycle).' },
+  { key: 'limitBreak', name: 'Limit Break', detail: 'Limit Break: weapons can keep gaining levels past max.' },
+]
+
+/** Human-readable chips for the run modes a strategy lists (empty when it needs no special modes). */
+export function strategyModeChips(modes?: StrategyModes): StrategyModeChip[] {
+  if (!modes) return []
+  const chips: StrategyModeChip[] = []
+  for (const { key, name, detail } of MODE_NAMES) {
+    const setting = modes[key]
+    if (!setting) continue
+    chips.push({ key, label: `${name} ${setting === 'optional' ? 'optional' : setting.toUpperCase()}`, state: setting, detail })
+  }
+  if (modes.weaponLimit) {
+    chips.push({ key: 'weaponLimit', label: `Max weapons ${modes.weaponLimit}`, state: 'set', detail: 'Mindbender relic maximum-weapons setting used for this run.' })
+  }
+  if (modes.players) {
+    chips.push({ key: 'players', label: `${modes.players} players`, state: 'set', detail: 'Co-op / Party Mode party size.' })
+  }
+  return chips
+}
+
+const settingLabel = (setting: ModeSetting): string => (setting === 'optional' ? 'optional' : setting.toUpperCase())
+
+/** Modes the planner's Run set-up cannot store (they do not change slots): remind the player on load. */
+export function strategyOffPlannerModes(modes?: StrategyModes): string | undefined {
+  if (!modes) return undefined
+  const parts: string[] = []
+  if (modes.hyper) parts.push(`Hyper ${settingLabel(modes.hyper)}`)
+  if (modes.hurry) parts.push(`Hurry ${settingLabel(modes.hurry)}`)
+  if (modes.limitBreak) parts.push(`Limit Break ${settingLabel(modes.limitBreak)}`)
+  return parts.length > 0 ? `Also set in game: ${parts.join(' · ')}.` : undefined
 }
 
 /** Every DLC the resolved strategy build actually depends on (excludes the base game). */
