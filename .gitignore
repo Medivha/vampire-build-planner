@@ -1,8 +1,18 @@
 node_modules
 dist
-research/scratch-strategies
-*.local
-.DS_Store
 
+# local research / scratch data (not part of the published site or CI)
+research/
+
+# local tooling, env, logs & editor files
+*.local
+*.log
+.env
+.env.*
+.vite/
+coverage/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
 *.tsbuildinfo
-research/scratch-*/

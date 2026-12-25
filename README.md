@@ -122,7 +122,7 @@ scripts/
   build-strategies.mjs       research/strategies.json → src/data/strategies.json
   e2e-check.mjs              headless-Chrome flow test (dev server needed)
   visual-check.mjs           headless-Chrome screenshot scenarios
-research/
+research/ (kept locally only — gitignored, not in the published repo; needed only to rebuild data from scratch)
   fork-data.json             dump of the 1.16-era fork dataset
   wiki-recipes.json          every recipe row parsed from the wiki Evolution page
   recipe-diff.md             full wiki-vs-fork report (+ special mechanics detail)
@@ -140,7 +140,7 @@ tests/
 ```bash
 npm install
 npm run dev          # http://127.0.0.1:5173
-npm test             # 225 unit tests
+npm test             # 247 unit tests
 npm run build        # type-check + production build in dist/
 npm run preview      # serve dist/ on http://127.0.0.1:4173
 ```
@@ -148,7 +148,7 @@ npm run preview      # serve dist/ on http://127.0.0.1:4173
 With the dev server (or preview) running and Chrome installed:
 
 ```bash
-npm run test:e2e -- http://127.0.0.1:5173/       # 30 real-browser flow checks
+npm run test:e2e -- http://127.0.0.1:5173/       # 36 real-browser flow checks
 node scripts/visual-check.mjs http://127.0.0.1:5173/ all   # screenshots → %TEMP%/opencode/shots
 ```
 
@@ -164,14 +164,14 @@ Data files are plain JSON: `src/data/dataset.json` (`items[]`, `recipes[]`, `dlc
 
 ## Hosting on GitHub Pages
 
-Local-first by design: nothing here needs a server. When you are ready to publish:
+Published from the public repo **[Medivha/vampire-build-planner](https://github.com/Medivha/vampire-build-planner)**:
 
-1. Create an empty **public** repo on GitHub (e.g. `vs-build-planner`) and push this folder to `main`:
-   `git remote add origin https://github.com/<you>/vs-build-planner.git && git push -u origin main`
-2. Repo → **Settings → Pages → Build and deployment → Source: GitHub Actions**. The workflow in `.github/workflows/deploy.yml` runs tests, builds, and deploys `dist/` on every push to `main`.
-3. The site appears at `https://<you>.github.io/<repo>/`. Share links (`#c=…&w=…`) work there as-is.
+- Repo → **Settings → Pages → Build and deployment → Source: GitHub Actions** (one-time).
+- The workflow in `.github/workflows/deploy.yml` runs the unit tests, builds, and deploys `dist/` on every push to `main` (watch it in the **Actions** tab; it can also be run manually with *Run workflow*). Only `dist/` is published — never the source tree.
+- The site appears at **https://medivha.github.io/vampire-build-planner/**. Share links (`#c=…&w=…`) work there as-is.
+- `research/` is gitignored and stays local; the published repo contains the built data (`src/data`), `data-src`, `scripts` and `tests`.
 
-No repo yet? `npm run build` gives you a `dist/` folder that can be dropped on Netlify, Cloudflare Pages, Vercel, or any static host.
+Prefer another host? `npm run build` gives you a `dist/` folder that can be dropped on Netlify, Cloudflare Pages, Vercel, or any static host.
 
 ## Notes & known limits
 
