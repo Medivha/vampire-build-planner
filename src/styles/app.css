@@ -379,6 +379,19 @@ h5 {
   opacity: 1;
 }
 
+/* Every remove × on a build card sits in the same top-right corner, inside the card. */
+.wslot > .slot-x,
+.pslot > .slot-x,
+.aslot > .slot-x,
+.char-card > .slot-x,
+.stage-card > .slot-x {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 18px;
+  height: 18px;
+}
+
 /* ------------------------------------------------------------------ DLC popover */
 
 .popover-wrap {
@@ -1244,11 +1257,6 @@ h5 {
   z-index: 2;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
-.wslot-art .slot-x {
-  position: absolute;
-  top: -4px;
-  right: -7px;
-}
 .wslot-empty {
   justify-content: center;
   border-style: dashed;
@@ -1317,13 +1325,6 @@ h5 {
   flex: 1;
   min-width: 0;
   line-height: 1.15;
-}
-.pslot .slot-x {
-  position: absolute;
-  top: -6px;
-  right: -5px;
-  width: 17px;
-  height: 17px;
 }
 .pslot-check {
   width: 14px;
@@ -1450,13 +1451,6 @@ h5 {
 }
 .aslot.is-active .aslot-name {
   color: var(--text);
-}
-.aslot .slot-x {
-  position: absolute;
-  top: -6px;
-  right: -5px;
-  width: 17px;
-  height: 17px;
 }
 .aslot-empty {
   justify-content: center;

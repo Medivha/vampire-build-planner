@@ -136,7 +136,8 @@ export function computeFits(index: DatasetIndex, build: BuildState, evaluation: 
         label: `Empowers ${hit.length} of yours`,
         detail: `Empowers ${hit.map(name).join(', ')} in your build${hit.length === boosts.length ? '' : ` (${boosts.length - hit.length} more items would also benefit)`}.`,
         tone: TONE['arcana-empowers'],
-        strength: 10,
+        /* More of your chosen items empowered = more relevant: 2 hits sort before 1. */
+        strength: 10 - Math.min(9, hit.length),
       })
     }
     /* If the Arcana is selected, every boosted item you do NOT own yet is a fitting pick. */

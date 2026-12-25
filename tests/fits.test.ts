@@ -177,6 +177,26 @@ describe('"Fits my build" reasons', () => {
     expect(fitStrength(mixed, 'completes')).toBe(22)
   })
 
+  it('sorts Arcanas in "fits my build" by how many chosen items they empower (2 before 1)', () => {
+    // Garlic + Clock Lancet: Blood Astronomia empowers both (2), Out of Bounds only Clock Lancet (1).
+    const fits = fitsFor({ weapons: ['garlic', 'lancet'] })
+    expect(labels(fits, 'arcana21')).toContain('Empowers 2 of yours')
+    expect(labels(fits, 'arcana12')).toContain('Empowers 1 of yours')
+    expect(fitStrength(fits.get('arcana21')!)).toBe(8)
+    expect(fitStrength(fits.get('arcana12')!)).toBe(9)
+    expect(sortFitIds('arcanas', ['arcana12', 'arcana21'], fits)).toEqual(['arcana21', 'arcana12'])
+
+    // In the real Arcanas tab order, every 2-hit Arcana comes before every 1-hit Arcana.
+    const all = index.arcanas.map((a) => a.id).filter((id) => fits.has(id))
+    const sorted = sortFitIds('arcanas', all, fits)
+    const strengths = sorted.map((id) => fitStrength(fits.get(id)!))
+    expect(strengths).toEqual([...strengths].sort((a, b) => a - b))
+    expect(sorted[0]).toBe('arcana21')
+    const hitCounts = sorted.map((id) => fits.get(id)!.filter((r) => r.kind === 'arcana-empowers').length)
+    expect(hitCounts[0]).toBeGreaterThanOrEqual(hitCounts[hitCounts.length - 1])
+    expect(sorted.indexOf('arcana21')).toBeLessThan(sorted.indexOf('arcana12'))
+  })
+
   it('does not suggest items that are already owned or fixed', () => {
     const fits = fitsFor({ characterId: 'antonio', passives: ['health'] })
     expect(kinds(fits, 'health').includes('completes')).toBe(false)

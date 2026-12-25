@@ -82,12 +82,13 @@ function WeaponSlot({ slot, position }: { slot?: WeaponSlotView; position: numbe
             <span className="wslot-lock" title="Locked: starting weapon">
               <Icon name="lock" size={9} />
             </span>
-          ) : (
-            <button type="button" className="slot-x" onClick={() => act({ type: 'removeSlot', id: slot.baseId })} aria-label={`Remove ${base.name}`}>
-              <Icon name="x" size={11} />
-            </button>
-          )}
+          ) : null}
         </div>
+        {slot.fixed ? null : (
+          <button type="button" className="slot-x" onClick={() => act({ type: 'removeSlot', id: slot.baseId })} aria-label={`Remove ${base.name}`}>
+            <Icon name="x" size={11} />
+          </button>
+        )}
         <div className="wslot-name">{shown.name}</div>
         {evolved ? <div className="wslot-sub">{`from ${[slot.baseId, ...slot.mergedFrom].map((id) => itemName(index, id)).join(' + ')}`}</div> : <SlotHint slot={slot} evaluation={evaluation} index={index} />}
       </div>
