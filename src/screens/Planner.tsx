@@ -1,15 +1,8 @@
-/* Planner screen: build panel (left) · picker (center) · synergy engine (right).
- * Each panel scrolls internally so the page itself never needs to. */
-import { BuildPanel } from './planner/BuildPanel'
-import { Picker } from './planner/Picker'
-import { SynergyPanel } from './planner/SynergyPanel'
+/* Planner screen: the slot-focused workspace.
+ * Left: the persistent Run Sheet (character, stage, slots, run setup, ready recipes).
+ * Right: the composer for the active edit — one slot or category at a time. */
+import { SlotWorkspace } from './planner/SlotWorkspace'
 
 export function Planner() {
-  return (
-    <div className="planner">
-      <BuildPanel />
-      <Picker />
-      <SynergyPanel />
-    </div>
-  )
+  return <SlotWorkspace />
 }

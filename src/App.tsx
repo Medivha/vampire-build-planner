@@ -40,7 +40,7 @@ function Shell() {
   return (
     <div className="app">
       <Header onSave={() => setSaveOpen(true)} />
-      <div className="app-body">
+      <div className={`app-body ${screen === 'planner' ? 'app-body-planner' : ''}`}>
         {screen === 'planner' ? <Planner /> : null}
         {screen === 'strategies' ? <Strategies /> : null}
         {screen === 'saved' ? <SavedBuilds /> : null}

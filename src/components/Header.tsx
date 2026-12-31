@@ -54,13 +54,10 @@ export function Header({ onSave }: HeaderProps) {
 
   return (
     <header className="topbar">
-      <button type="button" className="brand" onClick={() => setScreen('planner')} aria-label="VS Build Planner — open the planner">
-        <img className="brand-mark" src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width={34} height={34} />
+      <button type="button" className="brand" onClick={() => setScreen('planner')} aria-label="Vampire Survivors Build Planner — open the planner">
         <span className="brand-text">
-          <span className="brand-title">VS Build Planner</span>
-          <span className="brand-sub">
-            Vampire Survivors · Patch {index.data.meta.patch} “{index.data.meta.patchName}”
-          </span>
+          <span className="brand-title">Vampire Survivors</span>
+          <span className="brand-sub">Build Planner · Patch {index.data.meta.patch}</span>
         </span>
       </button>
 
